@@ -1,0 +1,6660 @@
+{
+  "meta": {
+    "groupName": "DoublEE茶馆",
+    "year": 2026,
+    "generatedAt": "2026-12-30T16:56:29.520Z",
+    "periodStart": "2025-12-31 00:00",
+    "periodEnd": "2026-12-31 00:00",
+    "startDate": "2025-12-31",
+    "endDate": "2026-12-31",
+    "periodLabel": "2025.12.31 00:00 — 2026.12.31 00:00",
+    "periodShort": "2025.12.31 — 2026.12.31",
+    "startTime": "00:00",
+    "endTime": "00:00",
+    "spanDays": 365,
+    "calendarDays": 365,
+    "sourceFile": "group_DoublEE茶馆_951767900_20261230_235644350.json"
+  },
+  "stats": {
+    "exportRecords": 5925,
+    "excludedOutOfYear": 157,
+    "totalRecords": 5768,
+    "humanMessages": 5598,
+    "systemMessages": 158,
+    "botMessages": 12,
+    "recalledMessages": 118,
+    "activeDays": 194,
+    "calendarDays": 365,
+    "spanDays": 365,
+    "quietDays": 171,
+    "peopleCount": 19,
+    "avgPerActiveDay": 28.9,
+    "imageRefs": 1156,
+    "stickerRefs": 754,
+    "photoRefs": 402,
+    "replies": 360,
+    "replyEdges": 319,
+    "forwards": 75,
+    "files": 23,
+    "videos": 13,
+    "linkMessages": 74,
+    "hottestDay": {
+      "date": "2026-12-22",
+      "count": 236,
+      "weekday": "周二"
+    },
+    "hottestMonth": {
+      "key": "2026-12",
+      "label": "12 月",
+      "count": 1512,
+      "share": 27
+    },
+    "avgPerDay": 15.3
+  },
+  "monthly": [
+    {
+      "key": "2026-01",
+      "label": "1 月",
+      "count": 341,
+      "share": 6.1
+    },
+    {
+      "key": "2026-02",
+      "label": "2 月",
+      "count": 61,
+      "share": 1.1
+    },
+    {
+      "key": "2026-03",
+      "label": "3 月",
+      "count": 545,
+      "share": 9.7
+    },
+    {
+      "key": "2026-04",
+      "label": "4 月",
+      "count": 274,
+      "share": 4.9
+    },
+    {
+      "key": "2026-05",
+      "label": "5 月",
+      "count": 264,
+      "share": 4.7
+    },
+    {
+      "key": "2026-06",
+      "label": "6 月",
+      "count": 418,
+      "share": 7.5
+    },
+    {
+      "key": "2026-07",
+      "label": "7 月",
+      "count": 206,
+      "share": 3.7
+    },
+    {
+      "key": "2026-08",
+      "label": "8 月",
+      "count": 55,
+      "share": 1
+    },
+    {
+      "key": "2026-09",
+      "label": "9 月",
+      "count": 160,
+      "share": 2.9
+    },
+    {
+      "key": "2026-10",
+      "label": "10 月",
+      "count": 873,
+      "share": 15.6
+    },
+    {
+      "key": "2026-11",
+      "label": "11 月",
+      "count": 889,
+      "share": 15.9
+    },
+    {
+      "key": "2026-12",
+      "label": "12 月",
+      "count": 1512,
+      "share": 27
+    }
+  ],
+  "calendar": {
+    "weeks": 53,
+    "startDow": 3,
+    "days": [
+      {
+        "date": "2025-12-29",
+        "count": null,
+        "inRange": false,
+        "level": null,
+        "week": 0,
+        "dow": 0,
+        "month": 12,
+        "day": 29
+      },
+      {
+        "date": "2025-12-30",
+        "count": null,
+        "inRange": false,
+        "level": null,
+        "week": 0,
+        "dow": 1,
+        "month": 12,
+        "day": 30
+      },
+      {
+        "date": "2025-12-31",
+        "count": null,
+        "inRange": false,
+        "level": null,
+        "week": 0,
+        "dow": 2,
+        "month": 12,
+        "day": 31
+      },
+      {
+        "date": "2026-01-01",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 0,
+        "dow": 3,
+        "month": 1,
+        "day": 1
+      },
+      {
+        "date": "2026-01-02",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 0,
+        "dow": 4,
+        "month": 1,
+        "day": 2
+      },
+      {
+        "date": "2026-01-03",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 0,
+        "dow": 5,
+        "month": 1,
+        "day": 3
+      },
+      {
+        "date": "2026-01-04",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 0,
+        "dow": 6,
+        "month": 1,
+        "day": 4
+      },
+      {
+        "date": "2026-01-05",
+        "count": 28,
+        "inRange": true,
+        "level": 4,
+        "week": 1,
+        "dow": 0,
+        "month": 1,
+        "day": 5
+      },
+      {
+        "date": "2026-01-06",
+        "count": 40,
+        "inRange": true,
+        "level": 4,
+        "week": 1,
+        "dow": 1,
+        "month": 1,
+        "day": 6
+      },
+      {
+        "date": "2026-01-07",
+        "count": 19,
+        "inRange": true,
+        "level": 3,
+        "week": 1,
+        "dow": 2,
+        "month": 1,
+        "day": 7
+      },
+      {
+        "date": "2026-01-08",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 1,
+        "dow": 3,
+        "month": 1,
+        "day": 8
+      },
+      {
+        "date": "2026-01-09",
+        "count": 8,
+        "inRange": true,
+        "level": 2,
+        "week": 1,
+        "dow": 4,
+        "month": 1,
+        "day": 9
+      },
+      {
+        "date": "2026-01-10",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 1,
+        "dow": 5,
+        "month": 1,
+        "day": 10
+      },
+      {
+        "date": "2026-01-11",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 1,
+        "dow": 6,
+        "month": 1,
+        "day": 11
+      },
+      {
+        "date": "2026-01-12",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 2,
+        "dow": 0,
+        "month": 1,
+        "day": 12
+      },
+      {
+        "date": "2026-01-13",
+        "count": 13,
+        "inRange": true,
+        "level": 3,
+        "week": 2,
+        "dow": 1,
+        "month": 1,
+        "day": 13
+      },
+      {
+        "date": "2026-01-14",
+        "count": 85,
+        "inRange": true,
+        "level": 5,
+        "week": 2,
+        "dow": 2,
+        "month": 1,
+        "day": 14
+      },
+      {
+        "date": "2026-01-15",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 2,
+        "dow": 3,
+        "month": 1,
+        "day": 15
+      },
+      {
+        "date": "2026-01-16",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 2,
+        "dow": 4,
+        "month": 1,
+        "day": 16
+      },
+      {
+        "date": "2026-01-17",
+        "count": 31,
+        "inRange": true,
+        "level": 4,
+        "week": 2,
+        "dow": 5,
+        "month": 1,
+        "day": 17
+      },
+      {
+        "date": "2026-01-18",
+        "count": 56,
+        "inRange": true,
+        "level": 5,
+        "week": 2,
+        "dow": 6,
+        "month": 1,
+        "day": 18
+      },
+      {
+        "date": "2026-01-19",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 3,
+        "dow": 0,
+        "month": 1,
+        "day": 19
+      },
+      {
+        "date": "2026-01-20",
+        "count": 16,
+        "inRange": true,
+        "level": 3,
+        "week": 3,
+        "dow": 1,
+        "month": 1,
+        "day": 20
+      },
+      {
+        "date": "2026-01-21",
+        "count": 3,
+        "inRange": true,
+        "level": 1,
+        "week": 3,
+        "dow": 2,
+        "month": 1,
+        "day": 21
+      },
+      {
+        "date": "2026-01-22",
+        "count": 26,
+        "inRange": true,
+        "level": 4,
+        "week": 3,
+        "dow": 3,
+        "month": 1,
+        "day": 22
+      },
+      {
+        "date": "2026-01-23",
+        "count": 1,
+        "inRange": true,
+        "level": 1,
+        "week": 3,
+        "dow": 4,
+        "month": 1,
+        "day": 23
+      },
+      {
+        "date": "2026-01-24",
+        "count": 14,
+        "inRange": true,
+        "level": 3,
+        "week": 3,
+        "dow": 5,
+        "month": 1,
+        "day": 24
+      },
+      {
+        "date": "2026-01-25",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 3,
+        "dow": 6,
+        "month": 1,
+        "day": 25
+      },
+      {
+        "date": "2026-01-26",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 4,
+        "dow": 0,
+        "month": 1,
+        "day": 26
+      },
+      {
+        "date": "2026-01-27",
+        "count": 1,
+        "inRange": true,
+        "level": 1,
+        "week": 4,
+        "dow": 1,
+        "month": 1,
+        "day": 27
+      },
+      {
+        "date": "2026-01-28",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 4,
+        "dow": 2,
+        "month": 1,
+        "day": 28
+      },
+      {
+        "date": "2026-01-29",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 4,
+        "dow": 3,
+        "month": 1,
+        "day": 29
+      },
+      {
+        "date": "2026-01-30",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 4,
+        "dow": 4,
+        "month": 1,
+        "day": 30
+      },
+      {
+        "date": "2026-01-31",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 4,
+        "dow": 5,
+        "month": 1,
+        "day": 31
+      },
+      {
+        "date": "2026-02-01",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 4,
+        "dow": 6,
+        "month": 2,
+        "day": 1
+      },
+      {
+        "date": "2026-02-02",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 5,
+        "dow": 0,
+        "month": 2,
+        "day": 2
+      },
+      {
+        "date": "2026-02-03",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 5,
+        "dow": 1,
+        "month": 2,
+        "day": 3
+      },
+      {
+        "date": "2026-02-04",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 5,
+        "dow": 2,
+        "month": 2,
+        "day": 4
+      },
+      {
+        "date": "2026-02-05",
+        "count": 10,
+        "inRange": true,
+        "level": 2,
+        "week": 5,
+        "dow": 3,
+        "month": 2,
+        "day": 5
+      },
+      {
+        "date": "2026-02-06",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 5,
+        "dow": 4,
+        "month": 2,
+        "day": 6
+      },
+      {
+        "date": "2026-02-07",
+        "count": 3,
+        "inRange": true,
+        "level": 1,
+        "week": 5,
+        "dow": 5,
+        "month": 2,
+        "day": 7
+      },
+      {
+        "date": "2026-02-08",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 5,
+        "dow": 6,
+        "month": 2,
+        "day": 8
+      },
+      {
+        "date": "2026-02-09",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 6,
+        "dow": 0,
+        "month": 2,
+        "day": 9
+      },
+      {
+        "date": "2026-02-10",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 6,
+        "dow": 1,
+        "month": 2,
+        "day": 10
+      },
+      {
+        "date": "2026-02-11",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 6,
+        "dow": 2,
+        "month": 2,
+        "day": 11
+      },
+      {
+        "date": "2026-02-12",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 6,
+        "dow": 3,
+        "month": 2,
+        "day": 12
+      },
+      {
+        "date": "2026-02-13",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 6,
+        "dow": 4,
+        "month": 2,
+        "day": 13
+      },
+      {
+        "date": "2026-02-14",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 6,
+        "dow": 5,
+        "month": 2,
+        "day": 14
+      },
+      {
+        "date": "2026-02-15",
+        "count": 4,
+        "inRange": true,
+        "level": 1,
+        "week": 6,
+        "dow": 6,
+        "month": 2,
+        "day": 15
+      },
+      {
+        "date": "2026-02-16",
+        "count": 11,
+        "inRange": true,
+        "level": 3,
+        "week": 7,
+        "dow": 0,
+        "month": 2,
+        "day": 16
+      },
+      {
+        "date": "2026-02-17",
+        "count": 17,
+        "inRange": true,
+        "level": 3,
+        "week": 7,
+        "dow": 1,
+        "month": 2,
+        "day": 17
+      },
+      {
+        "date": "2026-02-18",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 7,
+        "dow": 2,
+        "month": 2,
+        "day": 18
+      },
+      {
+        "date": "2026-02-19",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 7,
+        "dow": 3,
+        "month": 2,
+        "day": 19
+      },
+      {
+        "date": "2026-02-20",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 7,
+        "dow": 4,
+        "month": 2,
+        "day": 20
+      },
+      {
+        "date": "2026-02-21",
+        "count": 16,
+        "inRange": true,
+        "level": 3,
+        "week": 7,
+        "dow": 5,
+        "month": 2,
+        "day": 21
+      },
+      {
+        "date": "2026-02-22",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 7,
+        "dow": 6,
+        "month": 2,
+        "day": 22
+      },
+      {
+        "date": "2026-02-23",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 8,
+        "dow": 0,
+        "month": 2,
+        "day": 23
+      },
+      {
+        "date": "2026-02-24",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 8,
+        "dow": 1,
+        "month": 2,
+        "day": 24
+      },
+      {
+        "date": "2026-02-25",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 8,
+        "dow": 2,
+        "month": 2,
+        "day": 25
+      },
+      {
+        "date": "2026-02-26",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 8,
+        "dow": 3,
+        "month": 2,
+        "day": 26
+      },
+      {
+        "date": "2026-02-27",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 8,
+        "dow": 4,
+        "month": 2,
+        "day": 27
+      },
+      {
+        "date": "2026-02-28",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 8,
+        "dow": 5,
+        "month": 2,
+        "day": 28
+      },
+      {
+        "date": "2026-03-01",
+        "count": 4,
+        "inRange": true,
+        "level": 1,
+        "week": 8,
+        "dow": 6,
+        "month": 3,
+        "day": 1
+      },
+      {
+        "date": "2026-03-02",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 9,
+        "dow": 0,
+        "month": 3,
+        "day": 2
+      },
+      {
+        "date": "2026-03-03",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 9,
+        "dow": 1,
+        "month": 3,
+        "day": 3
+      },
+      {
+        "date": "2026-03-04",
+        "count": 6,
+        "inRange": true,
+        "level": 2,
+        "week": 9,
+        "dow": 2,
+        "month": 3,
+        "day": 4
+      },
+      {
+        "date": "2026-03-05",
+        "count": 197,
+        "inRange": true,
+        "level": 5,
+        "week": 9,
+        "dow": 3,
+        "month": 3,
+        "day": 5
+      },
+      {
+        "date": "2026-03-06",
+        "count": 59,
+        "inRange": true,
+        "level": 5,
+        "week": 9,
+        "dow": 4,
+        "month": 3,
+        "day": 6
+      },
+      {
+        "date": "2026-03-07",
+        "count": 8,
+        "inRange": true,
+        "level": 2,
+        "week": 9,
+        "dow": 5,
+        "month": 3,
+        "day": 7
+      },
+      {
+        "date": "2026-03-08",
+        "count": 58,
+        "inRange": true,
+        "level": 5,
+        "week": 9,
+        "dow": 6,
+        "month": 3,
+        "day": 8
+      },
+      {
+        "date": "2026-03-09",
+        "count": 71,
+        "inRange": true,
+        "level": 5,
+        "week": 10,
+        "dow": 0,
+        "month": 3,
+        "day": 9
+      },
+      {
+        "date": "2026-03-10",
+        "count": 24,
+        "inRange": true,
+        "level": 4,
+        "week": 10,
+        "dow": 1,
+        "month": 3,
+        "day": 10
+      },
+      {
+        "date": "2026-03-11",
+        "count": 4,
+        "inRange": true,
+        "level": 1,
+        "week": 10,
+        "dow": 2,
+        "month": 3,
+        "day": 11
+      },
+      {
+        "date": "2026-03-12",
+        "count": 28,
+        "inRange": true,
+        "level": 4,
+        "week": 10,
+        "dow": 3,
+        "month": 3,
+        "day": 12
+      },
+      {
+        "date": "2026-03-13",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 10,
+        "dow": 4,
+        "month": 3,
+        "day": 13
+      },
+      {
+        "date": "2026-03-14",
+        "count": 6,
+        "inRange": true,
+        "level": 2,
+        "week": 10,
+        "dow": 5,
+        "month": 3,
+        "day": 14
+      },
+      {
+        "date": "2026-03-15",
+        "count": 7,
+        "inRange": true,
+        "level": 2,
+        "week": 10,
+        "dow": 6,
+        "month": 3,
+        "day": 15
+      },
+      {
+        "date": "2026-03-16",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 11,
+        "dow": 0,
+        "month": 3,
+        "day": 16
+      },
+      {
+        "date": "2026-03-17",
+        "count": 1,
+        "inRange": true,
+        "level": 1,
+        "week": 11,
+        "dow": 1,
+        "month": 3,
+        "day": 17
+      },
+      {
+        "date": "2026-03-18",
+        "count": 15,
+        "inRange": true,
+        "level": 3,
+        "week": 11,
+        "dow": 2,
+        "month": 3,
+        "day": 18
+      },
+      {
+        "date": "2026-03-19",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 11,
+        "dow": 3,
+        "month": 3,
+        "day": 19
+      },
+      {
+        "date": "2026-03-20",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 11,
+        "dow": 4,
+        "month": 3,
+        "day": 20
+      },
+      {
+        "date": "2026-03-21",
+        "count": 54,
+        "inRange": true,
+        "level": 5,
+        "week": 11,
+        "dow": 5,
+        "month": 3,
+        "day": 21
+      },
+      {
+        "date": "2026-03-22",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 11,
+        "dow": 6,
+        "month": 3,
+        "day": 22
+      },
+      {
+        "date": "2026-03-23",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 12,
+        "dow": 0,
+        "month": 3,
+        "day": 23
+      },
+      {
+        "date": "2026-03-24",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 12,
+        "dow": 1,
+        "month": 3,
+        "day": 24
+      },
+      {
+        "date": "2026-03-25",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 12,
+        "dow": 2,
+        "month": 3,
+        "day": 25
+      },
+      {
+        "date": "2026-03-26",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 12,
+        "dow": 3,
+        "month": 3,
+        "day": 26
+      },
+      {
+        "date": "2026-03-27",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 12,
+        "dow": 4,
+        "month": 3,
+        "day": 27
+      },
+      {
+        "date": "2026-03-28",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 12,
+        "dow": 5,
+        "month": 3,
+        "day": 28
+      },
+      {
+        "date": "2026-03-29",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 12,
+        "dow": 6,
+        "month": 3,
+        "day": 29
+      },
+      {
+        "date": "2026-03-30",
+        "count": 3,
+        "inRange": true,
+        "level": 1,
+        "week": 13,
+        "dow": 0,
+        "month": 3,
+        "day": 30
+      },
+      {
+        "date": "2026-03-31",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 13,
+        "dow": 1,
+        "month": 3,
+        "day": 31
+      },
+      {
+        "date": "2026-04-01",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 13,
+        "dow": 2,
+        "month": 4,
+        "day": 1
+      },
+      {
+        "date": "2026-04-02",
+        "count": 2,
+        "inRange": true,
+        "level": 1,
+        "week": 13,
+        "dow": 3,
+        "month": 4,
+        "day": 2
+      },
+      {
+        "date": "2026-04-03",
+        "count": 15,
+        "inRange": true,
+        "level": 3,
+        "week": 13,
+        "dow": 4,
+        "month": 4,
+        "day": 3
+      },
+      {
+        "date": "2026-04-04",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 13,
+        "dow": 5,
+        "month": 4,
+        "day": 4
+      },
+      {
+        "date": "2026-04-05",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 13,
+        "dow": 6,
+        "month": 4,
+        "day": 5
+      },
+      {
+        "date": "2026-04-06",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 14,
+        "dow": 0,
+        "month": 4,
+        "day": 6
+      },
+      {
+        "date": "2026-04-07",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 14,
+        "dow": 1,
+        "month": 4,
+        "day": 7
+      },
+      {
+        "date": "2026-04-08",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 14,
+        "dow": 2,
+        "month": 4,
+        "day": 8
+      },
+      {
+        "date": "2026-04-09",
+        "count": 30,
+        "inRange": true,
+        "level": 4,
+        "week": 14,
+        "dow": 3,
+        "month": 4,
+        "day": 9
+      },
+      {
+        "date": "2026-04-10",
+        "count": 13,
+        "inRange": true,
+        "level": 3,
+        "week": 14,
+        "dow": 4,
+        "month": 4,
+        "day": 10
+      },
+      {
+        "date": "2026-04-11",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 14,
+        "dow": 5,
+        "month": 4,
+        "day": 11
+      },
+      {
+        "date": "2026-04-12",
+        "count": 3,
+        "inRange": true,
+        "level": 1,
+        "week": 14,
+        "dow": 6,
+        "month": 4,
+        "day": 12
+      },
+      {
+        "date": "2026-04-13",
+        "count": 8,
+        "inRange": true,
+        "level": 2,
+        "week": 15,
+        "dow": 0,
+        "month": 4,
+        "day": 13
+      },
+      {
+        "date": "2026-04-14",
+        "count": 9,
+        "inRange": true,
+        "level": 2,
+        "week": 15,
+        "dow": 1,
+        "month": 4,
+        "day": 14
+      },
+      {
+        "date": "2026-04-15",
+        "count": 3,
+        "inRange": true,
+        "level": 1,
+        "week": 15,
+        "dow": 2,
+        "month": 4,
+        "day": 15
+      },
+      {
+        "date": "2026-04-16",
+        "count": 13,
+        "inRange": true,
+        "level": 3,
+        "week": 15,
+        "dow": 3,
+        "month": 4,
+        "day": 16
+      },
+      {
+        "date": "2026-04-17",
+        "count": 10,
+        "inRange": true,
+        "level": 2,
+        "week": 15,
+        "dow": 4,
+        "month": 4,
+        "day": 17
+      },
+      {
+        "date": "2026-04-18",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 15,
+        "dow": 5,
+        "month": 4,
+        "day": 18
+      },
+      {
+        "date": "2026-04-19",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 15,
+        "dow": 6,
+        "month": 4,
+        "day": 19
+      },
+      {
+        "date": "2026-04-20",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 16,
+        "dow": 0,
+        "month": 4,
+        "day": 20
+      },
+      {
+        "date": "2026-04-21",
+        "count": 30,
+        "inRange": true,
+        "level": 4,
+        "week": 16,
+        "dow": 1,
+        "month": 4,
+        "day": 21
+      },
+      {
+        "date": "2026-04-22",
+        "count": 33,
+        "inRange": true,
+        "level": 4,
+        "week": 16,
+        "dow": 2,
+        "month": 4,
+        "day": 22
+      },
+      {
+        "date": "2026-04-23",
+        "count": 2,
+        "inRange": true,
+        "level": 1,
+        "week": 16,
+        "dow": 3,
+        "month": 4,
+        "day": 23
+      },
+      {
+        "date": "2026-04-24",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 16,
+        "dow": 4,
+        "month": 4,
+        "day": 24
+      },
+      {
+        "date": "2026-04-25",
+        "count": 29,
+        "inRange": true,
+        "level": 4,
+        "week": 16,
+        "dow": 5,
+        "month": 4,
+        "day": 25
+      },
+      {
+        "date": "2026-04-26",
+        "count": 8,
+        "inRange": true,
+        "level": 2,
+        "week": 16,
+        "dow": 6,
+        "month": 4,
+        "day": 26
+      },
+      {
+        "date": "2026-04-27",
+        "count": 30,
+        "inRange": true,
+        "level": 4,
+        "week": 17,
+        "dow": 0,
+        "month": 4,
+        "day": 27
+      },
+      {
+        "date": "2026-04-28",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 17,
+        "dow": 1,
+        "month": 4,
+        "day": 28
+      },
+      {
+        "date": "2026-04-29",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 17,
+        "dow": 2,
+        "month": 4,
+        "day": 29
+      },
+      {
+        "date": "2026-04-30",
+        "count": 36,
+        "inRange": true,
+        "level": 4,
+        "week": 17,
+        "dow": 3,
+        "month": 4,
+        "day": 30
+      },
+      {
+        "date": "2026-05-01",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 17,
+        "dow": 4,
+        "month": 5,
+        "day": 1
+      },
+      {
+        "date": "2026-05-02",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 17,
+        "dow": 5,
+        "month": 5,
+        "day": 2
+      },
+      {
+        "date": "2026-05-03",
+        "count": 3,
+        "inRange": true,
+        "level": 1,
+        "week": 17,
+        "dow": 6,
+        "month": 5,
+        "day": 3
+      },
+      {
+        "date": "2026-05-04",
+        "count": 11,
+        "inRange": true,
+        "level": 3,
+        "week": 18,
+        "dow": 0,
+        "month": 5,
+        "day": 4
+      },
+      {
+        "date": "2026-05-05",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 18,
+        "dow": 1,
+        "month": 5,
+        "day": 5
+      },
+      {
+        "date": "2026-05-06",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 18,
+        "dow": 2,
+        "month": 5,
+        "day": 6
+      },
+      {
+        "date": "2026-05-07",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 18,
+        "dow": 3,
+        "month": 5,
+        "day": 7
+      },
+      {
+        "date": "2026-05-08",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 18,
+        "dow": 4,
+        "month": 5,
+        "day": 8
+      },
+      {
+        "date": "2026-05-09",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 18,
+        "dow": 5,
+        "month": 5,
+        "day": 9
+      },
+      {
+        "date": "2026-05-10",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 18,
+        "dow": 6,
+        "month": 5,
+        "day": 10
+      },
+      {
+        "date": "2026-05-11",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 19,
+        "dow": 0,
+        "month": 5,
+        "day": 11
+      },
+      {
+        "date": "2026-05-12",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 19,
+        "dow": 1,
+        "month": 5,
+        "day": 12
+      },
+      {
+        "date": "2026-05-13",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 19,
+        "dow": 2,
+        "month": 5,
+        "day": 13
+      },
+      {
+        "date": "2026-05-14",
+        "count": 12,
+        "inRange": true,
+        "level": 3,
+        "week": 19,
+        "dow": 3,
+        "month": 5,
+        "day": 14
+      },
+      {
+        "date": "2026-05-15",
+        "count": 16,
+        "inRange": true,
+        "level": 3,
+        "week": 19,
+        "dow": 4,
+        "month": 5,
+        "day": 15
+      },
+      {
+        "date": "2026-05-16",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 19,
+        "dow": 5,
+        "month": 5,
+        "day": 16
+      },
+      {
+        "date": "2026-05-17",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 19,
+        "dow": 6,
+        "month": 5,
+        "day": 17
+      },
+      {
+        "date": "2026-05-18",
+        "count": 25,
+        "inRange": true,
+        "level": 4,
+        "week": 20,
+        "dow": 0,
+        "month": 5,
+        "day": 18
+      },
+      {
+        "date": "2026-05-19",
+        "count": 34,
+        "inRange": true,
+        "level": 4,
+        "week": 20,
+        "dow": 1,
+        "month": 5,
+        "day": 19
+      },
+      {
+        "date": "2026-05-20",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 20,
+        "dow": 2,
+        "month": 5,
+        "day": 20
+      },
+      {
+        "date": "2026-05-21",
+        "count": 73,
+        "inRange": true,
+        "level": 5,
+        "week": 20,
+        "dow": 3,
+        "month": 5,
+        "day": 21
+      },
+      {
+        "date": "2026-05-22",
+        "count": 4,
+        "inRange": true,
+        "level": 1,
+        "week": 20,
+        "dow": 4,
+        "month": 5,
+        "day": 22
+      },
+      {
+        "date": "2026-05-23",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 20,
+        "dow": 5,
+        "month": 5,
+        "day": 23
+      },
+      {
+        "date": "2026-05-24",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 20,
+        "dow": 6,
+        "month": 5,
+        "day": 24
+      },
+      {
+        "date": "2026-05-25",
+        "count": 51,
+        "inRange": true,
+        "level": 5,
+        "week": 21,
+        "dow": 0,
+        "month": 5,
+        "day": 25
+      },
+      {
+        "date": "2026-05-26",
+        "count": 21,
+        "inRange": true,
+        "level": 3,
+        "week": 21,
+        "dow": 1,
+        "month": 5,
+        "day": 26
+      },
+      {
+        "date": "2026-05-27",
+        "count": 8,
+        "inRange": true,
+        "level": 2,
+        "week": 21,
+        "dow": 2,
+        "month": 5,
+        "day": 27
+      },
+      {
+        "date": "2026-05-28",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 21,
+        "dow": 3,
+        "month": 5,
+        "day": 28
+      },
+      {
+        "date": "2026-05-29",
+        "count": 6,
+        "inRange": true,
+        "level": 2,
+        "week": 21,
+        "dow": 4,
+        "month": 5,
+        "day": 29
+      },
+      {
+        "date": "2026-05-30",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 21,
+        "dow": 5,
+        "month": 5,
+        "day": 30
+      },
+      {
+        "date": "2026-05-31",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 21,
+        "dow": 6,
+        "month": 5,
+        "day": 31
+      },
+      {
+        "date": "2026-06-01",
+        "count": 7,
+        "inRange": true,
+        "level": 2,
+        "week": 22,
+        "dow": 0,
+        "month": 6,
+        "day": 1
+      },
+      {
+        "date": "2026-06-02",
+        "count": 25,
+        "inRange": true,
+        "level": 4,
+        "week": 22,
+        "dow": 1,
+        "month": 6,
+        "day": 2
+      },
+      {
+        "date": "2026-06-03",
+        "count": 3,
+        "inRange": true,
+        "level": 1,
+        "week": 22,
+        "dow": 2,
+        "month": 6,
+        "day": 3
+      },
+      {
+        "date": "2026-06-04",
+        "count": 23,
+        "inRange": true,
+        "level": 3,
+        "week": 22,
+        "dow": 3,
+        "month": 6,
+        "day": 4
+      },
+      {
+        "date": "2026-06-05",
+        "count": 96,
+        "inRange": true,
+        "level": 5,
+        "week": 22,
+        "dow": 4,
+        "month": 6,
+        "day": 5
+      },
+      {
+        "date": "2026-06-06",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 22,
+        "dow": 5,
+        "month": 6,
+        "day": 6
+      },
+      {
+        "date": "2026-06-07",
+        "count": 11,
+        "inRange": true,
+        "level": 3,
+        "week": 22,
+        "dow": 6,
+        "month": 6,
+        "day": 7
+      },
+      {
+        "date": "2026-06-08",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 23,
+        "dow": 0,
+        "month": 6,
+        "day": 8
+      },
+      {
+        "date": "2026-06-09",
+        "count": 8,
+        "inRange": true,
+        "level": 2,
+        "week": 23,
+        "dow": 1,
+        "month": 6,
+        "day": 9
+      },
+      {
+        "date": "2026-06-10",
+        "count": 11,
+        "inRange": true,
+        "level": 3,
+        "week": 23,
+        "dow": 2,
+        "month": 6,
+        "day": 10
+      },
+      {
+        "date": "2026-06-11",
+        "count": 7,
+        "inRange": true,
+        "level": 2,
+        "week": 23,
+        "dow": 3,
+        "month": 6,
+        "day": 11
+      },
+      {
+        "date": "2026-06-12",
+        "count": 2,
+        "inRange": true,
+        "level": 1,
+        "week": 23,
+        "dow": 4,
+        "month": 6,
+        "day": 12
+      },
+      {
+        "date": "2026-06-13",
+        "count": 2,
+        "inRange": true,
+        "level": 1,
+        "week": 23,
+        "dow": 5,
+        "month": 6,
+        "day": 13
+      },
+      {
+        "date": "2026-06-14",
+        "count": 114,
+        "inRange": true,
+        "level": 5,
+        "week": 23,
+        "dow": 6,
+        "month": 6,
+        "day": 14
+      },
+      {
+        "date": "2026-06-15",
+        "count": 8,
+        "inRange": true,
+        "level": 2,
+        "week": 24,
+        "dow": 0,
+        "month": 6,
+        "day": 15
+      },
+      {
+        "date": "2026-06-16",
+        "count": 35,
+        "inRange": true,
+        "level": 4,
+        "week": 24,
+        "dow": 1,
+        "month": 6,
+        "day": 16
+      },
+      {
+        "date": "2026-06-17",
+        "count": 1,
+        "inRange": true,
+        "level": 1,
+        "week": 24,
+        "dow": 2,
+        "month": 6,
+        "day": 17
+      },
+      {
+        "date": "2026-06-18",
+        "count": 1,
+        "inRange": true,
+        "level": 1,
+        "week": 24,
+        "dow": 3,
+        "month": 6,
+        "day": 18
+      },
+      {
+        "date": "2026-06-19",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 24,
+        "dow": 4,
+        "month": 6,
+        "day": 19
+      },
+      {
+        "date": "2026-06-20",
+        "count": 3,
+        "inRange": true,
+        "level": 1,
+        "week": 24,
+        "dow": 5,
+        "month": 6,
+        "day": 20
+      },
+      {
+        "date": "2026-06-21",
+        "count": 1,
+        "inRange": true,
+        "level": 1,
+        "week": 24,
+        "dow": 6,
+        "month": 6,
+        "day": 21
+      },
+      {
+        "date": "2026-06-22",
+        "count": 4,
+        "inRange": true,
+        "level": 1,
+        "week": 25,
+        "dow": 0,
+        "month": 6,
+        "day": 22
+      },
+      {
+        "date": "2026-06-23",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 25,
+        "dow": 1,
+        "month": 6,
+        "day": 23
+      },
+      {
+        "date": "2026-06-24",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 25,
+        "dow": 2,
+        "month": 6,
+        "day": 24
+      },
+      {
+        "date": "2026-06-25",
+        "count": 47,
+        "inRange": true,
+        "level": 5,
+        "week": 25,
+        "dow": 3,
+        "month": 6,
+        "day": 25
+      },
+      {
+        "date": "2026-06-26",
+        "count": 6,
+        "inRange": true,
+        "level": 2,
+        "week": 25,
+        "dow": 4,
+        "month": 6,
+        "day": 26
+      },
+      {
+        "date": "2026-06-27",
+        "count": 3,
+        "inRange": true,
+        "level": 1,
+        "week": 25,
+        "dow": 5,
+        "month": 6,
+        "day": 27
+      },
+      {
+        "date": "2026-06-28",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 25,
+        "dow": 6,
+        "month": 6,
+        "day": 28
+      },
+      {
+        "date": "2026-06-29",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 26,
+        "dow": 0,
+        "month": 6,
+        "day": 29
+      },
+      {
+        "date": "2026-06-30",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 26,
+        "dow": 1,
+        "month": 6,
+        "day": 30
+      },
+      {
+        "date": "2026-07-01",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 26,
+        "dow": 2,
+        "month": 7,
+        "day": 1
+      },
+      {
+        "date": "2026-07-02",
+        "count": 19,
+        "inRange": true,
+        "level": 3,
+        "week": 26,
+        "dow": 3,
+        "month": 7,
+        "day": 2
+      },
+      {
+        "date": "2026-07-03",
+        "count": 12,
+        "inRange": true,
+        "level": 3,
+        "week": 26,
+        "dow": 4,
+        "month": 7,
+        "day": 3
+      },
+      {
+        "date": "2026-07-04",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 26,
+        "dow": 5,
+        "month": 7,
+        "day": 4
+      },
+      {
+        "date": "2026-07-05",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 26,
+        "dow": 6,
+        "month": 7,
+        "day": 5
+      },
+      {
+        "date": "2026-07-06",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 27,
+        "dow": 0,
+        "month": 7,
+        "day": 6
+      },
+      {
+        "date": "2026-07-07",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 27,
+        "dow": 1,
+        "month": 7,
+        "day": 7
+      },
+      {
+        "date": "2026-07-08",
+        "count": 2,
+        "inRange": true,
+        "level": 1,
+        "week": 27,
+        "dow": 2,
+        "month": 7,
+        "day": 8
+      },
+      {
+        "date": "2026-07-09",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 27,
+        "dow": 3,
+        "month": 7,
+        "day": 9
+      },
+      {
+        "date": "2026-07-10",
+        "count": 67,
+        "inRange": true,
+        "level": 5,
+        "week": 27,
+        "dow": 4,
+        "month": 7,
+        "day": 10
+      },
+      {
+        "date": "2026-07-11",
+        "count": 40,
+        "inRange": true,
+        "level": 4,
+        "week": 27,
+        "dow": 5,
+        "month": 7,
+        "day": 11
+      },
+      {
+        "date": "2026-07-12",
+        "count": 1,
+        "inRange": true,
+        "level": 1,
+        "week": 27,
+        "dow": 6,
+        "month": 7,
+        "day": 12
+      },
+      {
+        "date": "2026-07-13",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 28,
+        "dow": 0,
+        "month": 7,
+        "day": 13
+      },
+      {
+        "date": "2026-07-14",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 28,
+        "dow": 1,
+        "month": 7,
+        "day": 14
+      },
+      {
+        "date": "2026-07-15",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 28,
+        "dow": 2,
+        "month": 7,
+        "day": 15
+      },
+      {
+        "date": "2026-07-16",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 28,
+        "dow": 3,
+        "month": 7,
+        "day": 16
+      },
+      {
+        "date": "2026-07-17",
+        "count": 8,
+        "inRange": true,
+        "level": 2,
+        "week": 28,
+        "dow": 4,
+        "month": 7,
+        "day": 17
+      },
+      {
+        "date": "2026-07-18",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 28,
+        "dow": 5,
+        "month": 7,
+        "day": 18
+      },
+      {
+        "date": "2026-07-19",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 28,
+        "dow": 6,
+        "month": 7,
+        "day": 19
+      },
+      {
+        "date": "2026-07-20",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 29,
+        "dow": 0,
+        "month": 7,
+        "day": 20
+      },
+      {
+        "date": "2026-07-21",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 29,
+        "dow": 1,
+        "month": 7,
+        "day": 21
+      },
+      {
+        "date": "2026-07-22",
+        "count": 31,
+        "inRange": true,
+        "level": 4,
+        "week": 29,
+        "dow": 2,
+        "month": 7,
+        "day": 22
+      },
+      {
+        "date": "2026-07-23",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 29,
+        "dow": 3,
+        "month": 7,
+        "day": 23
+      },
+      {
+        "date": "2026-07-24",
+        "count": 13,
+        "inRange": true,
+        "level": 3,
+        "week": 29,
+        "dow": 4,
+        "month": 7,
+        "day": 24
+      },
+      {
+        "date": "2026-07-25",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 29,
+        "dow": 5,
+        "month": 7,
+        "day": 25
+      },
+      {
+        "date": "2026-07-26",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 29,
+        "dow": 6,
+        "month": 7,
+        "day": 26
+      },
+      {
+        "date": "2026-07-27",
+        "count": 13,
+        "inRange": true,
+        "level": 3,
+        "week": 30,
+        "dow": 0,
+        "month": 7,
+        "day": 27
+      },
+      {
+        "date": "2026-07-28",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 30,
+        "dow": 1,
+        "month": 7,
+        "day": 28
+      },
+      {
+        "date": "2026-07-29",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 30,
+        "dow": 2,
+        "month": 7,
+        "day": 29
+      },
+      {
+        "date": "2026-07-30",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 30,
+        "dow": 3,
+        "month": 7,
+        "day": 30
+      },
+      {
+        "date": "2026-07-31",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 30,
+        "dow": 4,
+        "month": 7,
+        "day": 31
+      },
+      {
+        "date": "2026-08-01",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 30,
+        "dow": 5,
+        "month": 8,
+        "day": 1
+      },
+      {
+        "date": "2026-08-02",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 30,
+        "dow": 6,
+        "month": 8,
+        "day": 2
+      },
+      {
+        "date": "2026-08-03",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 31,
+        "dow": 0,
+        "month": 8,
+        "day": 3
+      },
+      {
+        "date": "2026-08-04",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 31,
+        "dow": 1,
+        "month": 8,
+        "day": 4
+      },
+      {
+        "date": "2026-08-05",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 31,
+        "dow": 2,
+        "month": 8,
+        "day": 5
+      },
+      {
+        "date": "2026-08-06",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 31,
+        "dow": 3,
+        "month": 8,
+        "day": 6
+      },
+      {
+        "date": "2026-08-07",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 31,
+        "dow": 4,
+        "month": 8,
+        "day": 7
+      },
+      {
+        "date": "2026-08-08",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 31,
+        "dow": 5,
+        "month": 8,
+        "day": 8
+      },
+      {
+        "date": "2026-08-09",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 31,
+        "dow": 6,
+        "month": 8,
+        "day": 9
+      },
+      {
+        "date": "2026-08-10",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 32,
+        "dow": 0,
+        "month": 8,
+        "day": 10
+      },
+      {
+        "date": "2026-08-11",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 32,
+        "dow": 1,
+        "month": 8,
+        "day": 11
+      },
+      {
+        "date": "2026-08-12",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 32,
+        "dow": 2,
+        "month": 8,
+        "day": 12
+      },
+      {
+        "date": "2026-08-13",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 32,
+        "dow": 3,
+        "month": 8,
+        "day": 13
+      },
+      {
+        "date": "2026-08-14",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 32,
+        "dow": 4,
+        "month": 8,
+        "day": 14
+      },
+      {
+        "date": "2026-08-15",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 32,
+        "dow": 5,
+        "month": 8,
+        "day": 15
+      },
+      {
+        "date": "2026-08-16",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 32,
+        "dow": 6,
+        "month": 8,
+        "day": 16
+      },
+      {
+        "date": "2026-08-17",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 33,
+        "dow": 0,
+        "month": 8,
+        "day": 17
+      },
+      {
+        "date": "2026-08-18",
+        "count": 3,
+        "inRange": true,
+        "level": 1,
+        "week": 33,
+        "dow": 1,
+        "month": 8,
+        "day": 18
+      },
+      {
+        "date": "2026-08-19",
+        "count": 10,
+        "inRange": true,
+        "level": 2,
+        "week": 33,
+        "dow": 2,
+        "month": 8,
+        "day": 19
+      },
+      {
+        "date": "2026-08-20",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 33,
+        "dow": 3,
+        "month": 8,
+        "day": 20
+      },
+      {
+        "date": "2026-08-21",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 33,
+        "dow": 4,
+        "month": 8,
+        "day": 21
+      },
+      {
+        "date": "2026-08-22",
+        "count": 6,
+        "inRange": true,
+        "level": 2,
+        "week": 33,
+        "dow": 5,
+        "month": 8,
+        "day": 22
+      },
+      {
+        "date": "2026-08-23",
+        "count": 5,
+        "inRange": true,
+        "level": 2,
+        "week": 33,
+        "dow": 6,
+        "month": 8,
+        "day": 23
+      },
+      {
+        "date": "2026-08-24",
+        "count": 4,
+        "inRange": true,
+        "level": 1,
+        "week": 34,
+        "dow": 0,
+        "month": 8,
+        "day": 24
+      },
+      {
+        "date": "2026-08-25",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 34,
+        "dow": 1,
+        "month": 8,
+        "day": 25
+      },
+      {
+        "date": "2026-08-26",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 34,
+        "dow": 2,
+        "month": 8,
+        "day": 26
+      },
+      {
+        "date": "2026-08-27",
+        "count": 27,
+        "inRange": true,
+        "level": 4,
+        "week": 34,
+        "dow": 3,
+        "month": 8,
+        "day": 27
+      },
+      {
+        "date": "2026-08-28",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 34,
+        "dow": 4,
+        "month": 8,
+        "day": 28
+      },
+      {
+        "date": "2026-08-29",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 34,
+        "dow": 5,
+        "month": 8,
+        "day": 29
+      },
+      {
+        "date": "2026-08-30",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 34,
+        "dow": 6,
+        "month": 8,
+        "day": 30
+      },
+      {
+        "date": "2026-08-31",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 35,
+        "dow": 0,
+        "month": 8,
+        "day": 31
+      },
+      {
+        "date": "2026-09-01",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 35,
+        "dow": 1,
+        "month": 9,
+        "day": 1
+      },
+      {
+        "date": "2026-09-02",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 35,
+        "dow": 2,
+        "month": 9,
+        "day": 2
+      },
+      {
+        "date": "2026-09-03",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 35,
+        "dow": 3,
+        "month": 9,
+        "day": 3
+      },
+      {
+        "date": "2026-09-04",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 35,
+        "dow": 4,
+        "month": 9,
+        "day": 4
+      },
+      {
+        "date": "2026-09-05",
+        "count": 51,
+        "inRange": true,
+        "level": 5,
+        "week": 35,
+        "dow": 5,
+        "month": 9,
+        "day": 5
+      },
+      {
+        "date": "2026-09-06",
+        "count": 8,
+        "inRange": true,
+        "level": 2,
+        "week": 35,
+        "dow": 6,
+        "month": 9,
+        "day": 6
+      },
+      {
+        "date": "2026-09-07",
+        "count": 2,
+        "inRange": true,
+        "level": 1,
+        "week": 36,
+        "dow": 0,
+        "month": 9,
+        "day": 7
+      },
+      {
+        "date": "2026-09-08",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 36,
+        "dow": 1,
+        "month": 9,
+        "day": 8
+      },
+      {
+        "date": "2026-09-09",
+        "count": 8,
+        "inRange": true,
+        "level": 2,
+        "week": 36,
+        "dow": 2,
+        "month": 9,
+        "day": 9
+      },
+      {
+        "date": "2026-09-10",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 36,
+        "dow": 3,
+        "month": 9,
+        "day": 10
+      },
+      {
+        "date": "2026-09-11",
+        "count": 21,
+        "inRange": true,
+        "level": 3,
+        "week": 36,
+        "dow": 4,
+        "month": 9,
+        "day": 11
+      },
+      {
+        "date": "2026-09-12",
+        "count": 1,
+        "inRange": true,
+        "level": 1,
+        "week": 36,
+        "dow": 5,
+        "month": 9,
+        "day": 12
+      },
+      {
+        "date": "2026-09-13",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 36,
+        "dow": 6,
+        "month": 9,
+        "day": 13
+      },
+      {
+        "date": "2026-09-14",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 37,
+        "dow": 0,
+        "month": 9,
+        "day": 14
+      },
+      {
+        "date": "2026-09-15",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 37,
+        "dow": 1,
+        "month": 9,
+        "day": 15
+      },
+      {
+        "date": "2026-09-16",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 37,
+        "dow": 2,
+        "month": 9,
+        "day": 16
+      },
+      {
+        "date": "2026-09-17",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 37,
+        "dow": 3,
+        "month": 9,
+        "day": 17
+      },
+      {
+        "date": "2026-09-18",
+        "count": 5,
+        "inRange": true,
+        "level": 2,
+        "week": 37,
+        "dow": 4,
+        "month": 9,
+        "day": 18
+      },
+      {
+        "date": "2026-09-19",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 37,
+        "dow": 5,
+        "month": 9,
+        "day": 19
+      },
+      {
+        "date": "2026-09-20",
+        "count": 2,
+        "inRange": true,
+        "level": 1,
+        "week": 37,
+        "dow": 6,
+        "month": 9,
+        "day": 20
+      },
+      {
+        "date": "2026-09-21",
+        "count": 38,
+        "inRange": true,
+        "level": 4,
+        "week": 38,
+        "dow": 0,
+        "month": 9,
+        "day": 21
+      },
+      {
+        "date": "2026-09-22",
+        "count": 10,
+        "inRange": true,
+        "level": 2,
+        "week": 38,
+        "dow": 1,
+        "month": 9,
+        "day": 22
+      },
+      {
+        "date": "2026-09-23",
+        "count": 4,
+        "inRange": true,
+        "level": 1,
+        "week": 38,
+        "dow": 2,
+        "month": 9,
+        "day": 23
+      },
+      {
+        "date": "2026-09-24",
+        "count": 8,
+        "inRange": true,
+        "level": 2,
+        "week": 38,
+        "dow": 3,
+        "month": 9,
+        "day": 24
+      },
+      {
+        "date": "2026-09-25",
+        "count": 2,
+        "inRange": true,
+        "level": 1,
+        "week": 38,
+        "dow": 4,
+        "month": 9,
+        "day": 25
+      },
+      {
+        "date": "2026-09-26",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 38,
+        "dow": 5,
+        "month": 9,
+        "day": 26
+      },
+      {
+        "date": "2026-09-27",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 38,
+        "dow": 6,
+        "month": 9,
+        "day": 27
+      },
+      {
+        "date": "2026-09-28",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 39,
+        "dow": 0,
+        "month": 9,
+        "day": 28
+      },
+      {
+        "date": "2026-09-29",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 39,
+        "dow": 1,
+        "month": 9,
+        "day": 29
+      },
+      {
+        "date": "2026-09-30",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 39,
+        "dow": 2,
+        "month": 9,
+        "day": 30
+      },
+      {
+        "date": "2026-10-01",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 39,
+        "dow": 3,
+        "month": 10,
+        "day": 1
+      },
+      {
+        "date": "2026-10-02",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 39,
+        "dow": 4,
+        "month": 10,
+        "day": 2
+      },
+      {
+        "date": "2026-10-03",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 39,
+        "dow": 5,
+        "month": 10,
+        "day": 3
+      },
+      {
+        "date": "2026-10-04",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 39,
+        "dow": 6,
+        "month": 10,
+        "day": 4
+      },
+      {
+        "date": "2026-10-05",
+        "count": 1,
+        "inRange": true,
+        "level": 1,
+        "week": 40,
+        "dow": 0,
+        "month": 10,
+        "day": 5
+      },
+      {
+        "date": "2026-10-06",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 40,
+        "dow": 1,
+        "month": 10,
+        "day": 6
+      },
+      {
+        "date": "2026-10-07",
+        "count": 2,
+        "inRange": true,
+        "level": 1,
+        "week": 40,
+        "dow": 2,
+        "month": 10,
+        "day": 7
+      },
+      {
+        "date": "2026-10-08",
+        "count": 22,
+        "inRange": true,
+        "level": 3,
+        "week": 40,
+        "dow": 3,
+        "month": 10,
+        "day": 8
+      },
+      {
+        "date": "2026-10-09",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 40,
+        "dow": 4,
+        "month": 10,
+        "day": 9
+      },
+      {
+        "date": "2026-10-10",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 40,
+        "dow": 5,
+        "month": 10,
+        "day": 10
+      },
+      {
+        "date": "2026-10-11",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 40,
+        "dow": 6,
+        "month": 10,
+        "day": 11
+      },
+      {
+        "date": "2026-10-12",
+        "count": 1,
+        "inRange": true,
+        "level": 1,
+        "week": 41,
+        "dow": 0,
+        "month": 10,
+        "day": 12
+      },
+      {
+        "date": "2026-10-13",
+        "count": 2,
+        "inRange": true,
+        "level": 1,
+        "week": 41,
+        "dow": 1,
+        "month": 10,
+        "day": 13
+      },
+      {
+        "date": "2026-10-14",
+        "count": 108,
+        "inRange": true,
+        "level": 5,
+        "week": 41,
+        "dow": 2,
+        "month": 10,
+        "day": 14
+      },
+      {
+        "date": "2026-10-15",
+        "count": 139,
+        "inRange": true,
+        "level": 5,
+        "week": 41,
+        "dow": 3,
+        "month": 10,
+        "day": 15
+      },
+      {
+        "date": "2026-10-16",
+        "count": 64,
+        "inRange": true,
+        "level": 5,
+        "week": 41,
+        "dow": 4,
+        "month": 10,
+        "day": 16
+      },
+      {
+        "date": "2026-10-17",
+        "count": 99,
+        "inRange": true,
+        "level": 5,
+        "week": 41,
+        "dow": 5,
+        "month": 10,
+        "day": 17
+      },
+      {
+        "date": "2026-10-18",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 41,
+        "dow": 6,
+        "month": 10,
+        "day": 18
+      },
+      {
+        "date": "2026-10-19",
+        "count": 12,
+        "inRange": true,
+        "level": 3,
+        "week": 42,
+        "dow": 0,
+        "month": 10,
+        "day": 19
+      },
+      {
+        "date": "2026-10-20",
+        "count": 32,
+        "inRange": true,
+        "level": 4,
+        "week": 42,
+        "dow": 1,
+        "month": 10,
+        "day": 20
+      },
+      {
+        "date": "2026-10-21",
+        "count": 5,
+        "inRange": true,
+        "level": 2,
+        "week": 42,
+        "dow": 2,
+        "month": 10,
+        "day": 21
+      },
+      {
+        "date": "2026-10-22",
+        "count": 119,
+        "inRange": true,
+        "level": 5,
+        "week": 42,
+        "dow": 3,
+        "month": 10,
+        "day": 22
+      },
+      {
+        "date": "2026-10-23",
+        "count": 16,
+        "inRange": true,
+        "level": 3,
+        "week": 42,
+        "dow": 4,
+        "month": 10,
+        "day": 23
+      },
+      {
+        "date": "2026-10-24",
+        "count": 24,
+        "inRange": true,
+        "level": 4,
+        "week": 42,
+        "dow": 5,
+        "month": 10,
+        "day": 24
+      },
+      {
+        "date": "2026-10-25",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 42,
+        "dow": 6,
+        "month": 10,
+        "day": 25
+      },
+      {
+        "date": "2026-10-26",
+        "count": 5,
+        "inRange": true,
+        "level": 2,
+        "week": 43,
+        "dow": 0,
+        "month": 10,
+        "day": 26
+      },
+      {
+        "date": "2026-10-27",
+        "count": 40,
+        "inRange": true,
+        "level": 4,
+        "week": 43,
+        "dow": 1,
+        "month": 10,
+        "day": 27
+      },
+      {
+        "date": "2026-10-28",
+        "count": 52,
+        "inRange": true,
+        "level": 5,
+        "week": 43,
+        "dow": 2,
+        "month": 10,
+        "day": 28
+      },
+      {
+        "date": "2026-10-29",
+        "count": 67,
+        "inRange": true,
+        "level": 5,
+        "week": 43,
+        "dow": 3,
+        "month": 10,
+        "day": 29
+      },
+      {
+        "date": "2026-10-30",
+        "count": 43,
+        "inRange": true,
+        "level": 4,
+        "week": 43,
+        "dow": 4,
+        "month": 10,
+        "day": 30
+      },
+      {
+        "date": "2026-10-31",
+        "count": 20,
+        "inRange": true,
+        "level": 3,
+        "week": 43,
+        "dow": 5,
+        "month": 10,
+        "day": 31
+      },
+      {
+        "date": "2026-11-01",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 43,
+        "dow": 6,
+        "month": 11,
+        "day": 1
+      },
+      {
+        "date": "2026-11-02",
+        "count": 191,
+        "inRange": true,
+        "level": 5,
+        "week": 44,
+        "dow": 0,
+        "month": 11,
+        "day": 2
+      },
+      {
+        "date": "2026-11-03",
+        "count": 42,
+        "inRange": true,
+        "level": 4,
+        "week": 44,
+        "dow": 1,
+        "month": 11,
+        "day": 3
+      },
+      {
+        "date": "2026-11-04",
+        "count": 10,
+        "inRange": true,
+        "level": 2,
+        "week": 44,
+        "dow": 2,
+        "month": 11,
+        "day": 4
+      },
+      {
+        "date": "2026-11-05",
+        "count": 4,
+        "inRange": true,
+        "level": 1,
+        "week": 44,
+        "dow": 3,
+        "month": 11,
+        "day": 5
+      },
+      {
+        "date": "2026-11-06",
+        "count": 52,
+        "inRange": true,
+        "level": 5,
+        "week": 44,
+        "dow": 4,
+        "month": 11,
+        "day": 6
+      },
+      {
+        "date": "2026-11-07",
+        "count": 4,
+        "inRange": true,
+        "level": 1,
+        "week": 44,
+        "dow": 5,
+        "month": 11,
+        "day": 7
+      },
+      {
+        "date": "2026-11-08",
+        "count": 13,
+        "inRange": true,
+        "level": 3,
+        "week": 44,
+        "dow": 6,
+        "month": 11,
+        "day": 8
+      },
+      {
+        "date": "2026-11-09",
+        "count": 29,
+        "inRange": true,
+        "level": 4,
+        "week": 45,
+        "dow": 0,
+        "month": 11,
+        "day": 9
+      },
+      {
+        "date": "2026-11-10",
+        "count": 29,
+        "inRange": true,
+        "level": 4,
+        "week": 45,
+        "dow": 1,
+        "month": 11,
+        "day": 10
+      },
+      {
+        "date": "2026-11-11",
+        "count": 16,
+        "inRange": true,
+        "level": 3,
+        "week": 45,
+        "dow": 2,
+        "month": 11,
+        "day": 11
+      },
+      {
+        "date": "2026-11-12",
+        "count": 10,
+        "inRange": true,
+        "level": 2,
+        "week": 45,
+        "dow": 3,
+        "month": 11,
+        "day": 12
+      },
+      {
+        "date": "2026-11-13",
+        "count": 21,
+        "inRange": true,
+        "level": 3,
+        "week": 45,
+        "dow": 4,
+        "month": 11,
+        "day": 13
+      },
+      {
+        "date": "2026-11-14",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 45,
+        "dow": 5,
+        "month": 11,
+        "day": 14
+      },
+      {
+        "date": "2026-11-15",
+        "count": 43,
+        "inRange": true,
+        "level": 5,
+        "week": 45,
+        "dow": 6,
+        "month": 11,
+        "day": 15
+      },
+      {
+        "date": "2026-11-16",
+        "count": 31,
+        "inRange": true,
+        "level": 4,
+        "week": 46,
+        "dow": 0,
+        "month": 11,
+        "day": 16
+      },
+      {
+        "date": "2026-11-17",
+        "count": 57,
+        "inRange": true,
+        "level": 5,
+        "week": 46,
+        "dow": 1,
+        "month": 11,
+        "day": 17
+      },
+      {
+        "date": "2026-11-18",
+        "count": 13,
+        "inRange": true,
+        "level": 3,
+        "week": 46,
+        "dow": 2,
+        "month": 11,
+        "day": 18
+      },
+      {
+        "date": "2026-11-19",
+        "count": 5,
+        "inRange": true,
+        "level": 2,
+        "week": 46,
+        "dow": 3,
+        "month": 11,
+        "day": 19
+      },
+      {
+        "date": "2026-11-20",
+        "count": 38,
+        "inRange": true,
+        "level": 4,
+        "week": 46,
+        "dow": 4,
+        "month": 11,
+        "day": 20
+      },
+      {
+        "date": "2026-11-21",
+        "count": 10,
+        "inRange": true,
+        "level": 3,
+        "week": 46,
+        "dow": 5,
+        "month": 11,
+        "day": 21
+      },
+      {
+        "date": "2026-11-22",
+        "count": 20,
+        "inRange": true,
+        "level": 3,
+        "week": 46,
+        "dow": 6,
+        "month": 11,
+        "day": 22
+      },
+      {
+        "date": "2026-11-23",
+        "count": 84,
+        "inRange": true,
+        "level": 5,
+        "week": 47,
+        "dow": 0,
+        "month": 11,
+        "day": 23
+      },
+      {
+        "date": "2026-11-24",
+        "count": 30,
+        "inRange": true,
+        "level": 4,
+        "week": 47,
+        "dow": 1,
+        "month": 11,
+        "day": 24
+      },
+      {
+        "date": "2026-11-25",
+        "count": 58,
+        "inRange": true,
+        "level": 5,
+        "week": 47,
+        "dow": 2,
+        "month": 11,
+        "day": 25
+      },
+      {
+        "date": "2026-11-26",
+        "count": 39,
+        "inRange": true,
+        "level": 4,
+        "week": 47,
+        "dow": 3,
+        "month": 11,
+        "day": 26
+      },
+      {
+        "date": "2026-11-27",
+        "count": 8,
+        "inRange": true,
+        "level": 2,
+        "week": 47,
+        "dow": 4,
+        "month": 11,
+        "day": 27
+      },
+      {
+        "date": "2026-11-28",
+        "count": 6,
+        "inRange": true,
+        "level": 2,
+        "week": 47,
+        "dow": 5,
+        "month": 11,
+        "day": 28
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 47,
+        "dow": 6,
+        "month": 11,
+        "day": 29
+      },
+      {
+        "date": "2026-11-30",
+        "count": 26,
+        "inRange": true,
+        "level": 4,
+        "week": 48,
+        "dow": 0,
+        "month": 11,
+        "day": 30
+      },
+      {
+        "date": "2026-12-01",
+        "count": 49,
+        "inRange": true,
+        "level": 5,
+        "week": 48,
+        "dow": 1,
+        "month": 12,
+        "day": 1
+      },
+      {
+        "date": "2026-12-02",
+        "count": 29,
+        "inRange": true,
+        "level": 4,
+        "week": 48,
+        "dow": 2,
+        "month": 12,
+        "day": 2
+      },
+      {
+        "date": "2026-12-03",
+        "count": 31,
+        "inRange": true,
+        "level": 4,
+        "week": 48,
+        "dow": 3,
+        "month": 12,
+        "day": 3
+      },
+      {
+        "date": "2026-12-04",
+        "count": 4,
+        "inRange": true,
+        "level": 2,
+        "week": 48,
+        "dow": 4,
+        "month": 12,
+        "day": 4
+      },
+      {
+        "date": "2026-12-05",
+        "count": 31,
+        "inRange": true,
+        "level": 4,
+        "week": 48,
+        "dow": 5,
+        "month": 12,
+        "day": 5
+      },
+      {
+        "date": "2026-12-06",
+        "count": 12,
+        "inRange": true,
+        "level": 3,
+        "week": 48,
+        "dow": 6,
+        "month": 12,
+        "day": 6
+      },
+      {
+        "date": "2026-12-07",
+        "count": 24,
+        "inRange": true,
+        "level": 4,
+        "week": 49,
+        "dow": 0,
+        "month": 12,
+        "day": 7
+      },
+      {
+        "date": "2026-12-08",
+        "count": 27,
+        "inRange": true,
+        "level": 4,
+        "week": 49,
+        "dow": 1,
+        "month": 12,
+        "day": 8
+      },
+      {
+        "date": "2026-12-09",
+        "count": 83,
+        "inRange": true,
+        "level": 5,
+        "week": 49,
+        "dow": 2,
+        "month": 12,
+        "day": 9
+      },
+      {
+        "date": "2026-12-10",
+        "count": 87,
+        "inRange": true,
+        "level": 5,
+        "week": 49,
+        "dow": 3,
+        "month": 12,
+        "day": 10
+      },
+      {
+        "date": "2026-12-11",
+        "count": 5,
+        "inRange": true,
+        "level": 2,
+        "week": 49,
+        "dow": 4,
+        "month": 12,
+        "day": 11
+      },
+      {
+        "date": "2026-12-12",
+        "count": 114,
+        "inRange": true,
+        "level": 5,
+        "week": 49,
+        "dow": 5,
+        "month": 12,
+        "day": 12
+      },
+      {
+        "date": "2026-12-13",
+        "count": 5,
+        "inRange": true,
+        "level": 2,
+        "week": 49,
+        "dow": 6,
+        "month": 12,
+        "day": 13
+      },
+      {
+        "date": "2026-12-14",
+        "count": 163,
+        "inRange": true,
+        "level": 5,
+        "week": 50,
+        "dow": 0,
+        "month": 12,
+        "day": 14
+      },
+      {
+        "date": "2026-12-15",
+        "count": 100,
+        "inRange": true,
+        "level": 5,
+        "week": 50,
+        "dow": 1,
+        "month": 12,
+        "day": 15
+      },
+      {
+        "date": "2026-12-16",
+        "count": 8,
+        "inRange": true,
+        "level": 2,
+        "week": 50,
+        "dow": 2,
+        "month": 12,
+        "day": 16
+      },
+      {
+        "date": "2026-12-17",
+        "count": 5,
+        "inRange": true,
+        "level": 2,
+        "week": 50,
+        "dow": 3,
+        "month": 12,
+        "day": 17
+      },
+      {
+        "date": "2026-12-18",
+        "count": 11,
+        "inRange": true,
+        "level": 3,
+        "week": 50,
+        "dow": 4,
+        "month": 12,
+        "day": 18
+      },
+      {
+        "date": "2026-12-19",
+        "count": 29,
+        "inRange": true,
+        "level": 4,
+        "week": 50,
+        "dow": 5,
+        "month": 12,
+        "day": 19
+      },
+      {
+        "date": "2026-12-20",
+        "count": 155,
+        "inRange": true,
+        "level": 5,
+        "week": 50,
+        "dow": 6,
+        "month": 12,
+        "day": 20
+      },
+      {
+        "date": "2026-12-21",
+        "count": 27,
+        "inRange": true,
+        "level": 4,
+        "week": 51,
+        "dow": 0,
+        "month": 12,
+        "day": 21
+      },
+      {
+        "date": "2026-12-22",
+        "count": 236,
+        "inRange": true,
+        "level": 5,
+        "week": 51,
+        "dow": 1,
+        "month": 12,
+        "day": 22
+      },
+      {
+        "date": "2026-12-23",
+        "count": 81,
+        "inRange": true,
+        "level": 5,
+        "week": 51,
+        "dow": 2,
+        "month": 12,
+        "day": 23
+      },
+      {
+        "date": "2026-12-24",
+        "count": 11,
+        "inRange": true,
+        "level": 3,
+        "week": 51,
+        "dow": 3,
+        "month": 12,
+        "day": 24
+      },
+      {
+        "date": "2026-12-25",
+        "count": 44,
+        "inRange": true,
+        "level": 5,
+        "week": 51,
+        "dow": 4,
+        "month": 12,
+        "day": 25
+      },
+      {
+        "date": "2026-12-26",
+        "count": 23,
+        "inRange": true,
+        "level": 3,
+        "week": 51,
+        "dow": 5,
+        "month": 12,
+        "day": 26
+      },
+      {
+        "date": "2026-12-27",
+        "count": 5,
+        "inRange": true,
+        "level": 2,
+        "week": 51,
+        "dow": 6,
+        "month": 12,
+        "day": 27
+      },
+      {
+        "date": "2026-12-28",
+        "count": 81,
+        "inRange": true,
+        "level": 5,
+        "week": 52,
+        "dow": 0,
+        "month": 12,
+        "day": 28
+      },
+      {
+        "date": "2026-12-29",
+        "count": 14,
+        "inRange": true,
+        "level": 3,
+        "week": 52,
+        "dow": 1,
+        "month": 12,
+        "day": 29
+      },
+      {
+        "date": "2026-12-30",
+        "count": 18,
+        "inRange": true,
+        "level": 3,
+        "week": 52,
+        "dow": 2,
+        "month": 12,
+        "day": 30
+      },
+      {
+        "date": "2026-12-31",
+        "count": 0,
+        "inRange": true,
+        "level": 0,
+        "week": 52,
+        "dow": 3,
+        "month": 12,
+        "day": 31
+      },
+      {
+        "date": "2027-01-01",
+        "count": null,
+        "inRange": false,
+        "level": null,
+        "week": 52,
+        "dow": 4,
+        "month": 1,
+        "day": 1
+      },
+      {
+        "date": "2027-01-02",
+        "count": null,
+        "inRange": false,
+        "level": null,
+        "week": 52,
+        "dow": 5,
+        "month": 1,
+        "day": 2
+      },
+      {
+        "date": "2027-01-03",
+        "count": null,
+        "inRange": false,
+        "level": null,
+        "week": 52,
+        "dow": 6,
+        "month": 1,
+        "day": 3
+      }
+    ],
+    "firstDay": "2026-01-01",
+    "lastDay": "2026-12-31"
+  },
+  "hourly": [
+    {
+      "hour": 0,
+      "count": 211,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 71,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 1,
+      "count": 86,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 54,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 2,
+      "count": 0,
+      "topSpeaker": null,
+      "topSpeakerCount": 0,
+      "topSpeakerAvatar": null
+    },
+    {
+      "hour": 3,
+      "count": 0,
+      "topSpeaker": null,
+      "topSpeakerCount": 0,
+      "topSpeakerAvatar": null
+    },
+    {
+      "hour": 4,
+      "count": 0,
+      "topSpeaker": null,
+      "topSpeakerCount": 0,
+      "topSpeakerAvatar": null
+    },
+    {
+      "hour": 5,
+      "count": 0,
+      "topSpeaker": null,
+      "topSpeakerCount": 0,
+      "topSpeakerAvatar": null
+    },
+    {
+      "hour": 6,
+      "count": 0,
+      "topSpeaker": null,
+      "topSpeakerCount": 0,
+      "topSpeakerAvatar": null
+    },
+    {
+      "hour": 7,
+      "count": 2,
+      "topSpeaker": "湖大电气",
+      "topSpeakerCount": 2,
+      "topSpeakerAvatar": "media/avatars/3d51c615c7370cdb.webp"
+    },
+    {
+      "hour": 8,
+      "count": 48,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 13,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 9,
+      "count": 105,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 32,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 10,
+      "count": 282,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 102,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 11,
+      "count": 383,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 124,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 12,
+      "count": 329,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 132,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 13,
+      "count": 216,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 81,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 14,
+      "count": 222,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 48,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 15,
+      "count": 239,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 85,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 16,
+      "count": 310,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 137,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 17,
+      "count": 388,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 126,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 18,
+      "count": 552,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 178,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 19,
+      "count": 363,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 107,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 20,
+      "count": 415,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 138,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 21,
+      "count": 597,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 196,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 22,
+      "count": 455,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 148,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    },
+    {
+      "hour": 23,
+      "count": 395,
+      "topSpeaker": "Capybara",
+      "topSpeakerCount": 130,
+      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+    }
+  ],
+  "people": [
+    {
+      "id": "u_v9FhjgScmUqGAWS_bik5FQ",
+      "name": "Capybara",
+      "avatar": "media/avatars/df8c31575f19eb6e.webp",
+      "count": 1902,
+      "share": 34,
+      "chars": 18430,
+      "avgChars": 9.7,
+      "stickers": 283,
+      "photos": 140,
+      "images": 423,
+      "night": 255,
+      "activeDays": 158,
+      "longestStreak": 18,
+      "repliesSent": 106,
+      "repliesReceived": 86,
+      "links": 31,
+      "firstOfDay": 64,
+      "lastOfDay": 35,
+      "recalls": 65,
+      "longestLen": 4455
+    },
+    {
+      "id": "u_RnDw4qJffXg30n1H98xR_g",
+      "name": "H C Z",
+      "avatar": "media/avatars/09c6b213209a31a2.webp",
+      "count": 1370,
+      "share": 24.5,
+      "chars": 10130,
+      "avgChars": 7.4,
+      "stickers": 94,
+      "photos": 100,
+      "images": 194,
+      "night": 202,
+      "activeDays": 176,
+      "longestStreak": 9,
+      "repliesSent": 144,
+      "repliesReceived": 87,
+      "links": 36,
+      "firstOfDay": 67,
+      "lastOfDay": 79,
+      "recalls": 26,
+      "longestLen": 199
+    },
+    {
+      "id": "u_DypBPk7aZPvWNUlX6VYr1A",
+      "name": "DYZ",
+      "avatar": "media/avatars/e721c743a2e7cf13.webp",
+      "count": 795,
+      "share": 14.2,
+      "chars": 6937,
+      "avgChars": 8.7,
+      "stickers": 131,
+      "photos": 105,
+      "images": 236,
+      "night": 73,
+      "activeDays": 90,
+      "longestStreak": 6,
+      "repliesSent": 13,
+      "repliesReceived": 53,
+      "links": 1,
+      "firstOfDay": 29,
+      "lastOfDay": 14,
+      "recalls": 1,
+      "longestLen": 1449
+    },
+    {
+      "id": "u_oMiUZ-5Aid8TnRKPhwSVug",
+      "name": "艾矣",
+      "avatar": "media/avatars/538d42940042bce5.webp",
+      "count": 461,
+      "share": 8.2,
+      "chars": 7287,
+      "avgChars": 15.8,
+      "stickers": 66,
+      "photos": 11,
+      "images": 77,
+      "night": 85,
+      "activeDays": 92,
+      "longestStreak": 7,
+      "repliesSent": 24,
+      "repliesReceived": 20,
+      "links": 3,
+      "firstOfDay": 13,
+      "lastOfDay": 18,
+      "recalls": 9,
+      "longestLen": 4455
+    },
+    {
+      "id": "u_7xGg7FW842KVKDCCFBXspQ",
+      "name": "。",
+      "avatar": "media/avatars/1614b092e0cb7c11.webp",
+      "count": 239,
+      "share": 4.3,
+      "chars": 673,
+      "avgChars": 2.8,
+      "stickers": 112,
+      "photos": 7,
+      "images": 119,
+      "night": 7,
+      "activeDays": 77,
+      "longestStreak": 11,
+      "repliesSent": 2,
+      "repliesReceived": 9,
+      "links": 0,
+      "firstOfDay": 7,
+      "lastOfDay": 24,
+      "recalls": 4,
+      "longestLen": 25
+    },
+    {
+      "id": "u_0-HlCcI4hlRgYAocH0ir4g",
+      "name": "winson",
+      "avatar": "media/avatars/039db8ed0b185c5b.webp",
+      "count": 211,
+      "share": 3.8,
+      "chars": 1300,
+      "avgChars": 6.2,
+      "stickers": 12,
+      "photos": 9,
+      "images": 21,
+      "night": 33,
+      "activeDays": 51,
+      "longestStreak": 5,
+      "repliesSent": 27,
+      "repliesReceived": 11,
+      "links": 0,
+      "firstOfDay": 0,
+      "lastOfDay": 6,
+      "recalls": 6,
+      "longestLen": 37
+    },
+    {
+      "id": "u_CD2ymwEBwoq9cFHh4vxL9Q",
+      "name": "Jiahe Fu",
+      "avatar": "media/avatars/72614a89f22b18c4.webp",
+      "count": 208,
+      "share": 3.7,
+      "chars": 1390,
+      "avgChars": 6.7,
+      "stickers": 0,
+      "photos": 12,
+      "images": 12,
+      "night": 12,
+      "activeDays": 41,
+      "longestStreak": 4,
+      "repliesSent": 6,
+      "repliesReceived": 11,
+      "links": 3,
+      "firstOfDay": 6,
+      "lastOfDay": 8,
+      "recalls": 0,
+      "longestLen": 34
+    },
+    {
+      "id": "u_uIXXpsaDPjkzUk1T4kwX6Q",
+      "name": "念",
+      "avatar": "media/avatars/f499d9d210ec0d60.webp",
+      "count": 141,
+      "share": 2.5,
+      "chars": 801,
+      "avgChars": 5.7,
+      "stickers": 19,
+      "photos": 1,
+      "images": 20,
+      "night": 0,
+      "activeDays": 23,
+      "longestStreak": 3,
+      "repliesSent": 19,
+      "repliesReceived": 13,
+      "links": 0,
+      "firstOfDay": 0,
+      "lastOfDay": 2,
+      "recalls": 3,
+      "longestLen": 34
+    },
+    {
+      "id": "u_j4VZNLndwxryd0uUEIlxtQ",
+      "name": "湖大电气",
+      "avatar": "media/avatars/3d51c615c7370cdb.webp",
+      "count": 83,
+      "share": 1.5,
+      "chars": 386,
+      "avgChars": 4.7,
+      "stickers": 17,
+      "photos": 5,
+      "images": 22,
+      "night": 0,
+      "activeDays": 6,
+      "longestStreak": 1,
+      "repliesSent": 15,
+      "repliesReceived": 3,
+      "links": 0,
+      "firstOfDay": 3,
+      "lastOfDay": 1,
+      "recalls": 0,
+      "longestLen": 17
+    },
+    {
+      "id": "u_egVfkdv6lUmdK1xzU4wwzA",
+      "name": "🐱🐱",
+      "avatar": "media/avatars/c14175e0db55266e.webp",
+      "count": 62,
+      "share": 1.1,
+      "chars": 362,
+      "avgChars": 5.8,
+      "stickers": 4,
+      "photos": 4,
+      "images": 8,
+      "night": 14,
+      "activeDays": 11,
+      "longestStreak": 2,
+      "repliesSent": 2,
+      "repliesReceived": 13,
+      "links": 0,
+      "firstOfDay": 0,
+      "lastOfDay": 0,
+      "recalls": 0,
+      "longestLen": 16
+    },
+    {
+      "id": "u_JSydoFqXN7Gry1QLjHJGIA",
+      "name": "Vincentliu",
+      "avatar": "media/avatars/b248a32e6e274c88.webp",
+      "count": 62,
+      "share": 1.1,
+      "chars": 1048,
+      "avgChars": 16.9,
+      "stickers": 4,
+      "photos": 6,
+      "images": 10,
+      "night": 6,
+      "activeDays": 18,
+      "longestStreak": 3,
+      "repliesSent": 1,
+      "repliesReceived": 5,
+      "links": 0,
+      "firstOfDay": 3,
+      "lastOfDay": 2,
+      "recalls": 1,
+      "longestLen": 775
+    },
+    {
+      "id": "u_fn7ObStjVBW-xkaCbsbrGg",
+      "name": "WKR",
+      "avatar": "media/avatars/bb216edcce80b0b1.webp",
+      "count": 41,
+      "share": 0.7,
+      "chars": 342,
+      "avgChars": 8.3,
+      "stickers": 7,
+      "photos": 1,
+      "images": 8,
+      "night": 5,
+      "activeDays": 17,
+      "longestStreak": 3,
+      "repliesSent": 1,
+      "repliesReceived": 4,
+      "links": 0,
+      "firstOfDay": 2,
+      "lastOfDay": 5,
+      "recalls": 0,
+      "longestLen": 23
+    },
+    {
+      "id": "u_GyXJlnGMx4VK4HrwGdiVPw",
+      "name": "Perry.",
+      "avatar": "media/avatars/88f37731c6b8c8cd.webp",
+      "count": 7,
+      "share": 0.1,
+      "chars": 14,
+      "avgChars": 2,
+      "stickers": 0,
+      "photos": 1,
+      "images": 1,
+      "night": 0,
+      "activeDays": 1,
+      "longestStreak": 1,
+      "repliesSent": 0,
+      "repliesReceived": 1,
+      "links": 0,
+      "firstOfDay": 0,
+      "lastOfDay": 0,
+      "recalls": 0,
+      "longestLen": 4
+    },
+    {
+      "id": "u_mXlcughcqelyVuKAnXBAcg",
+      "name": "装棣卿",
+      "avatar": "media/avatars/799a9e888ef30bd8.webp",
+      "count": 5,
+      "share": 0.1,
+      "chars": 12,
+      "avgChars": 2.4,
+      "stickers": 2,
+      "photos": 0,
+      "images": 2,
+      "night": 0,
+      "activeDays": 2,
+      "longestStreak": 2,
+      "repliesSent": 0,
+      "repliesReceived": 0,
+      "links": 0,
+      "firstOfDay": 0,
+      "lastOfDay": 0,
+      "recalls": 0,
+      "longestLen": 7
+    },
+    {
+      "id": "u_uSUszSwOmAtg4iLq-BIH7A",
+      "name": "L",
+      "avatar": "media/avatars/7205cf6cdd16653f.webp",
+      "count": 4,
+      "share": 0.1,
+      "chars": 11,
+      "avgChars": 2.8,
+      "stickers": 0,
+      "photos": 0,
+      "images": 0,
+      "night": 0,
+      "activeDays": 2,
+      "longestStreak": 1,
+      "repliesSent": 0,
+      "repliesReceived": 0,
+      "links": 0,
+      "firstOfDay": 0,
+      "lastOfDay": 0,
+      "recalls": 0,
+      "longestLen": 6
+    },
+    {
+      "id": "u_hZkUS3GCgaQWnero554Sfg",
+      "name": "尼古比古马",
+      "avatar": "media/avatars/0937f7b477bbdb6e.webp",
+      "count": 3,
+      "share": 0.1,
+      "chars": 12,
+      "avgChars": 4,
+      "stickers": 1,
+      "photos": 0,
+      "images": 1,
+      "night": 0,
+      "activeDays": 1,
+      "longestStreak": 1,
+      "repliesSent": 0,
+      "repliesReceived": 3,
+      "links": 0,
+      "firstOfDay": 0,
+      "lastOfDay": 0,
+      "recalls": 0,
+      "longestLen": 8
+    },
+    {
+      "id": "u_PohohMXRvn-8yddWYqiNdA",
+      "name": "lielang",
+      "avatar": "media/avatars/f81e854b96380d0c.webp",
+      "count": 2,
+      "share": 0,
+      "chars": 8,
+      "avgChars": 4,
+      "stickers": 0,
+      "photos": 0,
+      "images": 0,
+      "night": 0,
+      "activeDays": 1,
+      "longestStreak": 1,
+      "repliesSent": 0,
+      "repliesReceived": 0,
+      "links": 0,
+      "firstOfDay": 0,
+      "lastOfDay": 0,
+      "recalls": 0,
+      "longestLen": 4
+    },
+    {
+      "id": "u_yOj4J2XmrvrYlqYNL9hObA",
+      "name": "清风浊酒",
+      "avatar": "media/avatars/5aad93c1abf7586a.webp",
+      "count": 1,
+      "share": 0,
+      "chars": 0,
+      "avgChars": 0,
+      "stickers": 1,
+      "photos": 0,
+      "images": 1,
+      "night": 0,
+      "activeDays": 1,
+      "longestStreak": 1,
+      "repliesSent": 0,
+      "repliesReceived": 0,
+      "links": 0,
+      "firstOfDay": 0,
+      "lastOfDay": 0,
+      "recalls": 0,
+      "longestLen": 0
+    },
+    {
+      "id": "u_iBKo1oYO786jRCIlE_oVSw",
+      "name": "Ηн₥",
+      "avatar": "media/avatars/f3e55beb70d4a7e5.webp",
+      "count": 1,
+      "share": 0,
+      "chars": 0,
+      "avgChars": 0,
+      "stickers": 1,
+      "photos": 0,
+      "images": 1,
+      "night": 0,
+      "activeDays": 1,
+      "longestStreak": 1,
+      "repliesSent": 0,
+      "repliesReceived": 0,
+      "links": 0,
+      "firstOfDay": 0,
+      "lastOfDay": 0,
+      "recalls": 0,
+      "longestLen": 0
+    }
+  ],
+  "rankings": {
+    "messages": [
+      {
+        "id": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "name": "Capybara",
+        "avatar": "media/avatars/df8c31575f19eb6e.webp",
+        "value": 1902,
+        "secondary": "34%"
+      },
+      {
+        "id": "u_RnDw4qJffXg30n1H98xR_g",
+        "name": "H C Z",
+        "avatar": "media/avatars/09c6b213209a31a2.webp",
+        "value": 1370,
+        "secondary": "24.5%"
+      },
+      {
+        "id": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "name": "DYZ",
+        "avatar": "media/avatars/e721c743a2e7cf13.webp",
+        "value": 795,
+        "secondary": "14.2%"
+      },
+      {
+        "id": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "name": "艾矣",
+        "avatar": "media/avatars/538d42940042bce5.webp",
+        "value": 461,
+        "secondary": "8.2%"
+      },
+      {
+        "id": "u_7xGg7FW842KVKDCCFBXspQ",
+        "name": "。",
+        "avatar": "media/avatars/1614b092e0cb7c11.webp",
+        "value": 239,
+        "secondary": "4.3%"
+      },
+      {
+        "id": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "name": "winson",
+        "avatar": "media/avatars/039db8ed0b185c5b.webp",
+        "value": 211,
+        "secondary": "3.8%"
+      },
+      {
+        "id": "u_CD2ymwEBwoq9cFHh4vxL9Q",
+        "name": "Jiahe Fu",
+        "avatar": "media/avatars/72614a89f22b18c4.webp",
+        "value": 208,
+        "secondary": "3.7%"
+      },
+      {
+        "id": "u_uIXXpsaDPjkzUk1T4kwX6Q",
+        "name": "念",
+        "avatar": "media/avatars/f499d9d210ec0d60.webp",
+        "value": 141,
+        "secondary": "2.5%"
+      }
+    ],
+    "chars": [
+      {
+        "id": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "name": "Capybara",
+        "avatar": "media/avatars/df8c31575f19eb6e.webp",
+        "value": 18430,
+        "secondary": "9.7 字/条"
+      },
+      {
+        "id": "u_RnDw4qJffXg30n1H98xR_g",
+        "name": "H C Z",
+        "avatar": "media/avatars/09c6b213209a31a2.webp",
+        "value": 10130,
+        "secondary": "7.4 字/条"
+      },
+      {
+        "id": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "name": "艾矣",
+        "avatar": "media/avatars/538d42940042bce5.webp",
+        "value": 7287,
+        "secondary": "15.8 字/条"
+      },
+      {
+        "id": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "name": "DYZ",
+        "avatar": "media/avatars/e721c743a2e7cf13.webp",
+        "value": 6937,
+        "secondary": "8.7 字/条"
+      },
+      {
+        "id": "u_CD2ymwEBwoq9cFHh4vxL9Q",
+        "name": "Jiahe Fu",
+        "avatar": "media/avatars/72614a89f22b18c4.webp",
+        "value": 1390,
+        "secondary": "6.7 字/条"
+      },
+      {
+        "id": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "name": "winson",
+        "avatar": "media/avatars/039db8ed0b185c5b.webp",
+        "value": 1300,
+        "secondary": "6.2 字/条"
+      },
+      {
+        "id": "u_JSydoFqXN7Gry1QLjHJGIA",
+        "name": "Vincentliu",
+        "avatar": "media/avatars/b248a32e6e274c88.webp",
+        "value": 1048,
+        "secondary": "16.9 字/条"
+      },
+      {
+        "id": "u_uIXXpsaDPjkzUk1T4kwX6Q",
+        "name": "念",
+        "avatar": "media/avatars/f499d9d210ec0d60.webp",
+        "value": 801,
+        "secondary": "5.7 字/条"
+      }
+    ],
+    "stickers": [
+      {
+        "id": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "name": "Capybara",
+        "avatar": "media/avatars/df8c31575f19eb6e.webp",
+        "value": 283,
+        "secondary": null
+      },
+      {
+        "id": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "name": "DYZ",
+        "avatar": "media/avatars/e721c743a2e7cf13.webp",
+        "value": 131,
+        "secondary": null
+      },
+      {
+        "id": "u_7xGg7FW842KVKDCCFBXspQ",
+        "name": "。",
+        "avatar": "media/avatars/1614b092e0cb7c11.webp",
+        "value": 112,
+        "secondary": null
+      },
+      {
+        "id": "u_RnDw4qJffXg30n1H98xR_g",
+        "name": "H C Z",
+        "avatar": "media/avatars/09c6b213209a31a2.webp",
+        "value": 94,
+        "secondary": null
+      },
+      {
+        "id": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "name": "艾矣",
+        "avatar": "media/avatars/538d42940042bce5.webp",
+        "value": 66,
+        "secondary": null
+      },
+      {
+        "id": "u_uIXXpsaDPjkzUk1T4kwX6Q",
+        "name": "念",
+        "avatar": "media/avatars/f499d9d210ec0d60.webp",
+        "value": 19,
+        "secondary": null
+      },
+      {
+        "id": "u_j4VZNLndwxryd0uUEIlxtQ",
+        "name": "湖大电气",
+        "avatar": "media/avatars/3d51c615c7370cdb.webp",
+        "value": 17,
+        "secondary": null
+      },
+      {
+        "id": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "name": "winson",
+        "avatar": "media/avatars/039db8ed0b185c5b.webp",
+        "value": 12,
+        "secondary": null
+      }
+    ],
+    "repliesReceived": [
+      {
+        "id": "u_RnDw4qJffXg30n1H98xR_g",
+        "name": "H C Z",
+        "avatar": "media/avatars/09c6b213209a31a2.webp",
+        "value": 87,
+        "secondary": null
+      },
+      {
+        "id": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "name": "Capybara",
+        "avatar": "media/avatars/df8c31575f19eb6e.webp",
+        "value": 86,
+        "secondary": null
+      },
+      {
+        "id": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "name": "DYZ",
+        "avatar": "media/avatars/e721c743a2e7cf13.webp",
+        "value": 53,
+        "secondary": null
+      },
+      {
+        "id": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "name": "艾矣",
+        "avatar": "media/avatars/538d42940042bce5.webp",
+        "value": 20,
+        "secondary": null
+      },
+      {
+        "id": "u_uIXXpsaDPjkzUk1T4kwX6Q",
+        "name": "念",
+        "avatar": "media/avatars/f499d9d210ec0d60.webp",
+        "value": 13,
+        "secondary": null
+      },
+      {
+        "id": "u_egVfkdv6lUmdK1xzU4wwzA",
+        "name": "🐱🐱",
+        "avatar": "media/avatars/c14175e0db55266e.webp",
+        "value": 13,
+        "secondary": null
+      },
+      {
+        "id": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "name": "winson",
+        "avatar": "media/avatars/039db8ed0b185c5b.webp",
+        "value": 11,
+        "secondary": null
+      },
+      {
+        "id": "u_CD2ymwEBwoq9cFHh4vxL9Q",
+        "name": "Jiahe Fu",
+        "avatar": "media/avatars/72614a89f22b18c4.webp",
+        "value": 11,
+        "secondary": null
+      }
+    ],
+    "night": [
+      {
+        "id": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "name": "Capybara",
+        "avatar": "media/avatars/df8c31575f19eb6e.webp",
+        "value": 255,
+        "secondary": null
+      },
+      {
+        "id": "u_RnDw4qJffXg30n1H98xR_g",
+        "name": "H C Z",
+        "avatar": "media/avatars/09c6b213209a31a2.webp",
+        "value": 202,
+        "secondary": null
+      },
+      {
+        "id": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "name": "艾矣",
+        "avatar": "media/avatars/538d42940042bce5.webp",
+        "value": 85,
+        "secondary": null
+      },
+      {
+        "id": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "name": "DYZ",
+        "avatar": "media/avatars/e721c743a2e7cf13.webp",
+        "value": 73,
+        "secondary": null
+      },
+      {
+        "id": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "name": "winson",
+        "avatar": "media/avatars/039db8ed0b185c5b.webp",
+        "value": 33,
+        "secondary": null
+      },
+      {
+        "id": "u_egVfkdv6lUmdK1xzU4wwzA",
+        "name": "🐱🐱",
+        "avatar": "media/avatars/c14175e0db55266e.webp",
+        "value": 14,
+        "secondary": null
+      },
+      {
+        "id": "u_CD2ymwEBwoq9cFHh4vxL9Q",
+        "name": "Jiahe Fu",
+        "avatar": "media/avatars/72614a89f22b18c4.webp",
+        "value": 12,
+        "secondary": null
+      },
+      {
+        "id": "u_7xGg7FW842KVKDCCFBXspQ",
+        "name": "。",
+        "avatar": "media/avatars/1614b092e0cb7c11.webp",
+        "value": 7,
+        "secondary": null
+      }
+    ],
+    "activeDays": [
+      {
+        "id": "u_RnDw4qJffXg30n1H98xR_g",
+        "name": "H C Z",
+        "avatar": "media/avatars/09c6b213209a31a2.webp",
+        "value": 176,
+        "secondary": null
+      },
+      {
+        "id": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "name": "Capybara",
+        "avatar": "media/avatars/df8c31575f19eb6e.webp",
+        "value": 158,
+        "secondary": null
+      },
+      {
+        "id": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "name": "艾矣",
+        "avatar": "media/avatars/538d42940042bce5.webp",
+        "value": 92,
+        "secondary": null
+      },
+      {
+        "id": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "name": "DYZ",
+        "avatar": "media/avatars/e721c743a2e7cf13.webp",
+        "value": 90,
+        "secondary": null
+      },
+      {
+        "id": "u_7xGg7FW842KVKDCCFBXspQ",
+        "name": "。",
+        "avatar": "media/avatars/1614b092e0cb7c11.webp",
+        "value": 77,
+        "secondary": null
+      },
+      {
+        "id": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "name": "winson",
+        "avatar": "media/avatars/039db8ed0b185c5b.webp",
+        "value": 51,
+        "secondary": null
+      },
+      {
+        "id": "u_CD2ymwEBwoq9cFHh4vxL9Q",
+        "name": "Jiahe Fu",
+        "avatar": "media/avatars/72614a89f22b18c4.webp",
+        "value": 41,
+        "secondary": null
+      },
+      {
+        "id": "u_uIXXpsaDPjkzUk1T4kwX6Q",
+        "name": "念",
+        "avatar": "media/avatars/f499d9d210ec0d60.webp",
+        "value": 23,
+        "secondary": null
+      }
+    ]
+  },
+  "network": {
+    "nodes": [
+      {
+        "id": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "name": "Capybara",
+        "avatar": "media/avatars/df8c31575f19eb6e.webp",
+        "count": 1902,
+        "outTotal": 97,
+        "inTotal": 86,
+        "topOut": {
+          "name": "H C Z",
+          "count": 49
+        },
+        "topIn": {
+          "name": "H C Z",
+          "count": 46
+        }
+      },
+      {
+        "id": "u_RnDw4qJffXg30n1H98xR_g",
+        "name": "H C Z",
+        "avatar": "media/avatars/09c6b213209a31a2.webp",
+        "count": 1370,
+        "outTotal": 117,
+        "inTotal": 87,
+        "topOut": {
+          "name": "Capybara",
+          "count": 46
+        },
+        "topIn": {
+          "name": "Capybara",
+          "count": 49
+        }
+      },
+      {
+        "id": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "name": "DYZ",
+        "avatar": "media/avatars/e721c743a2e7cf13.webp",
+        "count": 795,
+        "outTotal": 13,
+        "inTotal": 53,
+        "topOut": {
+          "name": "H C Z",
+          "count": 9
+        },
+        "topIn": {
+          "name": "H C Z",
+          "count": 30
+        }
+      },
+      {
+        "id": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "name": "艾矣",
+        "avatar": "media/avatars/538d42940042bce5.webp",
+        "count": 461,
+        "outTotal": 23,
+        "inTotal": 20,
+        "topOut": {
+          "name": "DYZ",
+          "count": 9
+        },
+        "topIn": {
+          "name": "H C Z",
+          "count": 10
+        }
+      },
+      {
+        "id": "u_7xGg7FW842KVKDCCFBXspQ",
+        "name": "。",
+        "avatar": "media/avatars/1614b092e0cb7c11.webp",
+        "count": 239,
+        "outTotal": 2,
+        "inTotal": 9,
+        "topOut": {
+          "name": "Capybara",
+          "count": 1
+        },
+        "topIn": {
+          "name": "Capybara",
+          "count": 6
+        }
+      },
+      {
+        "id": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "name": "winson",
+        "avatar": "media/avatars/039db8ed0b185c5b.webp",
+        "count": 211,
+        "outTotal": 26,
+        "inTotal": 11,
+        "topOut": {
+          "name": "Capybara",
+          "count": 12
+        },
+        "topIn": {
+          "name": "Capybara",
+          "count": 4
+        }
+      },
+      {
+        "id": "u_CD2ymwEBwoq9cFHh4vxL9Q",
+        "name": "Jiahe Fu",
+        "avatar": "media/avatars/72614a89f22b18c4.webp",
+        "count": 208,
+        "outTotal": 4,
+        "inTotal": 11,
+        "topOut": {
+          "name": "H C Z",
+          "count": 2
+        },
+        "topIn": {
+          "name": "H C Z",
+          "count": 5
+        }
+      },
+      {
+        "id": "u_uIXXpsaDPjkzUk1T4kwX6Q",
+        "name": "念",
+        "avatar": "media/avatars/f499d9d210ec0d60.webp",
+        "count": 141,
+        "outTotal": 19,
+        "inTotal": 13,
+        "topOut": {
+          "name": "H C Z",
+          "count": 8
+        },
+        "topIn": {
+          "name": "H C Z",
+          "count": 7
+        }
+      },
+      {
+        "id": "u_j4VZNLndwxryd0uUEIlxtQ",
+        "name": "湖大电气",
+        "avatar": "media/avatars/3d51c615c7370cdb.webp",
+        "count": 83,
+        "outTotal": 14,
+        "inTotal": 3,
+        "topOut": {
+          "name": "Capybara",
+          "count": 10
+        },
+        "topIn": {
+          "name": "Capybara",
+          "count": 3
+        }
+      },
+      {
+        "id": "u_egVfkdv6lUmdK1xzU4wwzA",
+        "name": "🐱🐱",
+        "avatar": "media/avatars/c14175e0db55266e.webp",
+        "count": 62,
+        "outTotal": 2,
+        "inTotal": 13,
+        "topOut": {
+          "name": "H C Z",
+          "count": 2
+        },
+        "topIn": {
+          "name": "H C Z",
+          "count": 8
+        }
+      },
+      {
+        "id": "u_JSydoFqXN7Gry1QLjHJGIA",
+        "name": "Vincentliu",
+        "avatar": "media/avatars/b248a32e6e274c88.webp",
+        "count": 62,
+        "outTotal": 1,
+        "inTotal": 5,
+        "topOut": {
+          "name": "🐱🐱",
+          "count": 1
+        },
+        "topIn": {
+          "name": "H C Z",
+          "count": 2
+        }
+      },
+      {
+        "id": "u_fn7ObStjVBW-xkaCbsbrGg",
+        "name": "WKR",
+        "avatar": "media/avatars/bb216edcce80b0b1.webp",
+        "count": 41,
+        "outTotal": 1,
+        "inTotal": 4,
+        "topOut": {
+          "name": "H C Z",
+          "count": 1
+        },
+        "topIn": {
+          "name": "H C Z",
+          "count": 4
+        }
+      },
+      {
+        "id": "u_GyXJlnGMx4VK4HrwGdiVPw",
+        "name": "Perry.",
+        "avatar": "media/avatars/88f37731c6b8c8cd.webp",
+        "count": 7,
+        "outTotal": 0,
+        "inTotal": 1,
+        "topOut": null,
+        "topIn": {
+          "name": "艾矣",
+          "count": 1
+        }
+      },
+      {
+        "id": "u_mXlcughcqelyVuKAnXBAcg",
+        "name": "装棣卿",
+        "avatar": "media/avatars/799a9e888ef30bd8.webp",
+        "count": 5,
+        "outTotal": 0,
+        "inTotal": 0,
+        "topOut": null,
+        "topIn": null
+      },
+      {
+        "id": "u_uSUszSwOmAtg4iLq-BIH7A",
+        "name": "L",
+        "avatar": "media/avatars/7205cf6cdd16653f.webp",
+        "count": 4,
+        "outTotal": 0,
+        "inTotal": 0,
+        "topOut": null,
+        "topIn": null
+      },
+      {
+        "id": "u_hZkUS3GCgaQWnero554Sfg",
+        "name": "尼古比古马",
+        "avatar": "media/avatars/0937f7b477bbdb6e.webp",
+        "count": 3,
+        "outTotal": 0,
+        "inTotal": 3,
+        "topOut": null,
+        "topIn": {
+          "name": "Capybara",
+          "count": 2
+        }
+      },
+      {
+        "id": "u_PohohMXRvn-8yddWYqiNdA",
+        "name": "lielang",
+        "avatar": "media/avatars/f81e854b96380d0c.webp",
+        "count": 2,
+        "outTotal": 0,
+        "inTotal": 0,
+        "topOut": null,
+        "topIn": null
+      },
+      {
+        "id": "u_yOj4J2XmrvrYlqYNL9hObA",
+        "name": "清风浊酒",
+        "avatar": "media/avatars/5aad93c1abf7586a.webp",
+        "count": 1,
+        "outTotal": 0,
+        "inTotal": 0,
+        "topOut": null,
+        "topIn": null
+      },
+      {
+        "id": "u_iBKo1oYO786jRCIlE_oVSw",
+        "name": "Ηн₥",
+        "avatar": "media/avatars/f3e55beb70d4a7e5.webp",
+        "count": 1,
+        "outTotal": 0,
+        "inTotal": 0,
+        "topOut": null,
+        "topIn": null
+      }
+    ],
+    "edges": [
+      {
+        "source": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "target": "u_RnDw4qJffXg30n1H98xR_g",
+        "weight": 49
+      },
+      {
+        "source": "u_RnDw4qJffXg30n1H98xR_g",
+        "target": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "weight": 46
+      },
+      {
+        "source": "u_RnDw4qJffXg30n1H98xR_g",
+        "target": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "weight": 30
+      },
+      {
+        "source": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "target": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "weight": 12
+      },
+      {
+        "source": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "target": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "weight": 11
+      },
+      {
+        "source": "u_RnDw4qJffXg30n1H98xR_g",
+        "target": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "weight": 10
+      },
+      {
+        "source": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "target": "u_RnDw4qJffXg30n1H98xR_g",
+        "weight": 10
+      },
+      {
+        "source": "u_j4VZNLndwxryd0uUEIlxtQ",
+        "target": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "weight": 10
+      },
+      {
+        "source": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "target": "u_RnDw4qJffXg30n1H98xR_g",
+        "weight": 9
+      },
+      {
+        "source": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "target": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "weight": 9
+      },
+      {
+        "source": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "target": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "weight": 8
+      },
+      {
+        "source": "u_uIXXpsaDPjkzUk1T4kwX6Q",
+        "target": "u_RnDw4qJffXg30n1H98xR_g",
+        "weight": 8
+      },
+      {
+        "source": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "target": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "weight": 8
+      },
+      {
+        "source": "u_RnDw4qJffXg30n1H98xR_g",
+        "target": "u_egVfkdv6lUmdK1xzU4wwzA",
+        "weight": 8
+      },
+      {
+        "source": "u_RnDw4qJffXg30n1H98xR_g",
+        "target": "u_uIXXpsaDPjkzUk1T4kwX6Q",
+        "weight": 7
+      },
+      {
+        "source": "u_uIXXpsaDPjkzUk1T4kwX6Q",
+        "target": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "weight": 7
+      },
+      {
+        "source": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "target": "u_7xGg7FW842KVKDCCFBXspQ",
+        "weight": 6
+      },
+      {
+        "source": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "target": "u_RnDw4qJffXg30n1H98xR_g",
+        "weight": 5
+      },
+      {
+        "source": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "target": "u_uIXXpsaDPjkzUk1T4kwX6Q",
+        "weight": 5
+      },
+      {
+        "source": "u_RnDw4qJffXg30n1H98xR_g",
+        "target": "u_CD2ymwEBwoq9cFHh4vxL9Q",
+        "weight": 5
+      },
+      {
+        "source": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "target": "u_CD2ymwEBwoq9cFHh4vxL9Q",
+        "weight": 5
+      },
+      {
+        "source": "u_RnDw4qJffXg30n1H98xR_g",
+        "target": "u_fn7ObStjVBW-xkaCbsbrGg",
+        "weight": 4
+      },
+      {
+        "source": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "target": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "weight": 4
+      },
+      {
+        "source": "u_RnDw4qJffXg30n1H98xR_g",
+        "target": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "weight": 4
+      },
+      {
+        "source": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "target": "u_egVfkdv6lUmdK1xzU4wwzA",
+        "weight": 4
+      },
+      {
+        "source": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "target": "u_j4VZNLndwxryd0uUEIlxtQ",
+        "weight": 3
+      },
+      {
+        "source": "u_CD2ymwEBwoq9cFHh4vxL9Q",
+        "target": "u_RnDw4qJffXg30n1H98xR_g",
+        "weight": 2
+      },
+      {
+        "source": "u_uIXXpsaDPjkzUk1T4kwX6Q",
+        "target": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "weight": 2
+      },
+      {
+        "source": "u_RnDw4qJffXg30n1H98xR_g",
+        "target": "u_JSydoFqXN7Gry1QLjHJGIA",
+        "weight": 2
+      },
+      {
+        "source": "u_egVfkdv6lUmdK1xzU4wwzA",
+        "target": "u_RnDw4qJffXg30n1H98xR_g",
+        "weight": 2
+      },
+      {
+        "source": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "target": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "weight": 2
+      },
+      {
+        "source": "u_j4VZNLndwxryd0uUEIlxtQ",
+        "target": "u_JSydoFqXN7Gry1QLjHJGIA",
+        "weight": 2
+      },
+      {
+        "source": "u_CD2ymwEBwoq9cFHh4vxL9Q",
+        "target": "u_7xGg7FW842KVKDCCFBXspQ",
+        "weight": 2
+      },
+      {
+        "source": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "target": "u_hZkUS3GCgaQWnero554Sfg",
+        "weight": 2
+      },
+      {
+        "source": "u_fn7ObStjVBW-xkaCbsbrGg",
+        "target": "u_RnDw4qJffXg30n1H98xR_g",
+        "weight": 1
+      },
+      {
+        "source": "u_uIXXpsaDPjkzUk1T4kwX6Q",
+        "target": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "weight": 1
+      },
+      {
+        "source": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "target": "u_GyXJlnGMx4VK4HrwGdiVPw",
+        "weight": 1
+      },
+      {
+        "source": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "target": "u_7xGg7FW842KVKDCCFBXspQ",
+        "weight": 1
+      },
+      {
+        "source": "u_uIXXpsaDPjkzUk1T4kwX6Q",
+        "target": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "weight": 1
+      },
+      {
+        "source": "u_j4VZNLndwxryd0uUEIlxtQ",
+        "target": "u_uIXXpsaDPjkzUk1T4kwX6Q",
+        "weight": 1
+      },
+      {
+        "source": "u_j4VZNLndwxryd0uUEIlxtQ",
+        "target": "u_RnDw4qJffXg30n1H98xR_g",
+        "weight": 1
+      },
+      {
+        "source": "u_7xGg7FW842KVKDCCFBXspQ",
+        "target": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "weight": 1
+      },
+      {
+        "source": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "target": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "weight": 1
+      },
+      {
+        "source": "u_JSydoFqXN7Gry1QLjHJGIA",
+        "target": "u_egVfkdv6lUmdK1xzU4wwzA",
+        "weight": 1
+      },
+      {
+        "source": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "target": "u_CD2ymwEBwoq9cFHh4vxL9Q",
+        "weight": 1
+      },
+      {
+        "source": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "target": "u_JSydoFqXN7Gry1QLjHJGIA",
+        "weight": 1
+      },
+      {
+        "source": "u_7xGg7FW842KVKDCCFBXspQ",
+        "target": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "weight": 1
+      },
+      {
+        "source": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "target": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "weight": 1
+      },
+      {
+        "source": "u_RnDw4qJffXg30n1H98xR_g",
+        "target": "u_hZkUS3GCgaQWnero554Sfg",
+        "weight": 1
+      },
+      {
+        "source": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "target": "u_0-HlCcI4hlRgYAocH0ir4g",
+        "weight": 1
+      }
+    ]
+  },
+  "honors": [
+    {
+      "key": "speaker",
+      "label": "年度发言王",
+      "uid": "u_v9FhjgScmUqGAWS_bik5FQ",
+      "name": "Capybara",
+      "avatar": "media/avatars/df8c31575f19eb6e.webp",
+      "value": 1902,
+      "unit": "条",
+      "detail": "一个人的发言，占了茶馆的 34%"
+    },
+    {
+      "key": "beloved",
+      "label": "群宠",
+      "uid": "u_RnDw4qJffXg30n1H98xR_g",
+      "name": "H C Z",
+      "avatar": "media/avatars/09c6b213209a31a2.webp",
+      "value": 87,
+      "unit": "次",
+      "detail": "被群友直接回复了 87 次"
+    },
+    {
+      "key": "sticker",
+      "label": "表情包大户",
+      "uid": "u_v9FhjgScmUqGAWS_bik5FQ",
+      "name": "Capybara",
+      "avatar": "media/avatars/df8c31575f19eb6e.webp",
+      "value": 283,
+      "unit": "个",
+      "detail": "共发出 283 个表情包"
+    },
+    {
+      "key": "night",
+      "label": "守夜冠军",
+      "uid": "u_v9FhjgScmUqGAWS_bik5FQ",
+      "name": "Capybara",
+      "avatar": "media/avatars/df8c31575f19eb6e.webp",
+      "value": 255,
+      "unit": "条",
+      "detail": "23 点以后还在营业的 255 条发言"
+    },
+    {
+      "key": "essay",
+      "label": "长文作者",
+      "uid": "u_v9FhjgScmUqGAWS_bik5FQ",
+      "name": "Capybara",
+      "avatar": "media/avatars/df8c31575f19eb6e.webp",
+      "value": 4455,
+      "unit": "字",
+      "detail": "单条发言最长 4455 字"
+    },
+    {
+      "key": "opener",
+      "label": "开门茶童",
+      "uid": "u_RnDw4qJffXg30n1H98xR_g",
+      "name": "H C Z",
+      "avatar": "media/avatars/09c6b213209a31a2.webp",
+      "value": 67,
+      "unit": "次",
+      "detail": "最早把茶馆的门打开 67 次"
+    },
+    {
+      "key": "closer",
+      "label": "打烊掌柜",
+      "uid": "u_RnDw4qJffXg30n1H98xR_g",
+      "name": "H C Z",
+      "avatar": "media/avatars/09c6b213209a31a2.webp",
+      "value": 79,
+      "unit": "次",
+      "detail": "最晚收盏 79 次"
+    },
+    {
+      "key": "link",
+      "label": "链接捕手",
+      "uid": "u_RnDw4qJffXg30n1H98xR_g",
+      "name": "H C Z",
+      "avatar": "media/avatars/09c6b213209a31a2.webp",
+      "value": 36,
+      "unit": "次",
+      "detail": "往茶馆里搬了 36 次链接与分享"
+    },
+    {
+      "key": "recall",
+      "label": "手滑茶仙",
+      "uid": "u_v9FhjgScmUqGAWS_bik5FQ",
+      "name": "Capybara",
+      "avatar": "media/avatars/df8c31575f19eb6e.webp",
+      "value": 65,
+      "unit": "次",
+      "detail": "撤回消息 65 次，手比嘴快"
+    }
+  ],
+  "cloud": {
+    "themes": {
+      "ai": {
+        "name": "AI 与工具",
+        "color": "#5cf4ea"
+      },
+      "study": {
+        "name": "学业与工程",
+        "color": "#6f9dff"
+      },
+      "daily": {
+        "name": "茶馆日常",
+        "color": "#ff70d6"
+      }
+    },
+    "words": [
+      {
+        "text": "AI",
+        "count": 56,
+        "theme": "ai",
+        "weight": 10,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 30,
+        "example": "搞这个紫光同创 每天跟AI斗智斗勇"
+      },
+      {
+        "text": "黄总",
+        "count": 35,
+        "theme": "daily",
+        "weight": 6.25,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 12,
+        "example": "怎么是长发男，我的小平头黄总呢"
+      },
+      {
+        "text": "群主",
+        "count": 35,
+        "theme": "daily",
+        "weight": 6.25,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 22,
+        "example": "群主大人太有实力了"
+      },
+      {
+        "text": "神了",
+        "count": 31,
+        "theme": "daily",
+        "weight": 5.54,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 14,
+        "example": "每个人都能有自己的原神了"
+      },
+      {
+        "text": "666",
+        "count": 31,
+        "theme": "daily",
+        "weight": 5.54,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 10,
+        "example": "666 专门留到这个学期选是吧"
+      },
+      {
+        "text": "GPT",
+        "count": 27,
+        "theme": "ai",
+        "weight": 4.82,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 19,
+        "example": "GPT要不冲pro，要不不充有感觉"
+      },
+      {
+        "text": "学校",
+        "count": 26,
+        "theme": "study",
+        "weight": 4.64,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 10,
+        "example": "我们学校的逆天"
+      },
+      {
+        "text": "还真是",
+        "count": 25,
+        "theme": "daily",
+        "weight": 4.47,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 6,
+        "example": "woc还真是"
+      },
+      {
+        "text": "老师",
+        "count": 23,
+        "theme": "study",
+        "weight": 4.11,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 12,
+        "example": "我们老师群里不咋说话"
+      },
+      {
+        "text": "工程",
+        "count": 21,
+        "theme": "study",
+        "weight": 3.75,
+        "topSpeaker": "Vincentliu",
+        "topSpeakerCount": 15,
+        "example": "工程师：咱们终于实现了 AGI。"
+      },
+      {
+        "text": "大学",
+        "count": 21,
+        "theme": "study",
+        "weight": 3.75,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 7,
+        "example": "华南原神大学.com"
+      },
+      {
+        "text": "天天",
+        "count": 21,
+        "theme": "daily",
+        "weight": 3.75,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 6,
+        "example": "天天搞这个 真要破防了"
+      },
+      {
+        "text": "何意味",
+        "count": 21,
+        "theme": "daily",
+        "weight": 3.75,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 17,
+        "example": "1000 行是何意味"
+      },
+      {
+        "text": "代码",
+        "count": 19,
+        "theme": "ai",
+        "weight": 3.39,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 6,
+        "example": "是我改代码改的"
+      },
+      {
+        "text": "华工",
+        "count": 19,
+        "theme": "study",
+        "weight": 3.39,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 8,
+        "example": "有个华工的"
+      },
+      {
+        "text": "逆天",
+        "count": 19,
+        "theme": "daily",
+        "weight": 3.39,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 7,
+        "example": "我们学校的逆天"
+      },
+      {
+        "text": "专业",
+        "count": 18,
+        "theme": "study",
+        "weight": 3.22,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 6,
+        "example": "大二上的专业课比大一加起来还多"
+      },
+      {
+        "text": "电路",
+        "count": 18,
+        "theme": "study",
+        "weight": 3.22,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 7,
+        "example": "有关电路的实验，第一次做设备仪器必出问题"
+      },
+      {
+        "text": "群友",
+        "count": 18,
+        "theme": "daily",
+        "weight": 3.22,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 11,
+        "example": "我一个小小的群友能干什么呢"
+      },
+      {
+        "text": "导员",
+        "count": 17,
+        "theme": "study",
+        "weight": 3.04,
+        "topSpeaker": "DYZ",
+        "topSpeakerCount": 10,
+        "example": "要被导员打电话了"
+      },
+      {
+        "text": "手机",
+        "count": 17,
+        "theme": "daily",
+        "weight": 3.04,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 5,
+        "example": "没有中国的手机号"
+      },
+      {
+        "text": "开源",
+        "count": 16,
+        "theme": "ai",
+        "weight": 2.86,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 12,
+        "example": "哦，原来kimi只是技术开源，没法本地部署的"
+      },
+      {
+        "text": "额度",
+        "count": 16,
+        "theme": "daily",
+        "weight": 2.86,
+        "topSpeaker": "DYZ",
+        "topSpeakerCount": 11,
+        "example": "五小时额度还不太习惯"
+      },
+      {
+        "text": "吓哭了",
+        "count": 15,
+        "theme": "daily",
+        "weight": 2.68,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 7,
+        "example": "吓哭了"
+      },
+      {
+        "text": "电赛",
+        "count": 13,
+        "theme": "study",
+        "weight": 2.32,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 5,
+        "example": "数学建模 电赛 大创 星火杯"
+      },
+      {
+        "text": "老板",
+        "count": 12,
+        "theme": "daily",
+        "weight": 2.14,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 7,
+        "example": "黄老板累的话，我们可以去打羽毛球哦"
+      },
+      {
+        "text": "免费",
+        "count": 12,
+        "theme": "daily",
+        "weight": 2.14,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 6,
+        "example": "免费的，为什么不用"
+      },
+      {
+        "text": "没招了",
+        "count": 12,
+        "theme": "daily",
+        "weight": 2.14,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 8,
+        "example": "其实是没招了"
+      },
+      {
+        "text": "模型",
+        "count": 11,
+        "theme": "ai",
+        "weight": 1.96,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 5,
+        "example": "我记得不就是网上有人说哪个AI大模型会泄露个人隐私来着"
+      },
+      {
+        "text": "实验",
+        "count": 11,
+        "theme": "study",
+        "weight": 1.96,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 5,
+        "example": "有关电路的实验，第一次做设备仪器必出问题"
+      },
+      {
+        "text": "香港",
+        "count": 11,
+        "theme": "study",
+        "weight": 1.96,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 4,
+        "example": "我们学校是不是很多人去香港啊"
+      },
+      {
+        "text": "雷霆",
+        "count": 11,
+        "theme": "daily",
+        "weight": 1.96,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 5,
+        "example": "谁看到这个雷霆表情能不笑啊"
+      },
+      {
+        "text": "毕业",
+        "count": 10,
+        "theme": "study",
+        "weight": 1.79,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 3,
+        "example": "马上群主就要毕业了"
+      },
+      {
+        "text": "深圳",
+        "count": 10,
+        "theme": "daily",
+        "weight": 1.79,
+        "topSpeaker": "艾矣",
+        "topSpeakerCount": 5,
+        "example": "都是深圳考生吗"
+      },
+      {
+        "text": "DeepSeek",
+        "count": 9,
+        "theme": "ai",
+        "weight": 1.61,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 3,
+        "example": "我现在准备试试Codex接DeepSeek"
+      },
+      {
+        "text": "Claude",
+        "count": 9,
+        "theme": "ai",
+        "weight": 1.61,
+        "topSpeaker": "DYZ",
+        "topSpeakerCount": 5,
+        "example": "我真不能用claude的了"
+      },
+      {
+        "text": "GitHub",
+        "count": 9,
+        "theme": "ai",
+        "weight": 1.61,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 4,
+        "example": "github上怎么还有这么多评论的"
+      },
+      {
+        "text": "项目",
+        "count": 9,
+        "theme": "ai",
+        "weight": 1.61,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 6,
+        "example": "这个原开源项目"
+      },
+      {
+        "text": "腾讯",
+        "count": 9,
+        "theme": "ai",
+        "weight": 1.61,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 3,
+        "example": "你用手机上的腾讯元宝，里边有两个模型"
+      },
+      {
+        "text": "本科",
+        "count": 9,
+        "theme": "study",
+        "weight": 1.61,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 3,
+        "example": "有没有人愿意召集成电路本科生"
+      },
+      {
+        "text": "坏了",
+        "count": 9,
+        "theme": "daily",
+        "weight": 1.61,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 4,
+        "example": "坏了我没听懂"
+      },
+      {
+        "text": "harness",
+        "count": 8,
+        "theme": "ai",
+        "weight": 1.43,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 3,
+        "example": "主要是有一个harness"
+      },
+      {
+        "text": "DS",
+        "count": 8,
+        "theme": "ai",
+        "weight": 1.43,
+        "topSpeaker": "winson",
+        "topSpeakerCount": 2,
+        "example": "ds也能读图了"
+      },
+      {
+        "text": "显卡",
+        "count": 8,
+        "theme": "ai",
+        "weight": 1.43,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 5,
+        "example": "显卡放着不动就能升值"
+      },
+      {
+        "text": "汇报",
+        "count": 8,
+        "theme": "study",
+        "weight": 1.43,
+        "topSpeaker": "DYZ",
+        "topSpeakerCount": 7,
+        "example": "他说我至少读几十篇论文再找他汇报"
+      },
+      {
+        "text": "留学",
+        "count": 8,
+        "theme": "study",
+        "weight": 1.43,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 3,
+        "example": "我们这边的留学生也很逆天"
+      },
+      {
+        "text": "论文",
+        "count": 8,
+        "theme": "study",
+        "weight": 1.43,
+        "topSpeaker": "DYZ",
+        "topSpeakerCount": 5,
+        "example": "这就找到论文开始读了"
+      },
+      {
+        "text": "华南理工",
+        "count": 8,
+        "theme": "study",
+        "weight": 1.43,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 5,
+        "example": "现实里谁不想上个华南理工"
+      },
+      {
+        "text": "期末",
+        "count": 8,
+        "theme": "study",
+        "weight": 1.43,
+        "topSpeaker": "DYZ",
+        "topSpeakerCount": 4,
+        "example": "期末必看视频"
+      },
+      {
+        "text": "封号",
+        "count": 8,
+        "theme": "daily",
+        "weight": 1.43,
+        "topSpeaker": "DYZ",
+        "topSpeakerCount": 7,
+        "example": "有人把a出的封号机制逆向出来了"
+      },
+      {
+        "text": "撤回",
+        "count": 8,
+        "theme": "daily",
+        "weight": 1.43,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 3,
+        "example": "我要撤回我说的话"
+      },
+      {
+        "text": "表情",
+        "count": 8,
+        "theme": "daily",
+        "weight": 1.43,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 3,
+        "example": "跳了好几版，前面的给我妈看，她说我面无表情，苦大仇深"
+      },
+      {
+        "text": "宿舍",
+        "count": 8,
+        "theme": "daily",
+        "weight": 1.43,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 3,
+        "example": "你敢相信我们宿舍空调一天要用20度电"
+      },
+      {
+        "text": "部署",
+        "count": 7,
+        "theme": "ai",
+        "weight": 1.25,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 4,
+        "example": "但是接本地部署就挺好"
+      },
+      {
+        "text": "板子",
+        "count": 7,
+        "theme": "study",
+        "weight": 1.25,
+        "topSpeaker": "Jiahe Fu",
+        "topSpeakerCount": 3,
+        "example": "话说你电赛板子买了吗"
+      },
+      {
+        "text": "芯片",
+        "count": 7,
+        "theme": "study",
+        "weight": 1.25,
+        "topSpeaker": "艾矣",
+        "topSpeakerCount": 5,
+        "example": "自动设计芯片"
+      },
+      {
+        "text": "考试",
+        "count": 7,
+        "theme": "study",
+        "weight": 1.25,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 4,
+        "example": "期末考试可以不用考了"
+      },
+      {
+        "text": "独裁",
+        "count": 7,
+        "theme": "daily",
+        "weight": 1.25,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 4,
+        "example": "独裁的群主"
+      },
+      {
+        "text": "司凤",
+        "count": 7,
+        "theme": "daily",
+        "weight": 1.25,
+        "topSpeaker": "艾矣",
+        "topSpeakerCount": 5,
+        "example": "一键司凤版"
+      },
+      {
+        "text": "Codex",
+        "count": 6,
+        "theme": "ai",
+        "weight": 1.07,
+        "topSpeaker": "DYZ",
+        "topSpeakerCount": 2,
+        "example": "我现在准备试试Codex接DeepSeek"
+      },
+      {
+        "text": "编程",
+        "count": 6,
+        "theme": "ai",
+        "weight": 1.07,
+        "topSpeaker": "DYZ",
+        "topSpeakerCount": 3,
+        "example": "还有什么编程的感觉不太能行啊"
+      },
+      {
+        "text": "半导体",
+        "count": 6,
+        "theme": "study",
+        "weight": 1.07,
+        "topSpeaker": "Vincentliu",
+        "topSpeakerCount": 1,
+        "example": "只有入坑半导体才能跟随黄总的步伐"
+      },
+      {
+        "text": "奖学金",
+        "count": 6,
+        "theme": "study",
+        "weight": 1.07,
+        "topSpeaker": "湖大电气",
+        "topSpeakerCount": 2,
+        "example": "我已经三分钟没听过湖南大学奖学金的故事了"
+      },
+      {
+        "text": "保研",
+        "count": 6,
+        "theme": "study",
+        "weight": 1.07,
+        "topSpeaker": "艾矣",
+        "topSpeakerCount": 2,
+        "example": "说的是100%保研"
+      },
+      {
+        "text": "数电",
+        "count": 6,
+        "theme": "study",
+        "weight": 1.07,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 2,
+        "example": "想打电赛感觉怎么着也得大二数电模电学完"
+      },
+      {
+        "text": "集创赛",
+        "count": 6,
+        "theme": "study",
+        "weight": 1.07,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 3,
+        "example": "集创赛不是延后了"
+      },
+      {
+        "text": "订阅",
+        "count": 6,
+        "theme": "daily",
+        "weight": 1.07,
+        "topSpeaker": "DYZ",
+        "topSpeakerCount": 4,
+        "example": "我订阅了两种便宜的，一个延迟高了就换另一个"
+      },
+      {
+        "text": "Plus",
+        "count": 6,
+        "theme": "daily",
+        "weight": 1.07,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 4,
+        "example": "codex现在plus太难用了"
+      },
+      {
+        "text": "面包",
+        "count": 6,
+        "theme": "daily",
+        "weight": 1.07,
+        "topSpeaker": "DYZ",
+        "topSpeakerCount": 6,
+        "example": "说完导员给男人一些钱和三个面包"
+      },
+      {
+        "text": "奶龙",
+        "count": 6,
+        "theme": "daily",
+        "weight": 1.07,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 2,
+        "example": "奶龙理工大学.com"
+      },
+      {
+        "text": "笑拉了",
+        "count": 6,
+        "theme": "daily",
+        "weight": 1.07,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 5,
+        "example": "我们老师真给我笑拉了"
+      },
+      {
+        "text": "英伟达",
+        "count": 5,
+        "theme": "ai",
+        "weight": 0.89,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 2,
+        "example": "解锁了，英伟达给国内的卡都是锁算力的"
+      },
+      {
+        "text": "黄仁勋",
+        "count": 5,
+        "theme": "ai",
+        "weight": 0.89,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 2,
+        "example": "【黄仁勋回来了！他为什么必须先倒下？开源闭源之争，正在把世界推向2077】"
+      },
+      {
+        "text": "模电",
+        "count": 5,
+        "theme": "study",
+        "weight": 0.89,
+        "topSpeaker": "Jiahe Fu",
+        "topSpeakerCount": 2,
+        "example": "想打电赛感觉怎么着也得大二数电模电学完"
+      },
+      {
+        "text": "导师",
+        "count": 5,
+        "theme": "study",
+        "weight": 0.89,
+        "topSpeaker": "DYZ",
+        "topSpeakerCount": 3,
+        "example": "我的导师很通人性"
+      },
+      {
+        "text": "绩点",
+        "count": 5,
+        "theme": "study",
+        "weight": 0.89,
+        "topSpeaker": "Jiahe Fu",
+        "topSpeakerCount": 2,
+        "example": "选修课算出国绩点吗？"
+      },
+      {
+        "text": "离谱",
+        "count": 5,
+        "theme": "daily",
+        "weight": 0.89,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 4,
+        "example": "时间有点离谱"
+      },
+      {
+        "text": "Token",
+        "count": 4,
+        "theme": "ai",
+        "weight": 0.71,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 1,
+        "example": "但感觉一直跑支付不起token的费用"
+      },
+      {
+        "text": "具身智能",
+        "count": 4,
+        "theme": "ai",
+        "weight": 0.71,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 3,
+        "example": "咱们群有学具身智能的吗"
+      },
+      {
+        "text": "算力",
+        "count": 4,
+        "theme": "ai",
+        "weight": 0.71,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 1,
+        "example": "我感觉kimi算力挺匮乏的，网页版属于一种没法用的状态"
+      },
+      {
+        "text": "六级",
+        "count": 4,
+        "theme": "study",
+        "weight": 0.71,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 2,
+        "example": "到六级了知道自己要看谁了吧"
+      },
+      {
+        "text": "绷不住",
+        "count": 4,
+        "theme": "daily",
+        "weight": 0.71,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 2,
+        "example": "这个真绷不住"
+      },
+      {
+        "text": "原神",
+        "count": 4,
+        "theme": "daily",
+        "weight": 0.71,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 1,
+        "example": "华南原神大学.com"
+      },
+      {
+        "text": "大模型",
+        "count": 3,
+        "theme": "ai",
+        "weight": 0.54,
+        "topSpeaker": "艾矣",
+        "topSpeakerCount": 1,
+        "example": "我记得不就是网上有人说哪个AI大模型会泄露个人隐私来着"
+      },
+      {
+        "text": "agent",
+        "count": 3,
+        "theme": "ai",
+        "weight": 0.54,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 1,
+        "example": "手搓 Agent"
+      },
+      {
+        "text": "蒸馏",
+        "count": 3,
+        "theme": "ai",
+        "weight": 0.54,
+        "topSpeaker": "艾矣",
+        "topSpeakerCount": 2,
+        "example": "不是有那个蒸馏张雪峰的吗 用那个回答"
+      },
+      {
+        "text": "考研",
+        "count": 3,
+        "theme": "study",
+        "weight": 0.54,
+        "topSpeaker": "艾矣",
+        "topSpeakerCount": 2,
+        "example": "有点想考研了"
+      }
+    ]
+  },
+  "catchphrases": [
+    {
+      "text": "？",
+      "count": 79
+    },
+    {
+      "text": "🤔",
+      "count": 26
+    },
+    {
+      "text": "666",
+      "count": 18
+    },
+    {
+      "text": "神了",
+      "count": 18
+    },
+    {
+      "text": "还真是",
+      "count": 17
+    },
+    {
+      "text": "何意味",
+      "count": 14
+    },
+    {
+      "text": "不知道",
+      "count": 13
+    }
+  ],
+  "gallery": [
+    {
+      "id": "sticker-01",
+      "src": "media/stickers/sticker-01.webp",
+      "count": 42,
+      "sender": "。",
+      "senderCount": 42,
+      "senders": [
+        {
+          "name": "。",
+          "count": 42
+        }
+      ],
+      "firstDate": "2026-03-12"
+    },
+    {
+      "id": "sticker-02",
+      "src": "media/stickers/sticker-02.webp",
+      "count": 45,
+      "sender": "。",
+      "senderCount": 32,
+      "senders": [
+        {
+          "name": "。",
+          "count": 32
+        },
+        {
+          "name": "念",
+          "count": 8
+        },
+        {
+          "name": "H C Z",
+          "count": 4
+        },
+        {
+          "name": "Capybara",
+          "count": 1
+        }
+      ],
+      "firstDate": "2026-03-12"
+    },
+    {
+      "id": "sticker-03",
+      "src": "media/stickers/sticker-03.webp",
+      "count": 19,
+      "sender": "DYZ",
+      "senderCount": 10,
+      "senders": [
+        {
+          "name": "DYZ",
+          "count": 10
+        },
+        {
+          "name": "H C Z",
+          "count": 5
+        },
+        {
+          "name": "艾矣",
+          "count": 4
+        }
+      ],
+      "firstDate": "2026-06-04"
+    },
+    {
+      "id": "sticker-04",
+      "src": "media/stickers/sticker-04.webp",
+      "count": 9,
+      "sender": "H C Z",
+      "senderCount": 6,
+      "senders": [
+        {
+          "name": "H C Z",
+          "count": 6
+        },
+        {
+          "name": "Capybara",
+          "count": 3
+        }
+      ],
+      "firstDate": "2026-09-21"
+    },
+    {
+      "id": "sticker-05",
+      "src": "media/stickers/sticker-05.webp",
+      "count": 8,
+      "sender": "DYZ",
+      "senderCount": 8,
+      "senders": [
+        {
+          "name": "DYZ",
+          "count": 8
+        }
+      ],
+      "firstDate": "2026-10-14"
+    },
+    {
+      "id": "sticker-06",
+      "src": "media/stickers/sticker-06.webp",
+      "count": 7,
+      "sender": "Capybara",
+      "senderCount": 5,
+      "senders": [
+        {
+          "name": "Capybara",
+          "count": 5
+        },
+        {
+          "name": "H C Z",
+          "count": 2
+        }
+      ],
+      "firstDate": "2026-11-30"
+    },
+    {
+      "id": "sticker-07",
+      "src": "media/stickers/sticker-07.webp",
+      "count": 9,
+      "sender": "DYZ",
+      "senderCount": 9,
+      "senders": [
+        {
+          "name": "DYZ",
+          "count": 9
+        }
+      ],
+      "firstDate": "2026-01-05"
+    },
+    {
+      "id": "sticker-08",
+      "src": "media/stickers/sticker-08.webp",
+      "count": 6,
+      "sender": "H C Z",
+      "senderCount": 6,
+      "senders": [
+        {
+          "name": "H C Z",
+          "count": 6
+        }
+      ],
+      "firstDate": "2026-12-06"
+    },
+    {
+      "id": "sticker-09",
+      "src": "media/stickers/sticker-09.webp",
+      "count": 6,
+      "sender": "Capybara",
+      "senderCount": 6,
+      "senders": [
+        {
+          "name": "Capybara",
+          "count": 6
+        }
+      ],
+      "firstDate": "2026-10-30"
+    },
+    {
+      "id": "sticker-10",
+      "src": "media/stickers/sticker-10.webp",
+      "count": 5,
+      "sender": "Capybara",
+      "senderCount": 5,
+      "senders": [
+        {
+          "name": "Capybara",
+          "count": 5
+        }
+      ],
+      "firstDate": "2026-10-19"
+    },
+    {
+      "id": "sticker-11",
+      "src": "media/stickers/sticker-11.webp",
+      "count": 7,
+      "sender": "DYZ",
+      "senderCount": 7,
+      "senders": [
+        {
+          "name": "DYZ",
+          "count": 7
+        }
+      ],
+      "firstDate": "2026-01-18"
+    },
+    {
+      "id": "sticker-12",
+      "src": "media/stickers/sticker-12.webp",
+      "count": 5,
+      "sender": "Capybara",
+      "senderCount": 5,
+      "senders": [
+        {
+          "name": "Capybara",
+          "count": 5
+        }
+      ],
+      "firstDate": "2026-10-19"
+    },
+    {
+      "id": "sticker-13",
+      "src": "media/stickers/sticker-13.webp",
+      "count": 6,
+      "sender": "。",
+      "senderCount": 6,
+      "senders": [
+        {
+          "name": "。",
+          "count": 6
+        }
+      ],
+      "firstDate": "2026-05-19"
+    },
+    {
+      "id": "sticker-14",
+      "src": "media/stickers/sticker-14.webp",
+      "count": 4,
+      "sender": "DYZ",
+      "senderCount": 4,
+      "senders": [
+        {
+          "name": "DYZ",
+          "count": 4
+        }
+      ],
+      "firstDate": "2026-11-23"
+    },
+    {
+      "id": "sticker-15",
+      "src": "media/stickers/sticker-15.webp",
+      "count": 5,
+      "sender": "Capybara",
+      "senderCount": 5,
+      "senders": [
+        {
+          "name": "Capybara",
+          "count": 5
+        }
+      ],
+      "firstDate": "2026-09-24"
+    },
+    {
+      "id": "sticker-16",
+      "src": "media/stickers/sticker-16.webp",
+      "count": 4,
+      "sender": "H C Z",
+      "senderCount": 4,
+      "senders": [
+        {
+          "name": "H C Z",
+          "count": 4
+        }
+      ],
+      "firstDate": "2026-09-22"
+    },
+    {
+      "id": "sticker-17",
+      "src": "media/stickers/sticker-17.webp",
+      "count": 10,
+      "sender": "艾矣",
+      "senderCount": 5,
+      "senders": [
+        {
+          "name": "艾矣",
+          "count": 5
+        },
+        {
+          "name": "Capybara",
+          "count": 3
+        },
+        {
+          "name": "H C Z",
+          "count": 2
+        }
+      ],
+      "firstDate": "2026-04-13"
+    },
+    {
+      "id": "sticker-18",
+      "src": "media/stickers/sticker-18.webp",
+      "count": 3,
+      "sender": "Capybara",
+      "senderCount": 3,
+      "senders": [
+        {
+          "name": "Capybara",
+          "count": 3
+        }
+      ],
+      "firstDate": "2026-11-04"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "7715709673373759432",
+      "name": "DYZ",
+      "avatar": "media/avatars/e721c743a2e7cf13.webp",
+      "text": "他说我至少读几十篇论文再找他汇报",
+      "replyCount": 2,
+      "date": "2026-12-05",
+      "authorNote": ""
+    },
+    {
+      "id": "7712356055023620892",
+      "name": "Vincentliu",
+      "avatar": "media/avatars/b248a32e6e274c88.webp",
+      "text": "黄总去福田工作直接当回家了",
+      "replyCount": 2,
+      "date": "2026-11-26",
+      "authorNote": ""
+    },
+    {
+      "id": "7718296075896351692",
+      "name": "DYZ",
+      "avatar": "media/avatars/e721c743a2e7cf13.webp",
+      "text": "我感觉我上次552已经是极限了",
+      "replyCount": 2,
+      "date": "2026-12-12",
+      "authorNote": ""
+    }
+  ],
+  "bookmarks": [
+    {
+      "id": "7603967932297339687",
+      "title": "第八届集创赛中科芯杯方案分享",
+      "description": "",
+      "url": "https://b23.tv/9lwvPZ3?share_medium=android&share_source=qq&bbid=XU9D5269384FDD2FCDE8A2A7E4F58D7BF56FC&ts=1770434858742",
+      "domain": "b23.tv",
+      "sharer": "H C Z",
+      "sharerAvatar": "media/avatars/09c6b213209a31a2.webp",
+      "date": "2026-02-07"
+    },
+    {
+      "id": "7618199315154707318",
+      "title": "Vivado全流程基本操作讲解与演示：从RTL到FPGA验证",
+      "description": "Vivado全流程基本操作讲解与演示：从RTL到FPGA验证",
+      "url": "https://b23.tv/8PkPTpt?share_medium=android&share_source=qq&bbid=XU9D5269384FDD2FCDE8A2A7E4F58D7BF56FC&ts=1773708454814",
+      "domain": "b23.tv",
+      "sharer": "H C Z",
+      "sharerAvatar": "media/avatars/09c6b213209a31a2.webp",
+      "date": "2026-03-17"
+    },
+    {
+      "id": "7633306456056397085",
+      "title": "电路板的产后护理",
+      "description": "电路板的产后护理",
+      "url": "https://b23.tv/fUCNJPA?share_medium=android&share_source=qq&bbid=XX319593D460EF40F1393CB85739B4844B911&ts=1777220438809",
+      "domain": "b23.tv",
+      "sharer": "Capybara",
+      "sharerAvatar": "media/avatars/df8c31575f19eb6e.webp",
+      "date": "2026-04-27"
+    },
+    {
+      "id": "7644569505543800811",
+      "title": "预告|MPS走进华工！硬核技术分享，解锁专属好礼",
+      "description": "预告|MPS走进华工！硬核技术分享，解锁专属好礼",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NjU5NTE5MQ==&mid=2247488084&idx=1&sn=e5e89cd2c060f774fa1ffcc4cf5de634&chksm=c29d80445d957b9689d2fe64f34260af27018b25508988841946697a2fe943fc6b9bd6cca402&mpshare=1&scene=23&srcid=0527DkjS9hH7KKPCl3PX575a&sharer_shareinfo=ed04505d2caab1e8fa955dc2a62302c4&sharer_shareinfo_first=01cbf4333231bacc26b7333e5f6a1f02#rd",
+      "domain": "mp.weixin.qq.com",
+      "sharer": "Capybara",
+      "sharerAvatar": "media/avatars/df8c31575f19eb6e.webp",
+      "date": "2026-05-27"
+    },
+    {
+      "id": "7722404803818087607",
+      "title": "一小时学完Verilog",
+      "description": "一小时学完Verilog",
+      "url": "https://b23.tv/7jZ15Av",
+      "domain": "b23.tv",
+      "sharer": "H C Z",
+      "sharerAvatar": "media/avatars/09c6b213209a31a2.webp",
+      "date": "2026-10-29"
+    },
+    {
+      "id": "7704331968828124931",
+      "title": "RISC-V 轻量密码加速 SoC",
+      "description": "RISC-V 轻量密码加速 SoC",
+      "url": "https://b23.tv/XMDr4he",
+      "domain": "b23.tv",
+      "sharer": "H C Z",
+      "sharerAvatar": "media/avatars/09c6b213209a31a2.webp",
+      "date": "2026-11-04"
+    },
+    {
+      "id": "7705658028187564794",
+      "title": "【AI翻唱】雨爱（司凤版）· 大鲸鱼版",
+      "description": "【AI翻唱】雨爱（司凤版）· 大鲸鱼版",
+      "url": "https://b23.tv/SyLpNMf?share_medium=android&share_source=qq&bbid=XX319593D460EF40F1393CB85739B4844B911&ts=1794109216755",
+      "domain": "b23.tv",
+      "sharer": "Capybara",
+      "sharerAvatar": "media/avatars/df8c31575f19eb6e.webp",
+      "date": "2026-11-08"
+    },
+    {
+      "id": "7709086571162813139",
+      "title": "买不起显卡，编程自制GPU达成《电竞帧率》",
+      "description": "买不起显卡，编程自制GPU达成《电竞帧率》",
+      "url": "https://b23.tv/Ay3KMGc",
+      "domain": "b23.tv",
+      "sharer": "H C Z",
+      "sharerAvatar": "media/avatars/09c6b213209a31a2.webp",
+      "date": "2026-11-17"
+    },
+    {
+      "id": "7719419561506994960",
+      "title": "像leetcode一样在VS-Code中刷HDLBits？把自己每道题的做题轨迹记录下来！",
+      "description": "像leetcode一样在VS-Code中刷HDLBits？把自己每道题的做题轨迹…",
+      "url": "https://bili2233.cn/uYsKlgZ",
+      "domain": "bili2233.cn",
+      "sharer": "H C Z",
+      "sharerAvatar": "media/avatars/09c6b213209a31a2.webp",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "7721782149481503499",
+      "title": "DeepSeek开始收费，普通用户要花多少钱？【晚点LatePost】",
+      "description": "",
+      "url": "https://b23.tv/FQHE3rD",
+      "domain": "b23.tv",
+      "sharer": "H C Z",
+      "sharerAvatar": "media/avatars/09c6b213209a31a2.webp",
+      "date": "2026-12-21"
+    }
+  ],
+  "notes": [
+    "时间均按北京时间（UTC+8）统计，统计区间固定为 2025.12.31 00:00 — 2026.12.31 00:00。",
+    "发言、榜单与词云只统计 19 位真人成员，不含系统消息、撤回提示与 Q 群管家。",
+    "转发消息按 1 条计，不展开转发内部的聊天记录；一条消息里的多张图片按图片数量分别统计。",
+    "被回复次数按“别人直接回复了 TA 的消息”去重计数，不包含自己回复自己。"
+  ]
+}

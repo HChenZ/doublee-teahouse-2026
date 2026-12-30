@@ -1,0 +1,166 @@
+# 信号满格 · 一壶 2026
+
+**DoublEE 茶馆 2026 年度群聊报告** 的静态网页源码。  
+视觉方向为「霓虹芯片茶馆」：深蓝底色、青蓝到紫粉的电路与芯片光效，配合苹果官网式的滚动叙事。桌面端与移动端共用一套内容，所有文案与图表均由 `src/data/report.json` 驱动。
+
+> 当前使用 2026 全年导出数据，统计区间固定为 **2025.12.31 00:00 — 2026.12.31 00:00**（共 365 个自然日，不再按首末消息时间推算）：5,598 句真人发言、194 个有消息的日子、19 位群友；2026 自然年 365 天中 194 天活跃、171 天安静。
+
+---
+
+## 本地运行
+
+环境要求：Node.js 22 及以上（当前使用 Node 26 验证）。
+
+```bash
+cd "C:\Nebula\HChenZ\DoublEE Teahouse\2026\doublee-teahouse-2026"
+npm install          # 首次运行
+npm run dev          # 开发预览 http://127.0.0.1:5173/
+```
+
+验证生产构建：
+
+```bash
+npm run check        # TypeScript 类型检查
+npm run build        # 输出到 dist/（相对路径 base './'，可直接静态托管）
+npm run preview      # 本地预览构建结果 http://127.0.0.1:4173/
+```
+
+`dist/` 是纯静态文件，之后可以上传到任意静态托管（GitHub Pages / Cloudflare Pages / Vercel / 对象存储等），无需服务端。
+
+---
+
+## 部署到 GitHub Pages（项目站点）
+
+仓库根目录就是 `doublee-teahouse-2026/` 本身——**只提交这个目录**，不要提交上级的群聊导出 JSON 和 `resources/`（原始聊天记录与图片）。项目已内置 `.github/workflows/deploy.yml`，推送到 `main` 后会自动执行 `npm ci`、类型检查、构建并发布 `dist/`。
+
+项目站点地址为 `https://<GitHub 用户名>.github.io/doublee-teahouse-2026/`；主站 `https://<GitHub 用户名>.github.io/` 不需要改动，项目站点仓库里不要填写 CNAME。
+
+首次部署：
+
+1. 在 GitHub 新建一个名为 `doublee-teahouse-2026` 的 **Public** 仓库，不要勾选初始化 README / .gitignore / License。
+2. 在项目目录执行（本地仓库与首次提交已准备好）：
+   ```bash
+   git remote add origin https://github.com/<GitHub 用户名>/doublee-teahouse-2026.git
+   git push -u origin main
+   ```
+3. 打开仓库 **Settings → Pages → Build and deployment → Source**，选择 **GitHub Actions**（只需设置一次）。
+4. 到仓库 **Actions** 页查看「部署到 GitHub Pages」工作流；完成后访问 `https://<GitHub 用户名>.github.io/doublee-teahouse-2026/`。
+5. 之后每次修改只需提交并推送 `main`，工作流会自动重新部署：
+   ```bash
+   git add -A
+   git commit -m "更新内容"
+   git push
+   ```
+
+部署说明：
+
+- 项目站点使用相对路径（`vite.config.ts` 中 `base: './'`），无需为仓库名改配置。
+- 构建时工作流通过 `SITE_URL=https://<用户名>.github.io/doublee-teahouse-2026/` 把 `index.html` 的 `og:image` 换成绝对地址；如绑定自定义域名，同步修改 `.github/workflows/deploy.yml` 里的 `SITE_URL`。
+- 当前 `index.html` 含 `noindex, nofollow`，搜索引擎不会收录；需要被检索时再移除。
+- 免费账号的 GitHub Pages 只支持**公开仓库**。公开仓库意味着 `src/data/report.json`（含成员昵称、发言摘录）、`scripts/curation.json`、头像与表情包都会随源码公开；`noindex` 只约束页面收录，不保护仓库。私有仓库启用 Pages 需要 GitHub Pro 等付费计划。
+
+---
+
+## 页面内容
+
+| 章节 | 锚点 | 内容 |
+| --- | --- | --- |
+| 00 封面 | `#top` | 霓虹芯片群头像、主题标题、核心数字、滚动提示（时间范围文案为“从 2025.12.31 到 2026.12.31”） |
+| 01 总量 | `#overview` | 年度总量与口径账本；逐月滚动叙事（1–12 月，sticky 舞台，移动端月份步骤条自动跟随） |
+| 02 节律 | `#rhythm` | 12 个月月度条、365 天全年每日热力图（固定 2026-01-01 至 2026-12-31，桌面两行 / 手机三行，53 周不横向滚动）、24 小时发言表盘 |
+| 03 群友 | `#people` | 6 个维度排行榜（随滚动切换，也可点击标签或方向键切换）、回复线路图（19 个节点全部可点选）、9 项年度头衔 |
+| 04 词云 | `#words` | 87 词词云（全部 / AI 与工具 / 学业与工程 / 茶馆日常 随滚动切换，也可点击标签或方向键切换；选词联动详情）、群聊口头禅 |
+| 05 留影 | `#moments` | 名场面（被回复最多的话）、18 张精选表情包灯箱、10 条群友分享链接（2–12 月） |
+| 06 收盏 | `#closing` | 年度结语、数据账本、自动生成的海报（1080×1440 PNG，可保存）；“关于这份报告”说明块已移除 |
+
+导航与交互：顶部 5 个章节选项已合并进左侧章节目录（`≥1041px` 固定在左侧，`≥1400px` 同时展开章节名；`≤1040px` 收进顶部目录抽屉）；全站连续画布与跨章节柔光、阅读进度条、章节高亮、灯箱左右方向键翻页与 Esc 关闭、`prefers-reduced-motion` 降级。第 01、03、04 节滚动切换舞台不再显示“继续向下滚动”提示文字，仅保留进度条与页码；封面右下角与页脚右下角的统计区间文字已移除。
+
+---
+
+## 目录结构
+
+```text
+doublee-teahouse-2026/
+├─ .github/workflows/deploy.yml  GitHub Actions：类型检查、构建并部署到 GitHub Pages
+├─ index.html                 页面标题与分享 meta（由 scripts/sync-meta.mjs 同步）
+├─ vite.config.ts             base './'，开发端口 5173、预览端口 4173
+├─ public/
+│  └─ media/
+│     ├─ avatar-group.webp    群头像（来自导出 JSON）
+│     ├─ avatars/             19 位群友头像（按 UID 哈希命名，不暴露 QQ 号）
+│     ├─ stickers/            18 张精选表情包 webp
+│     └─ og-cover.png         1200×630 分享封面（由 scripts/build-og.mjs 生成）
+├─ scripts/
+│  ├─ build-data.mjs          导出 JSON + curation.json → report.json 与媒体资源
+│  ├─ curation.json           人工策展：统计年份、别名、词云主题词、例句、名场面、书签、相册选图
+│  ├─ sync-meta.mjs           把统计数字同步到 index.html 的标题 / description / OG
+│  └─ build-og.mjs            用本机 Chrome / Edge 无头模式重绘分享封面
+└─ src/
+   ├─ data/report.json        页面唯一数据源（由 build-data.mjs 生成）
+   ├─ components/             Header、ChapterRail、Hero、Overview、MonthStory、Rhythm、People、Words、Moments、Closing 等
+   ├─ lib/                    types、report 工具、poster.ts（Canvas 海报）
+   ├─ styles/                 base / hero / overview / rhythm / people / words / moments / closing
+   ├─ hooks.ts                useCountUp、usePinnedProgress、useInView、useSectionSpy、useScrollLock 等
+   ├─ App.tsx / main.tsx      入口
+   └─ ...
+```
+
+---
+
+## 数据与统计口径
+
+- **数据来源**：QQChatExporter 导出的群聊 JSON 与其 `resources/` 目录。
+- **统计区间（固定写死）**：展示用统计区间固定为 **2025.12.31 00:00 — 2026.12.31 00:00**，不再根据首末消息时间推算；对应 `meta.periodStart / meta.periodEnd / meta.periodLabel / meta.periodShort`，常量定义在 `scripts/build-data.mjs` 顶部的 `PERIOD_START_DATE`、`PERIOD_END_DATE` 等。当前按全年数据处理，页面不显示版本标签。
+- **自然日与热力图**：按 2026 自然年计 365 天（热力图固定展示 2026-01-01 至 2026-12-31，共 53 周）；194 天有消息、171 天安静。
+- **统计年份**：`scripts/curation.json` 的 `year` 指定参与统计的消息年份（当前为 `2026`）。跨年导出中 2025-12-31 的 157 条记录（152 条真人消息、1 条 Q 群管家、4 条系统记录）仍按年份过滤，不计入发言与榜单；页面展示的统计区间则按上面的固定区间展示。
+- **身份识别**：按 UID 识别成员；默认只展示群名片 / 昵称，不显示 QQ 号与 remark 真名。  
+  当前别名映射在 `scripts/curation.json` 的 `aliases` 中：
+  - `2171780558` → 「湖大电气」
+  - `3437855713` → 「WKR」
+  - `Jiahe Fu` 的 UID → 「Jiahe Fu」
+- **时间**：全部按北京时间（UTC+8）归类。
+- **消息口径**：排除系统消息、撤回提示与「Q群管家」；转发按 1 条计；一条消息里的多张图片按图片元素分别计数；词云只使用 `curation.json` 的领域词表，不自动切词。
+- **页面不展示**：QQ 号、remark 真名、完整聊天原文（词云例句为人工挑选并经脚本核对确实存在于群聊中的短句；名场面 3 条来自 `curation.json` 指定消息）。头像文件按 UID 哈希命名、`report.json` 不再写入成员 `uin`，静态资源路径中也不包含 QQ 号。
+- 当前数字：原始导出 5,925 条 → 过滤非 2026 年 157 条 → 2026 年 5,768 条 → 排除系统 158 条、Q 群管家 12 条 → 真人发言 **5,598** 条；19 人；194 个活跃日 / 365 个自然日；峰值日 12 月 22 日（236 条）；最热月 12 月（1,512 条，占 27.0%）；回复关系 50 条边；词云 87 词；表情包 18 张；书签 10 条；名场面 3 条。
+- 2026 各月真人发言：1 月 341、2 月 61、3 月 545、4 月 274、5 月 264、6 月 418、7 月 206、8 月 55、9 月 160、10 月 873、11 月 889、12 月 1,512。
+
+---
+
+## 更新数据
+
+页面、海报、词云、榜单、标题与 OG 描述都会跟随 `report.json` 更新，**不需要改页面代码**：
+
+1. 用 QQChatExporter 重新导出群聊 JSON，把 JSON 与 `resources/` 放到 `C:\Nebula\HChenZ\DoublEE Teahouse\2026\`（或任意目录）。
+2. 运行数据脚本：
+   ```bash
+   npm run data                        # 自动读取工作区根目录最新的 group_DoublEE*.json
+   # 或指定文件：
+   npm run data -- "D:\exports\group_DoublEE茶馆_xxx.json"
+   ```
+   脚本会重新生成 `src/data/report.json`、头像与 `public/media/stickers/`，并自动同步 `index.html` 的标题与分享描述。  
+   统计区间固定写在 `scripts/build-data.mjs` 顶部，不会随导出文件的起止时间变化；如需修改展示区间，改 `PERIOD_START_DATE` / `PERIOD_END_DATE` 后重跑即可。
+3. 如有新增表情包、名场面、链接或热词，按需更新 `scripts/curation.json`：  
+   - `gallery`：相册保留哪些图片（填导出 JSON 中的资源路径；不填则只展示已选 18 张）  
+   - `quotes`：名场面消息 id  
+   - `bookmarkMatchers`：从分享卡片中挑出的链接标题关键词  
+   - `themes` / `examples`：词云词表与例句  
+   - `aliases`：需要脱敏或统一的昵称  
+   - `year`：参与统计的消息年份
+4. 重新生成分享封面（需要本机装有 Chrome 或 Edge；失败不影响页面）：
+   ```bash
+   npm run og
+   ```
+5. 重新检查与构建：
+   ```bash
+   npm run check && npm run build
+   npm run preview
+   ```
+
+---
+
+## 当前待确认事项
+
+- **发布方式与范围**：尚未确定托管平台；页面目前是 `noindex, nofollow`、仅按「群内分享」制作。需要确定链接公开程度后再决定是否去掉该限制。
+- **相册与名场面筛选规则**：当前 18 张表情包为人工审核后的候选（安全 / 动物图为主），3 条名场面由人工指定；是否增减、按什么标准筛选仍待确认。
+- **2025-12-31 消息**：展示区间固定从 2025.12.31 00:00 开始，但消息统计仍只计入 2026 年内的记录（2025-12-31 的 152 条真人消息未计入）；如希望把这天也计入总量与榜单，需要调整 `scripts/curation.json` 的年份过滤与 12 个月分组口径。
+- **部署**：本仓库只包含本地可运行的静态源码；实际部署到公网链接需要托管账号或服务器信息。

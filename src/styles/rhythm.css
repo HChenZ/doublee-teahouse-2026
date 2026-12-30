@@ -1,0 +1,911 @@
+/* ============================================================
+   02 茶馆的节律：日历热力图、月度柱状图与 24 小时生物钟
+   ============================================================ */
+
+.rhythm {
+  position: relative;
+  overflow: clip;
+}
+
+.rhythm .container {
+  position: relative;
+  z-index: 1;
+}
+
+.calendar-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: clamp(30px, 4.8vw, 70px);
+}
+
+.calendar-copy h2 {
+  margin-bottom: 20px;
+}
+
+.calendar-copy .section-lead {
+  margin-bottom: 30px;
+}
+
+/* ---------- 月度条 ---------- */
+.monthly-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin-bottom: 30px;
+}
+
+.month-row {
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+}
+
+.month-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.month-row.is-hot .month-label {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.month-track {
+  position: relative;
+  height: 8px;
+  border-radius: 99px;
+  background: rgba(126, 170, 255, 0.09);
+  overflow: hidden;
+}
+
+.month-track i {
+  display: block;
+  width: var(--w);
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, rgba(95, 150, 255, 0.85), rgba(86, 218, 255, 0.9));
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  transition: transform 1.15s var(--ease-out);
+  transition-delay: 0.08s;
+}
+
+.month-row:nth-child(2) .month-track i { transition-delay: 0.18s; }
+.month-row:nth-child(3) .month-track i { transition-delay: 0.28s; }
+.month-row:nth-child(4) .month-track i { transition-delay: 0.38s; }
+.month-row:nth-child(5) .month-track i { transition-delay: 0.48s; }
+
+.month-row.is-hot .month-track i {
+  background: linear-gradient(90deg, #4ef3e9 0%, #6fa9ff 48%, #ff6ed8 100%);
+  box-shadow: 0 0 14px rgba(108, 204, 255, 0.4);
+}
+
+.rhythm.is-inview .month-track i {
+  transform: scaleX(1);
+}
+
+.month-value {
+  min-width: 104px;
+  font-family: var(--font-num);
+  font-size: 13px;
+  font-weight: 600;
+  color: #dcebff;
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.month-value small {
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--dim);
+}
+
+.fact-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid rgba(128, 170, 255, 0.12);
+}
+
+.fact-list li {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(128, 170, 255, 0.1);
+}
+
+.fact-list li > span {
+  font-size: 12px;
+  color: var(--dim);
+  white-space: nowrap;
+}
+
+.fact-list strong {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #e9f2ff;
+  white-space: nowrap;
+}
+
+.fact-list strong small {
+  margin-left: 4px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.fact-list b {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(76, 243, 234, 0.17);
+  background: rgba(76, 243, 234, 0.08);
+  color: var(--cyan-bright);
+  font-family: var(--font-num);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.fact-list li:nth-child(2) b {
+  border-color: rgba(255, 111, 216, 0.2);
+  background: rgba(255, 111, 216, 0.08);
+  color: #ff9be6;
+}
+
+/* ---------- 日历热力图 ---------- */
+.calendar-visual {
+  min-width: 0;
+}
+
+.calendar-card {
+  position: relative;
+  padding: clamp(16px, 2.2vw, 28px);
+  border-radius: 28px;
+  border: 1px solid rgba(128, 170, 255, 0.15);
+  background: linear-gradient(155deg, rgba(13, 30, 68, 0.82), rgba(7, 17, 43, 0.74));
+  box-shadow: 0 32px 84px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.045);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.calendar-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  background: linear-gradient(140deg, rgba(96, 244, 236, 0.42), transparent 28%, transparent 72%, rgba(160, 112, 255, 0.38));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.calendar-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+
+.legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex: none;
+}
+
+.legend i {
+  font-style: normal;
+  font-size: 10.5px;
+  color: var(--dim);
+}
+
+.legend .lg {
+  width: 12px;
+  height: 12px;
+  border-radius: 3.5px;
+  border: 1px solid rgba(130, 170, 255, 0.1);
+}
+
+.lg1 { background: #1a3a68; }
+.lg2 { background: #1e528d; }
+.lg3 { background: #2478b6; }
+.lg4 { background: #2fa7ce; }
+.lg5 { background: linear-gradient(135deg, #52e8e1, #9c7dff 70%, #ff78dd); }
+
+.heatmap-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.heatmap {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  align-items: start;
+  gap: 8px;
+  /* 每段周数按列等比分配，不再横向滚动；留白给选中外圈与“最热一天”脉冲环 */
+  overflow: visible;
+  padding: 4px 6px 6px 2px;
+}
+
+.heatmap-weekdays {
+  display: grid;
+  grid-template-rows: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  align-self: stretch;
+  padding-top: 25px;
+}
+
+.heatmap-weekdays span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10.5px;
+  line-height: 1;
+  color: var(--muted);
+}
+
+.heatmap-weekdays span.is-muted {
+  color: var(--dim);
+  opacity: 0.6;
+}
+
+.heatmap-main {
+  min-width: 0;
+}
+
+.heatmap-months {
+  display: grid;
+  gap: 4px;
+  height: 19px;
+  margin-bottom: 6px;
+}
+
+.heatmap-months span {
+  overflow: hidden;
+  font-size: 11px;
+  line-height: 19px;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.heatmap-grid {
+  display: grid;
+  gap: 4px;
+}
+
+.heat-cell {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  min-width: 0;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 27%;
+  background: rgba(91, 126, 184, 0.1);
+  transition: background 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.heat-cell.is-out {
+  background: transparent;
+  pointer-events: none;
+}
+
+.heat-cell.level-0 {
+  background: rgba(95, 126, 181, 0.1);
+}
+
+.heat-cell.level-1 {
+  background: #193862;
+  box-shadow: inset 0 0 0 1px rgba(126, 180, 255, 0.04);
+}
+
+.heat-cell.level-2 {
+  background: #1e528c;
+}
+
+.heat-cell.level-3 {
+  background: #247ab6;
+}
+
+.heat-cell.level-4 {
+  background: linear-gradient(135deg, #2ea9cf, #4d8ee8);
+}
+
+.heat-cell.level-5 {
+  background: linear-gradient(135deg, #54e8e2 0%, #739cff 56%, #f178dc 100%);
+  box-shadow: 0 0 16px rgba(90, 220, 244, 0.28);
+}
+
+.heat-cell:not(.is-out):hover,
+.heat-cell:not(.is-out):focus-visible {
+  z-index: 2;
+  border-color: rgba(255, 255, 255, 0.72);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.35), 0 0 14px rgba(86, 220, 255, 0.42);
+  filter: brightness(1.18);
+  outline: none;
+}
+
+.heat-cell.is-selected,
+.heat-cell.is-selected:hover,
+.heat-cell.is-selected:focus-visible {
+  z-index: 3;
+  border-color: var(--cyan);
+  box-shadow: 0 0 0 2px #07132b, 0 0 0 4px var(--cyan), 0 0 18px rgba(76, 243, 234, 0.45);
+}
+
+.heat-cell.is-selected:hover,
+.heat-cell.is-selected:focus-visible {
+  filter: brightness(1.12);
+}
+
+.heat-cell.is-hottest {
+  overflow: visible;
+}
+
+.heat-cell.is-hottest i {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 8px #ffffff;
+  pointer-events: none;
+}
+
+.heat-cell.is-hottest::after {
+  content: '';
+  position: absolute;
+  inset: -5px;
+  border-radius: 40%;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  animation: hottestPulse 2.8s ease-out infinite;
+  pointer-events: none;
+}
+
+.rhythm.is-inview .heat-cell:not(.is-out) {
+  animation: cellFadeIn 0.55s ease backwards;
+  animation-delay: calc(var(--i, 0) * 3ms);
+}
+
+.heat-detail {
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(128, 170, 255, 0.12);
+}
+
+.heat-detail-date {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  line-height: 1.35;
+}
+
+.heat-detail-date span:first-child {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #edf5ff;
+  white-space: nowrap;
+}
+
+.heat-detail-date span:last-child {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.heat-detail-count {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  padding: 0 16px;
+  border-left: 1px solid rgba(128, 170, 255, 0.13);
+  border-right: 1px solid rgba(128, 170, 255, 0.13);
+  white-space: nowrap;
+}
+
+.heat-detail-count strong {
+  font-family: var(--font-num);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--cyan-bright);
+  font-variant-numeric: tabular-nums;
+}
+
+.heat-detail-count span {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.heat-detail-note {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+  text-align: right;
+}
+
+/* ---------- 24 小时表盘 ---------- */
+.clock-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.84fr) minmax(0, 1.16fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 58px);
+}
+
+.clock-copy h3 {
+  margin: 14px 0 20px;
+}
+
+.clock-lead {
+  max-width: 34em;
+  margin-bottom: 26px;
+  color: var(--muted);
+  font-size: clamp(14.5px, 1.1vw, 16.5px);
+  line-height: 1.9;
+}
+
+.peak-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.peak-row {
+  display: grid;
+  grid-template-columns: 26px 58px minmax(0, 1fr) 56px;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 13px;
+  border-radius: 14px;
+  border: 1px solid transparent;
+  text-align: left;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.peak-row:hover {
+  background: rgba(74, 144, 255, 0.07);
+}
+
+.peak-row.is-active {
+  background: rgba(74, 148, 255, 0.09);
+  border-color: rgba(94, 224, 243, 0.22);
+}
+
+.peak-rank {
+  font-family: var(--font-num);
+  font-size: 11px;
+  color: var(--dim);
+  letter-spacing: 0.05em;
+}
+
+.peak-time {
+  font-family: var(--font-num);
+  font-size: 15px;
+  font-weight: 600;
+  color: #f1f7ff;
+  letter-spacing: -0.01em;
+}
+
+.peak-bar {
+  display: block;
+  height: 6px;
+  border-radius: 99px;
+  background: rgba(126, 170, 255, 0.1);
+  overflow: hidden;
+}
+
+.peak-bar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #4ef3e9, #76a1ff 56%, #ff6ed8);
+  transition: box-shadow 0.25s ease;
+}
+
+.peak-row.is-active .peak-bar i {
+  box-shadow: 0 0 14px rgba(76, 243, 234, 0.55);
+}
+
+.peak-count {
+  font-family: var(--font-num);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--muted);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.clock-hint {
+  font-size: 11.5px;
+  color: var(--dim);
+  letter-spacing: 0.03em;
+}
+
+.clock-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+.clock-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 68%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(63, 214, 242, 0.22), rgba(126, 82, 255, 0.13) 45%, transparent 70%);
+  filter: blur(40px);
+  pointer-events: none;
+}
+
+.clock-svg {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 610px);
+  height: auto;
+  overflow: visible;
+}
+
+.hour-group {
+  cursor: pointer;
+  outline: none;
+}
+
+.hour-tick {
+  fill: rgba(128, 170, 255, 0.34);
+  transition: fill 0.25s ease;
+}
+
+.hour-group.is-selected .hour-tick,
+.hour-group:hover .hour-tick {
+  fill: #8cfbf4;
+}
+
+.hour-outer-tick {
+  stroke: rgba(128, 170, 255, 0.14);
+  stroke-width: 1;
+  transition: stroke 0.25s ease;
+}
+
+.hour-group.is-peak .hour-outer-tick {
+  stroke: rgba(124, 230, 250, 0.38);
+}
+
+.hour-group:focus-visible .hour-outer-tick {
+  stroke: var(--cyan);
+  stroke-width: 2.6;
+}
+
+.hour-bar {
+  stroke: url(#hourGrad);
+  stroke-width: 10;
+  stroke-linecap: round;
+  opacity: 0.68;
+  stroke-dasharray: 200;
+  stroke-dashoffset: 200;
+  transition: opacity 0.25s ease, stroke-width 0.25s ease;
+}
+
+.rhythm.is-inview .hour-bar {
+  animation: hourBarIn 1.05s var(--ease-out) forwards;
+  animation-delay: var(--delay, 0ms);
+}
+
+.hour-group.is-peak .hour-bar {
+  opacity: 0.86;
+}
+
+.hour-group:hover .hour-bar,
+.hour-group.is-selected .hour-bar,
+.hour-group:focus-visible .hour-bar {
+  opacity: 1;
+  stroke-width: 15;
+}
+
+.hour-group.is-empty .hour-bar {
+  display: none;
+}
+
+.hour-zero {
+  fill: rgba(110, 145, 205, 0.38);
+}
+
+.hour-label {
+  fill: #7892bb;
+  font-family: var(--font-num);
+  font-size: 15px;
+  font-weight: 500;
+  pointer-events: none;
+  transition: fill 0.22s ease;
+}
+
+.hour-group.is-peak .hour-label {
+  fill: #b9f4ff;
+  font-weight: 600;
+}
+
+.hour-group:hover .hour-label,
+.hour-group.is-selected .hour-label,
+.hour-group:focus-visible .hour-label {
+  fill: #ffffff;
+  font-weight: 700;
+}
+
+.hour-group.is-empty .hour-label,
+.hour-label.is-empty-label {
+  fill: #3d567c;
+}
+
+.hour-group.is-empty:hover .hour-label,
+.hour-group.is-empty.is-selected .hour-label {
+  fill: #7f99c1;
+}
+
+.hour-hit {
+  pointer-events: all;
+}
+
+.clock-time {
+  fill: #ffffff;
+  font-family: var(--font-num);
+  font-size: 44px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.clock-count {
+  fill: #a9c3e6;
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.clock-speaker {
+  fill: #7f9ac2;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+@keyframes hottestPulse {
+  0% { opacity: 0.85; }
+  70%, 100% { opacity: 0; }
+}
+
+@keyframes cellFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes hourBarIn {
+  to { stroke-dashoffset: 0; }
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1024px) {
+  .calendar-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 34px;
+  }
+  .calendar-copy {
+    max-width: 640px;
+  }
+  .calendar-visual {
+    max-width: 760px;
+  }
+  .clock-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .clock-copy {
+    max-width: 620px;
+  }
+  .clock-visual {
+    order: 2;
+  }
+  .peak-list {
+    max-width: 540px;
+  }
+}
+
+@media (max-width: 720px) {
+  .monthly-bars {
+    gap: 11px;
+    margin-bottom: 24px;
+  }
+  .month-row {
+    grid-template-columns: 40px minmax(0, 1fr) auto;
+    gap: 10px;
+  }
+  .month-label {
+    font-size: 12px;
+  }
+  .month-value {
+    min-width: 90px;
+    font-size: 12px;
+  }
+  .month-value small {
+    font-size: 10.5px;
+  }
+  .fact-list li {
+    grid-template-columns: 84px minmax(0, 1fr) auto;
+    gap: 8px;
+  }
+  .fact-list strong {
+    font-size: 13.5px;
+  }
+  .fact-list b {
+    font-size: 11px;
+    padding: 3px 8px;
+  }
+  .calendar-card {
+    border-radius: 22px;
+  }
+  .calendar-meta {
+    font-size: 11px;
+    margin-bottom: 14px;
+  }
+  .heatmap-stack {
+    gap: 10px;
+  }
+  .heatmap {
+    grid-template-columns: 19px minmax(0, 1fr);
+    gap: 6px;
+    padding: 3px 4px 5px 2px;
+  }
+  .heatmap-weekdays,
+  .heatmap-grid,
+  .heatmap-months {
+    gap: 3px;
+  }
+  .heatmap-weekdays {
+    padding-top: 23px;
+  }
+  .heatmap-weekdays span {
+    font-size: 9.5px;
+  }
+  .heatmap-months {
+    height: 17px;
+    margin-bottom: 6px;
+  }
+  .heatmap-months span {
+    font-size: 10px;
+    line-height: 17px;
+  }
+  .heat-detail {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px 12px;
+    margin-top: 14px;
+    padding-top: 13px;
+  }
+  .heat-detail-date {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .heat-detail-count {
+    grid-column: 2;
+    grid-row: 1;
+    padding: 0 0 0 12px;
+    border-right: 0;
+  }
+  .heat-detail-count strong {
+    font-size: 25px;
+  }
+  .heat-detail-note {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    text-align: left;
+    font-size: 11.5px;
+  }
+  .clock-copy h3 {
+    margin: 12px 0 16px;
+  }
+  .clock-lead {
+    margin-bottom: 20px;
+    font-size: 14px;
+  }
+  .peak-row {
+    grid-template-columns: 24px 54px minmax(0, 1fr) 52px;
+    gap: 9px;
+    padding: 9px 10px;
+  }
+  .clock-hint {
+    display: none;
+  }
+  .clock-svg {
+    width: 100%;
+    max-width: 520px;
+  }
+  .hour-label {
+    font-size: 23px;
+  }
+  .hour-bar {
+    stroke-width: 15;
+  }
+  .hour-group:hover .hour-bar,
+  .hour-group.is-selected .hour-bar,
+  .hour-group:focus-visible .hour-bar {
+    stroke-width: 22;
+  }
+  .cloud-legend {
+    gap: 6px;
+  }
+  .clock-time {
+    font-size: 56px;
+  }
+  .clock-count {
+    font-size: 27px;
+  }
+  .clock-speaker {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .calendar-card {
+    padding: 14px 12px;
+  }
+  .calendar-meta > span:first-child {
+    letter-spacing: 0;
+  }
+  .legend .lg {
+    width: 10px;
+    height: 10px;
+  }
+  .heatmap {
+    grid-template-columns: 16px minmax(0, 1fr);
+    gap: 5px;
+  }
+  .heatmap-weekdays span {
+    font-size: 9px;
+  }
+  .heat-cell {
+    border-radius: 24%;
+  }
+  .fact-list li {
+    grid-template-columns: 74px minmax(0, 1fr) auto;
+    gap: 7px;
+  }
+}
+
+@media (max-width: 350px) {
+  .fact-list li {
+    grid-template-columns: 78px minmax(0, 1fr);
+    row-gap: 2px;
+  }
+  .fact-list b {
+    grid-column: 2;
+    justify-self: start;
+    margin-top: 2px;
+  }
+}

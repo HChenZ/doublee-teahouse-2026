@@ -1,0 +1,1146 @@
+/* ============================================================
+   05 茶馆留影：名场面、表情包墙、年度书签与灯箱
+   ============================================================ */
+
+.moments {
+  position: relative;
+  overflow: clip;
+}
+
+.moments-bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.moments-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+}
+
+.moments-orb.orb-a {
+  top: 6%;
+  right: -8%;
+  width: min(560px, 64vw);
+  aspect-ratio: 1;
+  background: radial-gradient(circle, rgba(139, 92, 255, 0.22), transparent 68%);
+}
+
+.moments-orb.orb-b {
+  bottom: 14%;
+  left: -10%;
+  width: min(500px, 60vw);
+  aspect-ratio: 1;
+  background: radial-gradient(circle, rgba(255, 95, 210, 0.14), transparent 68%);
+}
+
+.moments .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- 章节头部 ---------- */
+.moments-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 26px 48px;
+  margin-bottom: clamp(36px, 4.6vw, 58px);
+}
+
+.moments-head-side {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 520px;
+  min-width: 0;
+  padding-bottom: 6px;
+}
+
+.moments-tally {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.moments-tally span {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(128, 170, 255, 0.16);
+  background: rgba(10, 20, 52, 0.5);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.moments-tally strong {
+  font-family: var(--font-num);
+  font-size: 14px;
+  font-weight: 600;
+  color: #f2f8ff;
+}
+
+.block-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px 40px;
+  margin-bottom: clamp(22px, 2.8vw, 34px);
+}
+
+.block-heading h3 {
+  margin-top: 12px;
+}
+
+.block-note {
+  max-width: 42ch;
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--muted);
+}
+
+/* ---------- 05.1 被接住的话 ---------- */
+.quote-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.quote-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 262px;
+  padding: 26px 24px 22px;
+  border-radius: 26px;
+  border: 1px solid rgba(128, 170, 255, 0.15);
+  background: linear-gradient(160deg, rgba(20, 32, 78, 0.72), rgba(9, 14, 42, 0.66));
+  box-shadow: 0 26px 64px -30px rgba(0, 3, 16, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  overflow: hidden;
+  transition: transform 0.4s var(--ease-out), border-color 0.3s ease, box-shadow 0.35s ease;
+}
+
+.quote-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--q-accent, rgba(92, 244, 234, 0.65)), transparent);
+  opacity: 0.75;
+}
+
+.quote-card::after {
+  content: '';
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--q-glow, rgba(76, 243, 234, 0.2)), transparent 66%);
+  pointer-events: none;
+}
+
+.quote-card-0 { --q-accent: rgba(92, 244, 234, 0.72); --q-glow: rgba(76, 243, 234, 0.2); }
+.quote-card-1 { --q-accent: rgba(164, 130, 255, 0.78); --q-glow: rgba(139, 92, 255, 0.24); }
+.quote-card-2 { --q-accent: rgba(255, 111, 216, 0.78); --q-glow: rgba(255, 95, 210, 0.22); }
+
+.quote-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(128, 170, 255, 0.32);
+  box-shadow: 0 34px 74px -28px rgba(0, 3, 16, 0.95), 0 0 40px -20px var(--q-glow);
+}
+
+.moments.is-inview .quote-card {
+  animation: quoteIn 0.7s var(--ease-out) backwards;
+  animation-delay: calc(var(--i, 0) * 80ms);
+}
+
+.quote-card:nth-child(2) { animation-delay: 80ms; }
+.quote-card:nth-child(3) { animation-delay: 160ms; }
+
+.quote-mark {
+  position: absolute;
+  top: 6px;
+  right: 18px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 104px;
+  line-height: 1;
+  color: rgba(160, 190, 255, 0.12);
+  pointer-events: none;
+  user-select: none;
+}
+
+.quote-index {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 16px;
+  font-family: var(--font-num);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--q-accent, var(--cyan));
+}
+
+.quote-index::after {
+  content: '';
+  width: 26px;
+  height: 1px;
+  margin-left: 10px;
+  background: currentColor;
+  opacity: 0.6;
+}
+
+.quote-card blockquote {
+  position: relative;
+  z-index: 1;
+  font-size: clamp(19px, 1.7vw, 25px);
+  font-weight: 700;
+  line-height: 1.55;
+  letter-spacing: -0.02em;
+  color: #f5faff;
+}
+
+.quote-note {
+  position: relative;
+  z-index: 1;
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.quote-card footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+.quote-author {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.quote-avatar {
+  display: block;
+  width: 36px;
+  height: 36px;
+  padding: 2px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(76, 243, 234, 0.78), rgba(139, 92, 255, 0.78));
+  flex: none;
+}
+
+.quote-avatar img,
+.quote-avatar span {
+  border-radius: 50%;
+}
+
+.quote-author strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #eef5ff;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.quote-author > div > span {
+  display: block;
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--dim);
+}
+
+.quote-replies {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex: none;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(128, 170, 255, 0.15);
+  background: rgba(6, 14, 38, 0.55);
+  color: #bcd2f2;
+  font-size: 11px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.quote-replies svg {
+  width: 13px;
+  height: 13px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+/* ---------- 05.2 表情包墙 ---------- */
+.gallery-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 430px;
+}
+
+.gallery-meta p {
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--muted);
+}
+
+.gallery-meta p strong {
+  font-family: var(--font-num);
+  font-size: 1.1em;
+  font-weight: 600;
+  color: #eef6ff;
+}
+
+.gallery-meta-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  color: var(--dim);
+  letter-spacing: 0.03em;
+}
+
+.gallery-meta-hint::before {
+  content: '';
+  width: 16px;
+  height: 1px;
+  background: var(--cyan);
+  opacity: 0.6;
+}
+
+.sticker-wall {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.sticker-card {
+  --tint: rgba(76, 243, 234, 0.16);
+  --edge: rgba(86, 243, 234, 0.46);
+  --glow: rgba(76, 243, 234, 0.5);
+  --badge: #8ffbf5;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  aspect-ratio: 1 / 1.1;
+  padding: 9px 9px 7px;
+  border-radius: 22px;
+  border: 1px solid rgba(128, 170, 255, 0.14);
+  background:
+    radial-gradient(100% 78% at 50% 0%, var(--tint), transparent 70%),
+    linear-gradient(160deg, rgba(17, 32, 72, 0.78), rgba(8, 14, 40, 0.7));
+  text-align: left;
+  overflow: hidden;
+  transition: transform 0.35s var(--ease-out), border-color 0.25s ease, box-shadow 0.35s ease;
+}
+
+.sticker-card.tone-cyan { --tint: rgba(76, 243, 234, 0.16); --edge: rgba(86, 243, 234, 0.48); --glow: rgba(76, 243, 234, 0.5); --badge: #8ffbf5; }
+.sticker-card.tone-violet { --tint: rgba(139, 92, 255, 0.2); --edge: rgba(170, 138, 255, 0.5); --glow: rgba(139, 92, 255, 0.55); --badge: #cbb8ff; }
+.sticker-card.tone-pink { --tint: rgba(255, 95, 210, 0.16); --edge: rgba(255, 125, 222, 0.48); --glow: rgba(255, 95, 210, 0.5); --badge: #ffa3e8; }
+.sticker-card.tone-blue { --tint: rgba(43, 140, 255, 0.2); --edge: rgba(108, 168, 255, 0.5); --glow: rgba(70, 150, 255, 0.55); --badge: #a6c9ff; }
+.sticker-card.tone-amber { --tint: rgba(255, 179, 92, 0.17); --edge: rgba(255, 188, 112, 0.5); --glow: rgba(255, 170, 84, 0.45); --badge: #ffd0a0; }
+.sticker-card.tone-mint { --tint: rgba(110, 255, 190, 0.14); --edge: rgba(128, 255, 204, 0.46); --glow: rgba(100, 255, 196, 0.45); --badge: #a4ffd6; }
+
+.sticker-card:hover {
+  z-index: 2;
+  transform: translateY(-5px) rotate(-1.2deg);
+  border-color: var(--edge);
+  box-shadow: 0 24px 44px -22px rgba(0, 3, 16, 0.95), 0 0 30px -14px var(--glow);
+}
+
+.moments.is-inview .sticker-card {
+  animation: stickerFade 0.65s ease backwards;
+  animation-delay: calc(var(--i, 0) * 35ms);
+}
+
+.sticker-img-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-height: 0;
+  padding: 6px;
+  border-radius: 15px;
+  background: rgba(4, 10, 28, 0.5);
+  overflow: hidden;
+}
+
+.sticker-img-wrap img {
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 11px;
+  transition: transform 0.45s var(--ease-out);
+  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.35));
+}
+
+.sticker-card:hover .sticker-img-wrap img {
+  transform: scale(1.07);
+}
+
+.sticker-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  min-width: 0;
+  padding: 7px 3px 0;
+}
+
+.sticker-sender {
+  min-width: 0;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #c7d9f2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sticker-count {
+  flex: none;
+  font-family: var(--font-num);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--badge);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.sticker-zoom {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(4, 10, 26, 0.72);
+  color: #e8f5ff;
+  opacity: 0;
+  transform: scale(0.85);
+  transition: opacity 0.25s ease, transform 0.25s var(--ease-out);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  pointer-events: none;
+}
+
+.sticker-card:hover .sticker-zoom,
+.sticker-card:focus-visible .sticker-zoom {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.sticker-zoom svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ---------- 05.3 年度书签 ---------- */
+.bookmarks-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+  align-items: start;
+  gap: clamp(28px, 4vw, 64px);
+}
+
+.bookmarks-copy h3 {
+  margin: 14px 0 20px;
+}
+
+.bookmarks-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 28px;
+  margin: 26px 0 16px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(128, 170, 255, 0.13);
+}
+
+.bookmarks-facts div {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 3px;
+}
+
+.bookmarks-facts dt {
+  font-size: 11.5px;
+  color: var(--dim);
+}
+
+.bookmarks-facts dd {
+  font-family: var(--font-num);
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: #f4f9ff;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.bookmarks-facts small {
+  margin-left: 2px;
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.bookmarks-note {
+  font-size: 11.5px;
+  line-height: 1.7;
+  color: var(--dim);
+}
+
+.bookmark-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.bookmark-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 20px;
+  border-radius: 20px;
+  border: 1px solid rgba(128, 170, 255, 0.14);
+  background: linear-gradient(140deg, rgba(15, 30, 68, 0.7), rgba(8, 15, 42, 0.6));
+  transition: transform 0.35s var(--ease-out), border-color 0.25s ease, background 0.3s ease, box-shadow 0.35s ease;
+}
+
+.bookmark-card:hover {
+  transform: translateX(5px);
+  border-color: rgba(86, 243, 234, 0.36);
+  background: linear-gradient(140deg, rgba(19, 40, 86, 0.82), rgba(10, 18, 50, 0.7));
+  box-shadow: 0 20px 44px -24px rgba(0, 3, 16, 0.9), 0 0 30px -18px rgba(76, 243, 234, 0.4);
+}
+
+.bookmark-no {
+  flex: none;
+  font-family: var(--font-num);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--dim);
+}
+
+.bookmark-main {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+  min-width: 0;
+}
+
+.bookmark-domain {
+  font-family: var(--font-num);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cyan);
+}
+
+.bookmark-title {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  color: #f2f8ff;
+  transition: color 0.25s ease;
+}
+
+.bookmark-card:hover .bookmark-title {
+  color: #ffffff;
+}
+
+.bookmark-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.bookmark-avatar {
+  display: block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex: none;
+  background: rgba(128, 170, 255, 0.18);
+}
+
+.bookmark-meta i {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--dim);
+}
+
+.bookmark-go {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(128, 170, 255, 0.18);
+  color: #cfe2fb;
+  transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.35s var(--ease-out);
+}
+
+.bookmark-card:hover .bookmark-go {
+  background: var(--cyan);
+  border-color: transparent;
+  color: #04121e;
+  transform: translate(2px, -2px);
+}
+
+.bookmark-go svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ---------- 表情包灯箱 ---------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(14px, 3vw, 40px);
+  background: rgba(2, 5, 16, 0.82);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  overflow-y: auto;
+  animation: fadeIn 0.25s ease both;
+}
+
+.lightbox-panel {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+  width: min(100%, 920px);
+  max-height: min(90vh, 660px);
+  border-radius: 30px;
+  border: 1px solid rgba(128, 170, 255, 0.2);
+  background: linear-gradient(150deg, rgba(15, 28, 66, 0.97), rgba(7, 12, 34, 0.98));
+  box-shadow: 0 50px 120px -30px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+  animation: lightboxIn 0.45s var(--ease-out) both;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(128, 170, 255, 0.22);
+  background: rgba(6, 14, 36, 0.72);
+  color: #e6f2ff;
+  transition: background 0.25s ease, border-color 0.25s ease, transform 0.3s var(--ease-out);
+}
+
+.lightbox-close:hover {
+  background: rgba(76, 243, 234, 0.16);
+  border-color: rgba(76, 243, 234, 0.5);
+  transform: rotate(90deg);
+}
+
+.lightbox-close svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+
+.lightbox-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 420px;
+  padding: clamp(20px, 3vw, 38px);
+  background:
+    radial-gradient(80% 80% at 50% 45%, rgba(44, 92, 168, 0.28), transparent 70%),
+    rgba(4, 9, 24, 0.65);
+}
+
+.lightbox-img-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: min(56vh, 440px);
+  padding: 0 46px;
+  animation: stickerPop 0.45s var(--ease-out) both;
+}
+
+.lightbox-img-wrap img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: opacity 0.25s ease;
+  filter: drop-shadow(0 20px 24px rgba(0, 0, 0, 0.5));
+}
+
+.lightbox-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(128, 170, 255, 0.2);
+  background: rgba(5, 12, 32, 0.72);
+  color: #e9f4ff;
+  transform: translateY(-50%);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: background 0.25s ease, border-color 0.25s ease, transform 0.3s var(--ease-out);
+}
+
+.lightbox-arrow:hover {
+  background: rgba(76, 243, 234, 0.18);
+  border-color: rgba(76, 243, 234, 0.5);
+  transform: translateY(-50%) scale(1.06);
+}
+
+.arrow-prev { left: 14px; }
+.arrow-next { right: 14px; }
+
+.lightbox-arrow svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.lightbox-counter {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(128, 170, 255, 0.15);
+  background: rgba(4, 10, 28, 0.72);
+  color: var(--muted);
+  font-family: var(--font-num);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.lightbox-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(24px, 3vw, 34px) clamp(22px, 2.8vw, 34px) clamp(22px, 2.6vw, 28px);
+  overflow-y: auto;
+}
+
+.lightbox-kicker {
+  margin-bottom: 14px;
+  padding-right: 48px;
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+
+.lightbox-info h3 {
+  margin-bottom: 14px;
+  font-size: clamp(28px, 3vw, 36px);
+}
+
+.lightbox-info h3 .gradient-text {
+  font-family: var(--font-num);
+  font-size: 1.18em;
+  font-weight: 700;
+}
+
+.lightbox-desc {
+  margin-bottom: 22px;
+  font-size: 13.5px;
+  line-height: 1.85;
+  color: var(--muted);
+}
+
+.lightbox-senders {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(128, 170, 255, 0.12);
+}
+
+.lightbox-label {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--dim);
+}
+
+.lightbox-sender-row {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.lightbox-sender-name {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #e2eeff;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lightbox-sender-track {
+  height: 6px;
+  border-radius: 99px;
+  background: rgba(126, 170, 255, 0.1);
+  overflow: hidden;
+}
+
+.lightbox-sender-track i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #4ef3e9, #8b8cff 60%, #ff6ed8);
+  transform-origin: 0 50%;
+  animation: lightboxBar 0.7s var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * 70ms + 120ms);
+}
+
+.lightbox-sender-count {
+  font-family: var(--font-num);
+  font-size: 11.5px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.lightbox-tip {
+  margin-top: auto;
+  padding-top: 22px;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  color: var(--dim);
+}
+
+/* ---------- 动画 ---------- */
+@keyframes quoteIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes stickerFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes lightboxIn {
+  from { opacity: 0; transform: translateY(18px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes stickerPop {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes lightboxBar {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1024px) {
+  .sticker-wall {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .bookmarks-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+  }
+  .bookmarks-copy {
+    max-width: 640px;
+  }
+}
+
+@media (max-width: 900px) {
+  .quote-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 680px;
+    gap: 12px;
+  }
+  .quote-card {
+    min-height: 0;
+    padding: 22px 20px 18px;
+  }
+  .quote-card blockquote {
+    font-size: 21px;
+  }
+  .quote-card footer {
+    padding-top: 18px;
+  }
+}
+
+@media (max-width: 720px) {
+  .moments-head {
+    gap: 18px;
+    margin-bottom: 30px;
+  }
+  .moments-head-side {
+    gap: 14px;
+    padding-bottom: 0;
+  }
+  .block-heading {
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .block-heading h3 {
+    margin-top: 10px;
+  }
+  .block-note {
+    font-size: 12.5px;
+    line-height: 1.75;
+  }
+  .quote-mark {
+    font-size: 84px;
+    right: 14px;
+  }
+  .quote-index {
+    margin-bottom: 12px;
+  }
+  .quote-card blockquote {
+    font-size: 19px;
+    line-height: 1.6;
+  }
+  .quote-avatar {
+    width: 32px;
+    height: 32px;
+  }
+  .sticker-wall {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .sticker-card {
+    padding: 7px 7px 5px;
+    border-radius: 17px;
+    aspect-ratio: 1 / 1.12;
+  }
+  .sticker-img-wrap {
+    padding: 4px;
+    border-radius: 12px;
+  }
+  .sticker-img-wrap img {
+    border-radius: 8px;
+  }
+  .sticker-caption {
+    padding: 6px 2px 0;
+    gap: 4px;
+  }
+  .sticker-sender {
+    font-size: 10.5px;
+  }
+  .sticker-count {
+    font-size: 10.5px;
+  }
+  .sticker-zoom {
+    display: none;
+  }
+  .gallery-meta {
+    gap: 6px;
+  }
+  .gallery-meta p {
+    font-size: 12.5px;
+    line-height: 1.75;
+  }
+  .bookmarks-facts {
+    margin: 20px 0 14px;
+    padding-top: 16px;
+    gap: 12px 24px;
+  }
+  .bookmarks-facts dd {
+    font-size: 26px;
+  }
+  .bookmark-list {
+    gap: 8px;
+  }
+  .bookmark-card {
+    gap: 11px;
+    padding: 14px 13px;
+    border-radius: 17px;
+  }
+  .bookmark-card:hover {
+    transform: none;
+  }
+  .bookmark-no {
+    font-size: 10.5px;
+  }
+  .bookmark-domain {
+    font-size: 10px;
+  }
+  .bookmark-title {
+    font-size: 13.5px;
+    line-height: 1.55;
+  }
+  .bookmark-meta {
+    font-size: 11px;
+    gap: 5px;
+  }
+  .bookmark-go {
+    width: 32px;
+    height: 32px;
+  }
+  .lightbox {
+    padding: 12px;
+    align-items: center;
+  }
+  .lightbox-panel {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    max-height: calc(100dvh - 24px);
+    border-radius: 24px;
+    overflow-y: auto;
+  }
+  .lightbox-stage {
+    min-height: 0;
+    height: min(40vh, 330px);
+    padding: 22px 48px 26px;
+  }
+  .lightbox-img-wrap {
+    height: 100%;
+    padding: 0;
+  }
+  .lightbox-close {
+    top: 10px;
+    right: 10px;
+    width: 36px;
+    height: 36px;
+  }
+  .lightbox-arrow {
+    width: 36px;
+    height: 36px;
+  }
+  .arrow-prev { left: 8px; }
+  .arrow-next { right: 8px; }
+  .lightbox-counter {
+    bottom: 6px;
+    font-size: 10px;
+    padding: 3px 9px;
+  }
+  .lightbox-info {
+    padding: 16px 18px 18px;
+    overflow-y: visible;
+  }
+  .lightbox-kicker {
+    margin-bottom: 8px;
+    padding-right: 0;
+    font-size: 10.5px;
+  }
+  .lightbox-info h3 {
+    margin-bottom: 10px;
+    font-size: 24px;
+  }
+  .lightbox-desc {
+    margin-bottom: 14px;
+    font-size: 12.5px;
+    line-height: 1.75;
+  }
+  .lightbox-senders {
+    gap: 8px;
+    padding-top: 13px;
+  }
+  .lightbox-tip {
+    display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .moments-tally span {
+    padding: 5px 10px;
+    font-size: 11.5px;
+  }
+  .sticker-wall {
+    gap: 6px;
+  }
+  .sticker-card {
+    border-radius: 15px;
+    padding: 6px 6px 4px;
+  }
+  .sticker-sender,
+  .sticker-count {
+    font-size: 10px;
+  }
+}
