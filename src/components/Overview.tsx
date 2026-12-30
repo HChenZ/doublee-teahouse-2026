@@ -24,7 +24,7 @@ export default function Overview() {
             <span className="soft-text">一群人的群聊，是这一年。</span>
           </h2>
           <p className="overview-lead">
-            从 {meta.periodStart.replaceAll('-', '.')} 到 {meta.periodEnd.replaceAll('-', '.')}，共 {stats.calendarDays} 个自然日，有 {stats.activeDays} 天茶馆亮着灯。
+            从 {meta.startDate.replaceAll('-', '.')} 到 {meta.endDate.replaceAll('-', '.')}，共 {stats.calendarDays} 个自然日，有 {stats.activeDays} 天茶馆亮着灯。
             {stats.hottestMonth.label}最热闹，占了这一年 {stats.hottestMonth.share}% 的发言。
           </p>
         </div>

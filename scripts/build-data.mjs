@@ -560,7 +560,8 @@ const meta = {
   periodStart: `${PERIOD_START_DATE} ${PERIOD_START_TIME}`,
   periodEnd: `${PERIOD_END_DATE} ${PERIOD_END_TIME}`,
   startDate: PERIOD_START_DATE, endDate: PERIOD_END_DATE,
-  periodLabel: `${dotDate(PERIOD_START_DATE)} ${PERIOD_START_TIME} — ${dotDate(PERIOD_END_DATE)} ${PERIOD_END_TIME}`,
+  // 对外展示统一精确到天；时间边界仍按上面的 00:00 计算
+  periodLabel: `${dotDate(PERIOD_START_DATE)} — ${dotDate(PERIOD_END_DATE)}`,
   periodShort: `${dotDate(PERIOD_START_DATE)} — ${dotDate(PERIOD_END_DATE)}`,
   startTime: PERIOD_START_TIME, endTime: PERIOD_END_TIME,
   spanDays, calendarDays, sourceFile: path.basename(jsonPath),

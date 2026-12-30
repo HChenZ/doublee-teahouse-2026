@@ -202,7 +202,7 @@ export async function generatePoster(): Promise<{ dataUrl: string; blob: Blob }>
   ctx.fillText('茶还热着。', 66, 396);
   ctx.restore();
 
-  const lead = `从 ${meta.periodStart.replaceAll('-', '.')} 到 ${meta.periodEnd.replaceAll('-', '.')}，${stats.activeDays} 个有消息的日子都收在这张图里。`;
+  const lead = `从 ${meta.startDate.replaceAll('-', '.')} 到 ${meta.endDate.replaceAll('-', '.')}，${stats.activeDays} 个有消息的日子都收在这张图里。`;
   const leadSize = fitFont(ctx, lead, 920, 25, 18, 500, CN_FONT);
   ctx.fillStyle = '#b8cdec';
   ctx.font = `500 ${leadSize}px ${CN_FONT}`;
@@ -427,17 +427,14 @@ export async function generatePoster(): Promise<{ dataUrl: string; blob: Blob }>
   ctx.stroke();
 
   ctx.fillStyle = '#8ea8ce';
-  ctx.font = `500 19px ${CN_FONT}`;
-  ctx.fillText(`统计区间 ${meta.periodStart.replaceAll('-', '.')} — ${meta.periodEnd.replaceAll('-', '.')}（北京时间）`, 72, 1370);
+  ctx.font = `500 17px ${CN_FONT}`;
+  ctx.fillText(`信号满格 · 一壶 ${meta.year}`, 72, 1370);
   ctx.textAlign = 'right';
   ctx.fillStyle = '#6ff7ef';
   ctx.font = `600 19px ${CN_FONT}`;
   ctx.fillText(`${meta.groupName} · ${meta.year}`, 1008, 1370);
-  ctx.textAlign = 'left';
   ctx.fillStyle = '#566f97';
   ctx.font = `500 16px ${CN_FONT}`;
-  ctx.fillText(`信号满格 · 一壶 ${meta.year}`, 72, 1400);
-  ctx.textAlign = 'right';
   ctx.fillText('年度海报', 1008, 1400);
   ctx.textAlign = 'left';
 

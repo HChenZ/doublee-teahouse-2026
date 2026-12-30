@@ -155,7 +155,7 @@ export default function Closing() {
           <ChapterMark index="06" label="收盏" tone="violet" />
           <h2 className="closing-title">茶馆不散，<br /><span className="gradient-text">明年再续一盏。</span></h2>
           <p className="closing-lead">
-            从 {meta.periodStart.replaceAll('-', '.')} 到 {meta.periodEnd.replaceAll('-', '.')}，{fmt.format(stats.humanMessages)} 句发言、{stats.activeDays} 个亮灯的日子，被收进这一页。
+            从 {meta.startDate.replaceAll('-', '.')} 到 {meta.endDate.replaceAll('-', '.')}，{fmt.format(stats.humanMessages)} 句发言、{stats.activeDays} 个亮灯的日子，被收进这一页。
             谢谢每一位来坐坐的群友，也谢谢每一句接住彼此的话。
           </p>
 
@@ -173,7 +173,7 @@ export default function Closing() {
           <p className="closing-edition">
             <span className="signal-icon" aria-hidden="true"><i /><i /><i /><i /></span>
             <span>{meta.groupName} · {meta.year} · </span>
-            <span>统计区间 {meta.periodStart.replaceAll('-', '.')} — {meta.periodEnd.replaceAll('-', '.')}（北京时间）</span>
+            <span>统计区间 {meta.periodShort}（北京时间）</span>
           </p>
         </div>
 
