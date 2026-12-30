@@ -67,8 +67,6 @@ export default function Hero() {
           <p className="hero-edition hero-anim" style={{ ['--d' as string]: '0.05s' }}>
             <span className="live-dot" aria-hidden="true" />
             {meta.groupName} · {meta.year}
-            <span className="edition-sep">/</span>
-            {meta.periodShort}
           </p>
 
           <h1 className="hero-title">
