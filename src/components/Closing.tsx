@@ -172,8 +172,7 @@ export default function Closing() {
 
           <p className="closing-edition">
             <span className="signal-icon" aria-hidden="true"><i /><i /><i /><i /></span>
-            <span>{meta.groupName} · {meta.year} · </span>
-            <span>统计区间 {meta.periodShort}（北京时间）</span>
+            <span>{meta.groupName} · {meta.year}</span>
           </p>
         </div>
 
