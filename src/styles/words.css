@@ -379,16 +379,6 @@
   stroke-width: 1.2px;
 }
 
-.cloud-overflow-note {
-  display: block;
-  margin-top: 2px;
-  font-size: 10.5px;
-  color: var(--dim);
-  opacity: 0.86;
-  white-space: nowrap;
-  pointer-events: none;
-}
-
 .cloud-corner {
   position: absolute;
   z-index: 1;

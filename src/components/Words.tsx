@@ -59,13 +59,11 @@ const WordCloud = memo(function WordCloud({
   activeTheme,
   selectedText,
   onSelect,
-  onHiddenCount,
 }: {
   words: CloudWord[];
   activeTheme: string;
   selectedText: string;
   onSelect: (text: string) => void;
-  onHiddenCount: (count: number) => void;
 }) {
   const wrapRef = useRef<HTMLDivElement | null>(null);
   const [size, setSize] = useState({ width: 0, height: 0 });
@@ -173,10 +171,7 @@ const WordCloud = memo(function WordCloud({
   }, [fontsReady, size.width, size.height, words]);
 
   const placedByText = useMemo(() => new Map(placed.map((p) => [p.text, p])), [placed]);
-  // 没能挤进画面的词数交给父级，显示在词云下方的提示行里，避免盖住画面
-  useEffect(() => {
-    if (layoutDone) onHiddenCount(Math.max(0, words.length - placed.length));
-  }, [layoutDone, onHiddenCount, placed.length, words.length]);
+  const hiddenCount = Math.max(0, words.length - placedByText.size);
   const frame = makeSizer(size.width, size.height);
   const layoutWidth = Math.max(80, size.width - frame.insetX * 2);
   const layoutHeight = Math.max(80, size.height - frame.insetTop - frame.insetBottom);
@@ -267,7 +262,9 @@ const WordCloud = memo(function WordCloud({
       <span className="cloud-corner corner-tl" aria-hidden="true" />
       <span className="cloud-corner corner-br" aria-hidden="true" />
       {placedByText.size > 0 && (
-        <span className="cloud-count-label" aria-hidden="true">{placedByText.size} 个词在场</span>
+        <span className="cloud-count-label">
+          {hiddenCount > 0 ? `${placedByText.size} / ${words.length} 个词在场` : `${placedByText.size} 个词在场`}
+        </span>
       )}
     </div>
   );
@@ -282,7 +279,6 @@ export default function Words() {
   const { ref, inView } = useInView<HTMLElement>({ threshold: 0.08 });
   const words = cloudData.words;
   const [selectedText, setSelectedText] = useState<string>(words[0]?.text || '');
-  const [hiddenWords, setHiddenWords] = useState(0);
 
   const themeKeys = useMemo(() => Object.keys(cloudData.themes), [cloudData.themes]);
   const themes = useMemo(() => ['all', ...themeKeys], [themeKeys]);
@@ -445,14 +441,10 @@ export default function Words() {
                     activeTheme={activeTheme}
                     selectedText={selected?.text || ''}
                     onSelect={setSelectedText}
-                    onHiddenCount={setHiddenWords}
                   />
                   <p className="cloud-stage-hint">
                     <span className="desktop-only">把鼠标停在词上，或在键盘上按 Tab，右侧会讲出它的故事。</span>
                     <span className="mobile-only">点一下任意一个词，看看它在茶馆里出现了多少次。</span>
-                    {hiddenWords > 0 && (
-                      <span className="cloud-overflow-note">画面有限，还有 {hiddenWords} 个词没挤进词云</span>
-                    )}
                   </p>
                 </div>
 
