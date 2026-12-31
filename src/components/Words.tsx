@@ -525,10 +525,10 @@ export default function Words() {
             <p className="block-kicker"><span>04.2</span> 茶馆口头禅</p>
             <h3>有些话，<br /><span className="gradient-text">不用打完。</span></h3>
             <p className="section-lead">
-              只统计整条消息都是同一句的纯文字发言。一个问号、一个表情，或者两个字母，就足够接上话。
+              一个问号、一个表情，或者两个字母，就足够接上话。
             </p>
             <p className="phrases-footnote">
-              共统计到 {catchphrases.length} 句出现 5 次以上的短口头禅。没有把长句里的片段算进来，也没有替谁改写语气。
+              共统计到 {catchphrases.length} 句出现 5 次以上的短口头禅。
             </p>
           </div>
 
