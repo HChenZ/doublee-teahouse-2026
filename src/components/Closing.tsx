@@ -85,9 +85,6 @@ function PosterModal({ onClose }: { onClose: () => void }) {
           </button>
           <span className="poster-kicker">自动生成 · 1080 × 1440 · PNG</span>
           <h3 id="poster-modal-title">把这一壶，<br /><span className="gradient-text">装进一张海报。</span></h3>
-          <p className="poster-desc">
-            海报按当前完整数据实时绘制，无需手动排版。保存下来，发到群里就是这一年的纪念。
-          </p>
           <ul className="poster-points">
             <li><i aria-hidden="true" />群头像与年度主题</li>
             <li><i aria-hidden="true" />真人发言总量与关键数字</li>
@@ -115,9 +112,7 @@ export default function Closing() {
     timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit',
   }).replace(/\//g, '.');
   const ledger: Array<[string, string]> = [
-    ...(stats.excludedOutOfYear > 0
-      ? [['原始导出记录', `${fmt.format(stats.exportRecords)} 条（含 ${fmt.format(stats.excludedOutOfYear)} 条非 ${meta.year} 年系统 / Q 群管家，未计入）`] as [string, string]]
-      : [['原始导出记录', `${fmt.format(stats.exportRecords || stats.totalRecords)} 条`] as [string, string]]),
+    ['原始导出记录', `${fmt.format(stats.exportRecords || stats.totalRecords)} 条`],
     [`${meta.year} 年记录`, `${fmt.format(stats.totalRecords)} 条`],
     ...(stats.mergedYearEndMessages > 0
       ? [[`${stats.mergedYearEndSourceDate} 并入 1 月 1 日`, `${fmt.format(stats.mergedYearEndMessages)} 条真人发言`] as [string, string]]
