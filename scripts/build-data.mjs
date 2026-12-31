@@ -35,8 +35,25 @@ const reportYear = Number(curation.year) || (() => {
   const ts = rawMessages.map((m) => Number(m.timestamp)).filter(Number.isFinite);
   return ts.length ? localDate(Math.max(...ts)).getUTCFullYear() : new Date().getFullYear();
 })();
-const messages = rawMessages.filter((m) => localDate(Number(m.timestamp)).getUTCFullYear() === reportYear);
-const excludedOutOfYear = rawMessages.length - messages.length;
+const PREV_YEAR_END_DATE = `${reportYear - 1}-12-31`;
+const MERGE_TARGET_DATE = `${reportYear}-01-01`;
+const isHumanMessage = (m) => !m.system && !BOT_NAMES.has(m.sender?.name);
+// 上一年 12 月 31 日的真人发送的消息，统计时并入报告年 1 月 1 日（保留原时分秒）
+const mergePrevYearEndTimestamp = (ts) => {
+  const src = localDate(Number(ts));
+  const target = Date.UTC(
+    reportYear, 0, 1,
+    src.getUTCHours(), src.getUTCMinutes(), src.getUTCSeconds(), src.getUTCMilliseconds(),
+  );
+  return target - TZ_OFFSET;
+};
+const yearMessages = rawMessages.filter((m) => localDate(Number(m.timestamp)).getUTCFullYear() === reportYear);
+const mergedPrevYearEnd = rawMessages
+  .filter((m) => dateKey(Number(m.timestamp)) === PREV_YEAR_END_DATE && isHumanMessage(m))
+  .map((m) => ({ ...m, timestamp: mergePrevYearEndTimestamp(m.timestamp), mergedFromDate: PREV_YEAR_END_DATE }));
+const messages = [...mergedPrevYearEnd, ...yearMessages].sort((a, b) => Number(a.timestamp) - Number(b.timestamp));
+// 未计入的记录 = 原始导出 - 报告年记录 - 已并入 1 月的上年 12-31 真人消息
+const excludedOutOfYear = rawMessages.length - yearMessages.length - mergedPrevYearEnd.length;
 
 const outDir = path.join(projectRoot, 'src', 'data');
 const publicMedia = path.join(projectRoot, 'public', 'media');
@@ -117,7 +134,7 @@ for (const p of allPeople.values()) {
 function nameOfUid(uid) { return allPeople.get(uid)?.name || '群友'; }
 
 // ---------- 过滤消息 ----------
-const human = messages.filter((m) => !m.system && !BOT_NAMES.has(m.sender?.name));
+const human = messages.filter(isHumanMessage);
 const systemMessages = messages.filter((m) => m.system);
 const botMessages = messages.filter((m) => !m.system && BOT_NAMES.has(m.sender?.name));
 const recalledCount = messages.filter((m) => m.recalled).length;
@@ -569,7 +586,10 @@ const meta = {
 const stats = {
   exportRecords: rawMessages.length,
   excludedOutOfYear,
-  totalRecords: messages.length,
+  totalRecords: yearMessages.length,
+  mergedYearEndMessages: mergedPrevYearEnd.length,
+  mergedYearEndSourceDate: PREV_YEAR_END_DATE,
+  mergedYearEndTargetDate: MERGE_TARGET_DATE,
   humanMessages: human.length,
   systemMessages: systemMessages.length,
   botMessages: botMessages.length,
@@ -596,6 +616,9 @@ const report = {
   catchphrases, gallery, quotes, bookmarks,
   notes: [
     `时间均按北京时间（UTC+8）统计，统计区间固定为 ${meta.periodLabel}。`,
+    ...(mergedPrevYearEnd.length
+      ? [`${PREV_YEAR_END_DATE} 的 ${mergedPrevYearEnd.length} 条真人发言并入 ${reportYear} 年 1 月（按 ${MERGE_TARGET_DATE}）统计；当日系统消息与 Q 群管家未计入。`]
+      : []),
     `发言、榜单与词云只统计 ${peopleOut.length} 位真人成员，不含系统消息、撤回提示与 Q 群管家。`,
     '转发消息按 1 条计，不展开转发内部的聊天记录；一条消息里的多张图片按图片数量分别统计。',
     '被回复次数按“别人直接回复了 TA 的消息”去重计数，不包含自己回复自己。',
@@ -607,6 +630,6 @@ fs.writeFileSync(path.join(projectRoot, 'scripts', 'debug-quotes.json'), JSON.st
 
 console.log('report.json 已生成');
 console.log(`  ${meta.groupName} · ${meta.periodLabel}`);
-console.log(`  消息 ${stats.humanMessages}（${year} 年记录 ${stats.totalRecords}，原始导出 ${stats.exportRecords}${excludedOutOfYear ? `，其中 ${excludedOutOfYear} 条非 ${year} 年消息未计入` : ''}），${stats.peopleCount} 人，${stats.activeDays}/${stats.calendarDays} 天活跃`);
+console.log(`  消息 ${stats.humanMessages}（${year} 年记录 ${stats.totalRecords}，另并入 ${PREV_YEAR_END_DATE} 真人消息 ${stats.mergedYearEndMessages} 条，原始导出 ${stats.exportRecords}${excludedOutOfYear ? `，未计入 ${excludedOutOfYear} 条非 ${year} 年记录` : ''}），${stats.peopleCount} 人，${stats.activeDays}/${stats.calendarDays} 天活跃`);
 console.log(`  词云 ${words.length} 词，表情包 ${gallery.length} 张，书签 ${bookmarks.length} 条，名场面 ${quotes.length} 条`);
 console.log('  荣誉：' + honors.map((h) => `${h.label}=${h.name}(${h.value})`).join(' / '));

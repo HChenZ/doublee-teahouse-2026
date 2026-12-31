@@ -63,6 +63,8 @@ function CalendarHeatmap({ active }: { active: boolean }) {
   const firstMonth = inRangeDays[0]?.month ?? 1;
   const lastMonth = inRangeDays[inRangeDays.length - 1]?.month ?? 12;
   const heatLabel = `${meta.year} 年 ${firstMonth} 月至 ${lastMonth} 月每日发言热力图`;
+  // 跨年并入日（默认 1 月 1 日）的详情需要说明这部分消息来自上一年 12-31
+  const isMergedDay = stats.mergedYearEndMessages > 0 && selected === stats.mergedYearEndTargetDate;
 
   return (
     <div className="calendar-card">
@@ -124,7 +126,9 @@ function CalendarHeatmap({ active }: { active: boolean }) {
           <span>条消息</span>
         </div>
         <div className="heat-detail-note">
-          {selected === stats.hottestDay.date ? '这是这一年里最热闹的一天。' : (selectedDay?.count === 0 ? '这一天，茶馆没有开张。' : (selectedDay?.count || 0) >= 100 ? '破百的一天，茶馆相当热闹。' : '普通的一天，也有人来坐坐。')}
+          {isMergedDay
+            ? `其中 ${fmt.format(stats.mergedYearEndMessages)} 条来自并入的 ${stats.mergedYearEndSourceDate} 真人发言。`
+            : (selected === stats.hottestDay.date ? '这是这一年里最热闹的一天。' : (selectedDay?.count === 0 ? '这一天，茶馆没有开张。' : (selectedDay?.count || 0) >= 100 ? '破百的一天，茶馆相当热闹。' : '普通的一天，也有人来坐坐。'))}
         </div>
       </div>
     </div>

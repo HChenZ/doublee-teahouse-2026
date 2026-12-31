@@ -2,7 +2,7 @@
   "meta": {
     "groupName": "DoublEE茶馆",
     "year": 2026,
-    "generatedAt": "2026-12-30T17:03:05.144Z",
+    "generatedAt": "2026-12-31T02:40:37.959Z",
     "periodStart": "2025-12-31 00:00",
     "periodEnd": "2026-12-31 00:00",
     "startDate": "2025-12-31",
@@ -17,23 +17,26 @@
   },
   "stats": {
     "exportRecords": 5925,
-    "excludedOutOfYear": 157,
+    "excludedOutOfYear": 5,
     "totalRecords": 5768,
-    "humanMessages": 5598,
+    "mergedYearEndMessages": 152,
+    "mergedYearEndSourceDate": "2025-12-31",
+    "mergedYearEndTargetDate": "2026-01-01",
+    "humanMessages": 5750,
     "systemMessages": 158,
     "botMessages": 12,
     "recalledMessages": 118,
-    "activeDays": 194,
+    "activeDays": 195,
     "calendarDays": 365,
     "spanDays": 365,
-    "quietDays": 171,
+    "quietDays": 170,
     "peopleCount": 19,
-    "avgPerActiveDay": 28.9,
-    "imageRefs": 1156,
-    "stickerRefs": 754,
-    "photoRefs": 402,
-    "replies": 360,
-    "replyEdges": 319,
+    "avgPerActiveDay": 29.5,
+    "imageRefs": 1187,
+    "stickerRefs": 782,
+    "photoRefs": 405,
+    "replies": 377,
+    "replyEdges": 336,
     "forwards": 75,
     "files": 23,
     "videos": 13,
@@ -47,16 +50,16 @@
       "key": "2026-12",
       "label": "12 月",
       "count": 1512,
-      "share": 27
+      "share": 26.3
     },
-    "avgPerDay": 15.3
+    "avgPerDay": 15.8
   },
   "monthly": [
     {
       "key": "2026-01",
       "label": "1 月",
-      "count": 341,
-      "share": 6.1
+      "count": 493,
+      "share": 8.6
     },
     {
       "key": "2026-02",
@@ -68,31 +71,31 @@
       "key": "2026-03",
       "label": "3 月",
       "count": 545,
-      "share": 9.7
+      "share": 9.5
     },
     {
       "key": "2026-04",
       "label": "4 月",
       "count": 274,
-      "share": 4.9
+      "share": 4.8
     },
     {
       "key": "2026-05",
       "label": "5 月",
       "count": 264,
-      "share": 4.7
+      "share": 4.6
     },
     {
       "key": "2026-06",
       "label": "6 月",
       "count": 418,
-      "share": 7.5
+      "share": 7.3
     },
     {
       "key": "2026-07",
       "label": "7 月",
       "count": 206,
-      "share": 3.7
+      "share": 3.6
     },
     {
       "key": "2026-08",
@@ -104,25 +107,25 @@
       "key": "2026-09",
       "label": "9 月",
       "count": 160,
-      "share": 2.9
+      "share": 2.8
     },
     {
       "key": "2026-10",
       "label": "10 月",
       "count": 873,
-      "share": 15.6
+      "share": 15.2
     },
     {
       "key": "2026-11",
       "label": "11 月",
       "count": 889,
-      "share": 15.9
+      "share": 15.5
     },
     {
       "key": "2026-12",
       "label": "12 月",
       "count": 1512,
-      "share": 27
+      "share": 26.3
     }
   ],
   "calendar": {
@@ -161,9 +164,9 @@
       },
       {
         "date": "2026-01-01",
-        "count": 0,
+        "count": 152,
         "inRange": true,
-        "level": 0,
+        "level": 5,
         "week": 0,
         "dow": 3,
         "month": 1,
@@ -3923,14 +3926,14 @@
     },
     {
       "hour": 11,
-      "count": 383,
+      "count": 421,
       "topSpeaker": "Capybara",
       "topSpeakerCount": 124,
       "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
     },
     {
       "hour": 12,
-      "count": 329,
+      "count": 381,
       "topSpeaker": "Capybara",
       "topSpeakerCount": 132,
       "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
@@ -3944,21 +3947,21 @@
     },
     {
       "hour": 14,
-      "count": 222,
+      "count": 224,
       "topSpeaker": "Capybara",
       "topSpeakerCount": 48,
       "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
     },
     {
       "hour": 15,
-      "count": 239,
-      "topSpeaker": "Capybara",
-      "topSpeakerCount": 85,
-      "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
+      "count": 265,
+      "topSpeaker": "H C Z",
+      "topSpeakerCount": 89,
+      "topSpeakerAvatar": "media/avatars/09c6b213209a31a2.webp"
     },
     {
       "hour": 16,
-      "count": 310,
+      "count": 339,
       "topSpeaker": "Capybara",
       "topSpeakerCount": 137,
       "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
@@ -3986,7 +3989,7 @@
     },
     {
       "hour": 20,
-      "count": 415,
+      "count": 420,
       "topSpeaker": "Capybara",
       "topSpeakerCount": 138,
       "topSpeakerAvatar": "media/avatars/df8c31575f19eb6e.webp"
@@ -4019,7 +4022,7 @@
       "name": "Capybara",
       "avatar": "media/avatars/df8c31575f19eb6e.webp",
       "count": 1902,
-      "share": 34,
+      "share": 33.1,
       "chars": 18430,
       "avgChars": 9.7,
       "stickers": 283,
@@ -4040,21 +4043,21 @@
       "id": "u_RnDw4qJffXg30n1H98xR_g",
       "name": "H C Z",
       "avatar": "media/avatars/09c6b213209a31a2.webp",
-      "count": 1370,
-      "share": 24.5,
-      "chars": 10130,
+      "count": 1417,
+      "share": 24.6,
+      "chars": 10485,
       "avgChars": 7.4,
       "stickers": 94,
-      "photos": 100,
-      "images": 194,
+      "photos": 102,
+      "images": 196,
       "night": 202,
-      "activeDays": 176,
+      "activeDays": 177,
       "longestStreak": 9,
-      "repliesSent": 144,
-      "repliesReceived": 87,
+      "repliesSent": 152,
+      "repliesReceived": 91,
       "links": 36,
       "firstOfDay": 67,
-      "lastOfDay": 79,
+      "lastOfDay": 80,
       "recalls": 26,
       "longestLen": 199
     },
@@ -4062,18 +4065,18 @@
       "id": "u_DypBPk7aZPvWNUlX6VYr1A",
       "name": "DYZ",
       "avatar": "media/avatars/e721c743a2e7cf13.webp",
-      "count": 795,
-      "share": 14.2,
-      "chars": 6937,
-      "avgChars": 8.7,
-      "stickers": 131,
-      "photos": 105,
-      "images": 236,
+      "count": 833,
+      "share": 14.5,
+      "chars": 7121,
+      "avgChars": 8.5,
+      "stickers": 142,
+      "photos": 106,
+      "images": 248,
       "night": 73,
-      "activeDays": 90,
+      "activeDays": 91,
       "longestStreak": 6,
-      "repliesSent": 13,
-      "repliesReceived": 53,
+      "repliesSent": 16,
+      "repliesReceived": 59,
       "links": 1,
       "firstOfDay": 29,
       "lastOfDay": 14,
@@ -4084,20 +4087,20 @@
       "id": "u_oMiUZ-5Aid8TnRKPhwSVug",
       "name": "艾矣",
       "avatar": "media/avatars/538d42940042bce5.webp",
-      "count": 461,
-      "share": 8.2,
-      "chars": 7287,
-      "avgChars": 15.8,
-      "stickers": 66,
+      "count": 525,
+      "share": 9.1,
+      "chars": 7619,
+      "avgChars": 14.5,
+      "stickers": 83,
       "photos": 11,
-      "images": 77,
+      "images": 94,
       "night": 85,
-      "activeDays": 92,
+      "activeDays": 93,
       "longestStreak": 7,
-      "repliesSent": 24,
-      "repliesReceived": 20,
+      "repliesSent": 30,
+      "repliesReceived": 27,
       "links": 3,
-      "firstOfDay": 13,
+      "firstOfDay": 14,
       "lastOfDay": 18,
       "recalls": 9,
       "longestLen": 4455
@@ -4107,7 +4110,7 @@
       "name": "。",
       "avatar": "media/avatars/1614b092e0cb7c11.webp",
       "count": 239,
-      "share": 4.3,
+      "share": 4.2,
       "chars": 673,
       "avgChars": 2.8,
       "stickers": 112,
@@ -4129,7 +4132,7 @@
       "name": "winson",
       "avatar": "media/avatars/039db8ed0b185c5b.webp",
       "count": 211,
-      "share": 3.8,
+      "share": 3.7,
       "chars": 1300,
       "avgChars": 6.2,
       "stickers": 12,
@@ -4151,7 +4154,7 @@
       "name": "Jiahe Fu",
       "avatar": "media/avatars/72614a89f22b18c4.webp",
       "count": 208,
-      "share": 3.7,
+      "share": 3.6,
       "chars": 1390,
       "avgChars": 6.7,
       "stickers": 0,
@@ -4195,7 +4198,7 @@
       "name": "湖大电气",
       "avatar": "media/avatars/3d51c615c7370cdb.webp",
       "count": 83,
-      "share": 1.5,
+      "share": 1.4,
       "chars": 386,
       "avgChars": 4.7,
       "stickers": 17,
@@ -4260,15 +4263,15 @@
       "id": "u_fn7ObStjVBW-xkaCbsbrGg",
       "name": "WKR",
       "avatar": "media/avatars/bb216edcce80b0b1.webp",
-      "count": 41,
-      "share": 0.7,
-      "chars": 342,
+      "count": 44,
+      "share": 0.8,
+      "chars": 364,
       "avgChars": 8.3,
       "stickers": 7,
       "photos": 1,
       "images": 8,
       "night": 5,
-      "activeDays": 17,
+      "activeDays": 18,
       "longestStreak": 3,
       "repliesSent": 1,
       "repliesReceived": 4,
@@ -4440,49 +4443,49 @@
         "name": "Capybara",
         "avatar": "media/avatars/df8c31575f19eb6e.webp",
         "value": 1902,
-        "secondary": "34%"
+        "secondary": "33.1%"
       },
       {
         "id": "u_RnDw4qJffXg30n1H98xR_g",
         "name": "H C Z",
         "avatar": "media/avatars/09c6b213209a31a2.webp",
-        "value": 1370,
-        "secondary": "24.5%"
+        "value": 1417,
+        "secondary": "24.6%"
       },
       {
         "id": "u_DypBPk7aZPvWNUlX6VYr1A",
         "name": "DYZ",
         "avatar": "media/avatars/e721c743a2e7cf13.webp",
-        "value": 795,
-        "secondary": "14.2%"
+        "value": 833,
+        "secondary": "14.5%"
       },
       {
         "id": "u_oMiUZ-5Aid8TnRKPhwSVug",
         "name": "艾矣",
         "avatar": "media/avatars/538d42940042bce5.webp",
-        "value": 461,
-        "secondary": "8.2%"
+        "value": 525,
+        "secondary": "9.1%"
       },
       {
         "id": "u_7xGg7FW842KVKDCCFBXspQ",
         "name": "。",
         "avatar": "media/avatars/1614b092e0cb7c11.webp",
         "value": 239,
-        "secondary": "4.3%"
+        "secondary": "4.2%"
       },
       {
         "id": "u_0-HlCcI4hlRgYAocH0ir4g",
         "name": "winson",
         "avatar": "media/avatars/039db8ed0b185c5b.webp",
         "value": 211,
-        "secondary": "3.8%"
+        "secondary": "3.7%"
       },
       {
         "id": "u_CD2ymwEBwoq9cFHh4vxL9Q",
         "name": "Jiahe Fu",
         "avatar": "media/avatars/72614a89f22b18c4.webp",
         "value": 208,
-        "secondary": "3.7%"
+        "secondary": "3.6%"
       },
       {
         "id": "u_uIXXpsaDPjkzUk1T4kwX6Q",
@@ -4504,22 +4507,22 @@
         "id": "u_RnDw4qJffXg30n1H98xR_g",
         "name": "H C Z",
         "avatar": "media/avatars/09c6b213209a31a2.webp",
-        "value": 10130,
+        "value": 10485,
         "secondary": "7.4 字/条"
       },
       {
         "id": "u_oMiUZ-5Aid8TnRKPhwSVug",
         "name": "艾矣",
         "avatar": "media/avatars/538d42940042bce5.webp",
-        "value": 7287,
-        "secondary": "15.8 字/条"
+        "value": 7619,
+        "secondary": "14.5 字/条"
       },
       {
         "id": "u_DypBPk7aZPvWNUlX6VYr1A",
         "name": "DYZ",
         "avatar": "media/avatars/e721c743a2e7cf13.webp",
-        "value": 6937,
-        "secondary": "8.7 字/条"
+        "value": 7121,
+        "secondary": "8.5 字/条"
       },
       {
         "id": "u_CD2ymwEBwoq9cFHh4vxL9Q",
@@ -4562,7 +4565,7 @@
         "id": "u_DypBPk7aZPvWNUlX6VYr1A",
         "name": "DYZ",
         "avatar": "media/avatars/e721c743a2e7cf13.webp",
-        "value": 131,
+        "value": 142,
         "secondary": null
       },
       {
@@ -4583,7 +4586,7 @@
         "id": "u_oMiUZ-5Aid8TnRKPhwSVug",
         "name": "艾矣",
         "avatar": "media/avatars/538d42940042bce5.webp",
-        "value": 66,
+        "value": 83,
         "secondary": null
       },
       {
@@ -4613,7 +4616,7 @@
         "id": "u_RnDw4qJffXg30n1H98xR_g",
         "name": "H C Z",
         "avatar": "media/avatars/09c6b213209a31a2.webp",
-        "value": 87,
+        "value": 91,
         "secondary": null
       },
       {
@@ -4627,14 +4630,14 @@
         "id": "u_DypBPk7aZPvWNUlX6VYr1A",
         "name": "DYZ",
         "avatar": "media/avatars/e721c743a2e7cf13.webp",
-        "value": 53,
+        "value": 59,
         "secondary": null
       },
       {
         "id": "u_oMiUZ-5Aid8TnRKPhwSVug",
         "name": "艾矣",
         "avatar": "media/avatars/538d42940042bce5.webp",
-        "value": 20,
+        "value": 27,
         "secondary": null
       },
       {
@@ -4729,7 +4732,7 @@
         "id": "u_RnDw4qJffXg30n1H98xR_g",
         "name": "H C Z",
         "avatar": "media/avatars/09c6b213209a31a2.webp",
-        "value": 176,
+        "value": 177,
         "secondary": null
       },
       {
@@ -4743,14 +4746,14 @@
         "id": "u_oMiUZ-5Aid8TnRKPhwSVug",
         "name": "艾矣",
         "avatar": "media/avatars/538d42940042bce5.webp",
-        "value": 92,
+        "value": 93,
         "secondary": null
       },
       {
         "id": "u_DypBPk7aZPvWNUlX6VYr1A",
         "name": "DYZ",
         "avatar": "media/avatars/e721c743a2e7cf13.webp",
-        "value": 90,
+        "value": 91,
         "secondary": null
       },
       {
@@ -4805,9 +4808,9 @@
         "id": "u_RnDw4qJffXg30n1H98xR_g",
         "name": "H C Z",
         "avatar": "media/avatars/09c6b213209a31a2.webp",
-        "count": 1370,
-        "outTotal": 117,
-        "inTotal": 87,
+        "count": 1417,
+        "outTotal": 125,
+        "inTotal": 91,
         "topOut": {
           "name": "Capybara",
           "count": 46
@@ -4821,32 +4824,32 @@
         "id": "u_DypBPk7aZPvWNUlX6VYr1A",
         "name": "DYZ",
         "avatar": "media/avatars/e721c743a2e7cf13.webp",
-        "count": 795,
-        "outTotal": 13,
-        "inTotal": 53,
+        "count": 833,
+        "outTotal": 16,
+        "inTotal": 59,
         "topOut": {
           "name": "H C Z",
-          "count": 9
+          "count": 11
         },
         "topIn": {
           "name": "H C Z",
-          "count": 30
+          "count": 32
         }
       },
       {
         "id": "u_oMiUZ-5Aid8TnRKPhwSVug",
         "name": "艾矣",
         "avatar": "media/avatars/538d42940042bce5.webp",
-        "count": 461,
-        "outTotal": 23,
-        "inTotal": 20,
+        "count": 525,
+        "outTotal": 29,
+        "inTotal": 27,
         "topOut": {
           "name": "DYZ",
-          "count": 9
+          "count": 13
         },
         "topIn": {
           "name": "H C Z",
-          "count": 10
+          "count": 16
         }
       },
       {
@@ -4965,7 +4968,7 @@
         "id": "u_fn7ObStjVBW-xkaCbsbrGg",
         "name": "WKR",
         "avatar": "media/avatars/bb216edcce80b0b1.webp",
-        "count": 41,
+        "count": 44,
         "outTotal": 1,
         "inTotal": 4,
         "topOut": {
@@ -5068,7 +5071,17 @@
       {
         "source": "u_RnDw4qJffXg30n1H98xR_g",
         "target": "u_DypBPk7aZPvWNUlX6VYr1A",
-        "weight": 30
+        "weight": 32
+      },
+      {
+        "source": "u_RnDw4qJffXg30n1H98xR_g",
+        "target": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "weight": 16
+      },
+      {
+        "source": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "target": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "weight": 13
       },
       {
         "source": "u_0-HlCcI4hlRgYAocH0ir4g",
@@ -5076,14 +5089,14 @@
         "weight": 12
       },
       {
-        "source": "u_v9FhjgScmUqGAWS_bik5FQ",
-        "target": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "source": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "target": "u_RnDw4qJffXg30n1H98xR_g",
         "weight": 11
       },
       {
-        "source": "u_RnDw4qJffXg30n1H98xR_g",
-        "target": "u_oMiUZ-5Aid8TnRKPhwSVug",
-        "weight": 10
+        "source": "u_v9FhjgScmUqGAWS_bik5FQ",
+        "target": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "weight": 11
       },
       {
         "source": "u_0-HlCcI4hlRgYAocH0ir4g",
@@ -5094,16 +5107,6 @@
         "source": "u_j4VZNLndwxryd0uUEIlxtQ",
         "target": "u_v9FhjgScmUqGAWS_bik5FQ",
         "weight": 10
-      },
-      {
-        "source": "u_DypBPk7aZPvWNUlX6VYr1A",
-        "target": "u_RnDw4qJffXg30n1H98xR_g",
-        "weight": 9
-      },
-      {
-        "source": "u_oMiUZ-5Aid8TnRKPhwSVug",
-        "target": "u_DypBPk7aZPvWNUlX6VYr1A",
-        "weight": 9
       },
       {
         "source": "u_v9FhjgScmUqGAWS_bik5FQ",
@@ -5126,6 +5129,11 @@
         "weight": 8
       },
       {
+        "source": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "target": "u_RnDw4qJffXg30n1H98xR_g",
+        "weight": 7
+      },
+      {
         "source": "u_RnDw4qJffXg30n1H98xR_g",
         "target": "u_uIXXpsaDPjkzUk1T4kwX6Q",
         "weight": 7
@@ -5139,11 +5147,6 @@
         "source": "u_v9FhjgScmUqGAWS_bik5FQ",
         "target": "u_7xGg7FW842KVKDCCFBXspQ",
         "weight": 6
-      },
-      {
-        "source": "u_oMiUZ-5Aid8TnRKPhwSVug",
-        "target": "u_RnDw4qJffXg30n1H98xR_g",
-        "weight": 5
       },
       {
         "source": "u_v9FhjgScmUqGAWS_bik5FQ",
@@ -5184,6 +5187,11 @@
         "source": "u_v9FhjgScmUqGAWS_bik5FQ",
         "target": "u_j4VZNLndwxryd0uUEIlxtQ",
         "weight": 3
+      },
+      {
+        "source": "u_DypBPk7aZPvWNUlX6VYr1A",
+        "target": "u_oMiUZ-5Aid8TnRKPhwSVug",
+        "weight": 2
       },
       {
         "source": "u_CD2ymwEBwoq9cFHh4vxL9Q",
@@ -5266,11 +5274,6 @@
         "weight": 1
       },
       {
-        "source": "u_DypBPk7aZPvWNUlX6VYr1A",
-        "target": "u_oMiUZ-5Aid8TnRKPhwSVug",
-        "weight": 1
-      },
-      {
         "source": "u_JSydoFqXN7Gry1QLjHJGIA",
         "target": "u_egVfkdv6lUmdK1xzU4wwzA",
         "weight": 1
@@ -5316,7 +5319,7 @@
       "avatar": "media/avatars/df8c31575f19eb6e.webp",
       "value": 1902,
       "unit": "条",
-      "detail": "一个人的发言，占了茶馆的 34%"
+      "detail": "一个人的发言，占了茶馆的 33.1%"
     },
     {
       "key": "beloved",
@@ -5324,9 +5327,9 @@
       "uid": "u_RnDw4qJffXg30n1H98xR_g",
       "name": "H C Z",
       "avatar": "media/avatars/09c6b213209a31a2.webp",
-      "value": 87,
+      "value": 91,
       "unit": "次",
-      "detail": "被群友直接回复了 87 次"
+      "detail": "被群友直接回复了 91 次"
     },
     {
       "key": "sticker",
@@ -5374,9 +5377,9 @@
       "uid": "u_RnDw4qJffXg30n1H98xR_g",
       "name": "H C Z",
       "avatar": "media/avatars/09c6b213209a31a2.webp",
-      "value": 79,
+      "value": 80,
       "unit": "次",
-      "detail": "最晚收盏 79 次"
+      "detail": "最晚收盏 80 次"
     },
     {
       "key": "link",
@@ -5419,7 +5422,7 @@
         "text": "AI",
         "count": 56,
         "theme": "ai",
-        "weight": 10,
+        "weight": 9.74,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 30,
         "example": "搞这个紫光同创 每天跟AI斗智斗勇"
@@ -5428,7 +5431,7 @@
         "text": "黄总",
         "count": 35,
         "theme": "daily",
-        "weight": 6.25,
+        "weight": 6.09,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 12,
         "example": "怎么是长发男，我的小平头黄总呢"
@@ -5437,16 +5440,25 @@
         "text": "群主",
         "count": 35,
         "theme": "daily",
-        "weight": 6.25,
+        "weight": 6.09,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 22,
         "example": "群主大人太有实力了"
       },
       {
+        "text": "学校",
+        "count": 31,
+        "theme": "study",
+        "weight": 5.39,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 13,
+        "example": "对了那个一生一芯我们学校前段时间讲了"
+      },
+      {
         "text": "神了",
         "count": 31,
         "theme": "daily",
-        "weight": 5.54,
+        "weight": 5.39,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 14,
         "example": "每个人都能有自己的原神了"
@@ -5455,7 +5467,7 @@
         "text": "666",
         "count": 31,
         "theme": "daily",
-        "weight": 5.54,
+        "weight": 5.39,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 10,
         "example": "666 专门留到这个学期选是吧"
@@ -5464,25 +5476,16 @@
         "text": "GPT",
         "count": 27,
         "theme": "ai",
-        "weight": 4.82,
+        "weight": 4.7,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 19,
         "example": "GPT要不冲pro，要不不充有感觉"
       },
       {
-        "text": "学校",
-        "count": 26,
-        "theme": "study",
-        "weight": 4.64,
-        "topSpeaker": "H C Z",
-        "topSpeakerCount": 10,
-        "example": "我们学校的逆天"
-      },
-      {
         "text": "还真是",
         "count": 25,
         "theme": "daily",
-        "weight": 4.47,
+        "weight": 4.35,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 6,
         "example": "woc还真是"
@@ -5491,16 +5494,25 @@
         "text": "老师",
         "count": 23,
         "theme": "study",
-        "weight": 4.11,
+        "weight": 4,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 12,
         "example": "我们老师群里不咋说话"
       },
       {
+        "text": "电路",
+        "count": 22,
+        "theme": "study",
+        "weight": 3.83,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 7,
+        "example": "有关电路的实验，第一次做设备仪器必出问题"
+      },
+      {
         "text": "工程",
         "count": 21,
         "theme": "study",
-        "weight": 3.75,
+        "weight": 3.65,
         "topSpeaker": "Vincentliu",
         "topSpeakerCount": 15,
         "example": "工程师：咱们终于实现了 AGI。"
@@ -5509,7 +5521,7 @@
         "text": "大学",
         "count": 21,
         "theme": "study",
-        "weight": 3.75,
+        "weight": 3.65,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 7,
         "example": "华南原神大学.com"
@@ -5518,7 +5530,7 @@
         "text": "天天",
         "count": 21,
         "theme": "daily",
-        "weight": 3.75,
+        "weight": 3.65,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 6,
         "example": "天天搞这个 真要破防了"
@@ -5527,61 +5539,52 @@
         "text": "何意味",
         "count": 21,
         "theme": "daily",
-        "weight": 3.75,
+        "weight": 3.65,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 17,
         "example": "1000 行是何意味"
       },
       {
-        "text": "代码",
-        "count": 19,
-        "theme": "ai",
-        "weight": 3.39,
+        "text": "专业",
+        "count": 20,
+        "theme": "study",
+        "weight": 3.48,
         "topSpeaker": "H C Z",
-        "topSpeakerCount": 6,
-        "example": "是我改代码改的"
+        "topSpeakerCount": 7,
+        "example": "大二上的专业课比大一加起来还多"
       },
       {
         "text": "华工",
-        "count": 19,
+        "count": 20,
         "theme": "study",
-        "weight": 3.39,
+        "weight": 3.48,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 8,
         "example": "有个华工的"
       },
       {
+        "text": "代码",
+        "count": 19,
+        "theme": "ai",
+        "weight": 3.3,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 6,
+        "example": "是我改代码改的"
+      },
+      {
         "text": "逆天",
         "count": 19,
         "theme": "daily",
-        "weight": 3.39,
+        "weight": 3.3,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 7,
         "example": "我们学校的逆天"
       },
       {
-        "text": "专业",
-        "count": 18,
-        "theme": "study",
-        "weight": 3.22,
-        "topSpeaker": "H C Z",
-        "topSpeakerCount": 6,
-        "example": "大二上的专业课比大一加起来还多"
-      },
-      {
-        "text": "电路",
-        "count": 18,
-        "theme": "study",
-        "weight": 3.22,
-        "topSpeaker": "Capybara",
-        "topSpeakerCount": 7,
-        "example": "有关电路的实验，第一次做设备仪器必出问题"
-      },
-      {
         "text": "群友",
         "count": 18,
         "theme": "daily",
-        "weight": 3.22,
+        "weight": 3.13,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 11,
         "example": "我一个小小的群友能干什么呢"
@@ -5590,7 +5593,7 @@
         "text": "导员",
         "count": 17,
         "theme": "study",
-        "weight": 3.04,
+        "weight": 2.96,
         "topSpeaker": "DYZ",
         "topSpeakerCount": 10,
         "example": "要被导员打电话了"
@@ -5599,7 +5602,7 @@
         "text": "手机",
         "count": 17,
         "theme": "daily",
-        "weight": 3.04,
+        "weight": 2.96,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 5,
         "example": "没有中国的手机号"
@@ -5608,7 +5611,7 @@
         "text": "开源",
         "count": 16,
         "theme": "ai",
-        "weight": 2.86,
+        "weight": 2.78,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 12,
         "example": "哦，原来kimi只是技术开源，没法本地部署的"
@@ -5617,25 +5620,43 @@
         "text": "额度",
         "count": 16,
         "theme": "daily",
-        "weight": 2.86,
+        "weight": 2.78,
         "topSpeaker": "DYZ",
         "topSpeakerCount": 11,
         "example": "五小时额度还不太习惯"
       },
       {
+        "text": "项目",
+        "count": 15,
+        "theme": "ai",
+        "weight": 2.61,
+        "topSpeaker": "Capybara",
+        "topSpeakerCount": 6,
+        "example": "大创没项目"
+      },
+      {
         "text": "吓哭了",
         "count": 15,
         "theme": "daily",
-        "weight": 2.68,
+        "weight": 2.61,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 7,
         "example": "吓哭了"
       },
       {
+        "text": "实验",
+        "count": 13,
+        "theme": "study",
+        "weight": 2.26,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 6,
+        "example": "有关电路的实验，第一次做设备仪器必出问题"
+      },
+      {
         "text": "电赛",
         "count": 13,
         "theme": "study",
-        "weight": 2.32,
+        "weight": 2.26,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 5,
         "example": "数学建模 电赛 大创 星火杯"
@@ -5644,7 +5665,7 @@
         "text": "老板",
         "count": 12,
         "theme": "daily",
-        "weight": 2.14,
+        "weight": 2.09,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 7,
         "example": "黄老板累的话，我们可以去打羽毛球哦"
@@ -5653,7 +5674,7 @@
         "text": "免费",
         "count": 12,
         "theme": "daily",
-        "weight": 2.14,
+        "weight": 2.09,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 6,
         "example": "免费的，为什么不用"
@@ -5662,7 +5683,7 @@
         "text": "没招了",
         "count": 12,
         "theme": "daily",
-        "weight": 2.14,
+        "weight": 2.09,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 8,
         "example": "其实是没招了"
@@ -5671,25 +5692,16 @@
         "text": "模型",
         "count": 11,
         "theme": "ai",
-        "weight": 1.96,
+        "weight": 1.91,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 5,
         "example": "我记得不就是网上有人说哪个AI大模型会泄露个人隐私来着"
       },
       {
-        "text": "实验",
-        "count": 11,
-        "theme": "study",
-        "weight": 1.96,
-        "topSpeaker": "H C Z",
-        "topSpeakerCount": 5,
-        "example": "有关电路的实验，第一次做设备仪器必出问题"
-      },
-      {
         "text": "香港",
         "count": 11,
         "theme": "study",
-        "weight": 1.96,
+        "weight": 1.91,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 4,
         "example": "我们学校是不是很多人去香港啊"
@@ -5698,34 +5710,34 @@
         "text": "雷霆",
         "count": 11,
         "theme": "daily",
-        "weight": 1.96,
+        "weight": 1.91,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 5,
         "example": "谁看到这个雷霆表情能不笑啊"
       },
       {
+        "text": "深圳",
+        "count": 11,
+        "theme": "daily",
+        "weight": 1.91,
+        "topSpeaker": "艾矣",
+        "topSpeakerCount": 5,
+        "example": "我现在准备回深圳"
+      },
+      {
         "text": "毕业",
         "count": 10,
         "theme": "study",
-        "weight": 1.79,
+        "weight": 1.74,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 3,
         "example": "马上群主就要毕业了"
       },
       {
-        "text": "深圳",
-        "count": 10,
-        "theme": "daily",
-        "weight": 1.79,
-        "topSpeaker": "艾矣",
-        "topSpeakerCount": 5,
-        "example": "都是深圳考生吗"
-      },
-      {
         "text": "DeepSeek",
         "count": 9,
         "theme": "ai",
-        "weight": 1.61,
+        "weight": 1.57,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 3,
         "example": "我现在准备试试Codex接DeepSeek"
@@ -5734,7 +5746,7 @@
         "text": "Claude",
         "count": 9,
         "theme": "ai",
-        "weight": 1.61,
+        "weight": 1.57,
         "topSpeaker": "DYZ",
         "topSpeakerCount": 5,
         "example": "我真不能用claude的了"
@@ -5743,25 +5755,16 @@
         "text": "GitHub",
         "count": 9,
         "theme": "ai",
-        "weight": 1.61,
+        "weight": 1.57,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 4,
         "example": "github上怎么还有这么多评论的"
       },
       {
-        "text": "项目",
-        "count": 9,
-        "theme": "ai",
-        "weight": 1.61,
-        "topSpeaker": "Capybara",
-        "topSpeakerCount": 6,
-        "example": "这个原开源项目"
-      },
-      {
         "text": "腾讯",
         "count": 9,
         "theme": "ai",
-        "weight": 1.61,
+        "weight": 1.57,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 3,
         "example": "你用手机上的腾讯元宝，里边有两个模型"
@@ -5770,25 +5773,43 @@
         "text": "本科",
         "count": 9,
         "theme": "study",
-        "weight": 1.61,
+        "weight": 1.57,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 3,
         "example": "有没有人愿意召集成电路本科生"
       },
       {
+        "text": "期末",
+        "count": 9,
+        "theme": "study",
+        "weight": 1.57,
+        "topSpeaker": "DYZ",
+        "topSpeakerCount": 5,
+        "example": "我还有两周期末考"
+      },
+      {
         "text": "坏了",
         "count": 9,
         "theme": "daily",
-        "weight": 1.61,
+        "weight": 1.57,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 4,
         "example": "坏了我没听懂"
       },
       {
+        "text": "宿舍",
+        "count": 9,
+        "theme": "daily",
+        "weight": 1.57,
+        "topSpeaker": "H C Z",
+        "topSpeakerCount": 3,
+        "example": "你敢相信我们宿舍空调一天要用20度电"
+      },
+      {
         "text": "harness",
         "count": 8,
         "theme": "ai",
-        "weight": 1.43,
+        "weight": 1.39,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 3,
         "example": "主要是有一个harness"
@@ -5797,7 +5818,7 @@
         "text": "DS",
         "count": 8,
         "theme": "ai",
-        "weight": 1.43,
+        "weight": 1.39,
         "topSpeaker": "winson",
         "topSpeakerCount": 2,
         "example": "ds也能读图了"
@@ -5806,7 +5827,7 @@
         "text": "显卡",
         "count": 8,
         "theme": "ai",
-        "weight": 1.43,
+        "weight": 1.39,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 5,
         "example": "显卡放着不动就能升值"
@@ -5815,7 +5836,7 @@
         "text": "汇报",
         "count": 8,
         "theme": "study",
-        "weight": 1.43,
+        "weight": 1.39,
         "topSpeaker": "DYZ",
         "topSpeakerCount": 7,
         "example": "他说我至少读几十篇论文再找他汇报"
@@ -5824,16 +5845,25 @@
         "text": "留学",
         "count": 8,
         "theme": "study",
-        "weight": 1.43,
+        "weight": 1.39,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 3,
         "example": "我们这边的留学生也很逆天"
       },
       {
+        "text": "芯片",
+        "count": 8,
+        "theme": "study",
+        "weight": 1.39,
+        "topSpeaker": "艾矣",
+        "topSpeakerCount": 6,
+        "example": "自动设计芯片"
+      },
+      {
         "text": "论文",
         "count": 8,
         "theme": "study",
-        "weight": 1.43,
+        "weight": 1.39,
         "topSpeaker": "DYZ",
         "topSpeakerCount": 5,
         "example": "这就找到论文开始读了"
@@ -5842,25 +5872,25 @@
         "text": "华南理工",
         "count": 8,
         "theme": "study",
-        "weight": 1.43,
+        "weight": 1.39,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 5,
         "example": "现实里谁不想上个华南理工"
       },
       {
-        "text": "期末",
+        "text": "考试",
         "count": 8,
         "theme": "study",
-        "weight": 1.43,
-        "topSpeaker": "DYZ",
+        "weight": 1.39,
+        "topSpeaker": "H C Z",
         "topSpeakerCount": 4,
-        "example": "期末必看视频"
+        "example": "期末考试可以不用考了"
       },
       {
         "text": "封号",
         "count": 8,
         "theme": "daily",
-        "weight": 1.43,
+        "weight": 1.39,
         "topSpeaker": "DYZ",
         "topSpeakerCount": 7,
         "example": "有人把a出的封号机制逆向出来了"
@@ -5869,7 +5899,7 @@
         "text": "撤回",
         "count": 8,
         "theme": "daily",
-        "weight": 1.43,
+        "weight": 1.39,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 3,
         "example": "我要撤回我说的话"
@@ -5878,25 +5908,16 @@
         "text": "表情",
         "count": 8,
         "theme": "daily",
-        "weight": 1.43,
+        "weight": 1.39,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 3,
         "example": "跳了好几版，前面的给我妈看，她说我面无表情，苦大仇深"
       },
       {
-        "text": "宿舍",
-        "count": 8,
-        "theme": "daily",
-        "weight": 1.43,
-        "topSpeaker": "H C Z",
-        "topSpeakerCount": 3,
-        "example": "你敢相信我们宿舍空调一天要用20度电"
-      },
-      {
         "text": "部署",
         "count": 7,
         "theme": "ai",
-        "weight": 1.25,
+        "weight": 1.22,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 4,
         "example": "但是接本地部署就挺好"
@@ -5905,34 +5926,25 @@
         "text": "板子",
         "count": 7,
         "theme": "study",
-        "weight": 1.25,
+        "weight": 1.22,
         "topSpeaker": "Jiahe Fu",
         "topSpeakerCount": 3,
         "example": "话说你电赛板子买了吗"
       },
       {
-        "text": "芯片",
+        "text": "保研",
         "count": 7,
         "theme": "study",
-        "weight": 1.25,
+        "weight": 1.22,
         "topSpeaker": "艾矣",
-        "topSpeakerCount": 5,
-        "example": "自动设计芯片"
-      },
-      {
-        "text": "考试",
-        "count": 7,
-        "theme": "study",
-        "weight": 1.25,
-        "topSpeaker": "H C Z",
-        "topSpeakerCount": 4,
-        "example": "期末考试可以不用考了"
+        "topSpeakerCount": 3,
+        "example": "保研了才给做那个项目"
       },
       {
         "text": "独裁",
         "count": 7,
         "theme": "daily",
-        "weight": 1.25,
+        "weight": 1.22,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 4,
         "example": "独裁的群主"
@@ -5941,7 +5953,7 @@
         "text": "司凤",
         "count": 7,
         "theme": "daily",
-        "weight": 1.25,
+        "weight": 1.22,
         "topSpeaker": "艾矣",
         "topSpeakerCount": 5,
         "example": "一键司凤版"
@@ -5950,7 +5962,7 @@
         "text": "Codex",
         "count": 6,
         "theme": "ai",
-        "weight": 1.07,
+        "weight": 1.04,
         "topSpeaker": "DYZ",
         "topSpeakerCount": 2,
         "example": "我现在准备试试Codex接DeepSeek"
@@ -5959,7 +5971,7 @@
         "text": "编程",
         "count": 6,
         "theme": "ai",
-        "weight": 1.07,
+        "weight": 1.04,
         "topSpeaker": "DYZ",
         "topSpeakerCount": 3,
         "example": "还有什么编程的感觉不太能行啊"
@@ -5968,7 +5980,7 @@
         "text": "半导体",
         "count": 6,
         "theme": "study",
-        "weight": 1.07,
+        "weight": 1.04,
         "topSpeaker": "Vincentliu",
         "topSpeakerCount": 1,
         "example": "只有入坑半导体才能跟随黄总的步伐"
@@ -5977,25 +5989,16 @@
         "text": "奖学金",
         "count": 6,
         "theme": "study",
-        "weight": 1.07,
+        "weight": 1.04,
         "topSpeaker": "湖大电气",
         "topSpeakerCount": 2,
         "example": "我已经三分钟没听过湖南大学奖学金的故事了"
       },
       {
-        "text": "保研",
-        "count": 6,
-        "theme": "study",
-        "weight": 1.07,
-        "topSpeaker": "艾矣",
-        "topSpeakerCount": 2,
-        "example": "说的是100%保研"
-      },
-      {
         "text": "数电",
         "count": 6,
         "theme": "study",
-        "weight": 1.07,
+        "weight": 1.04,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 2,
         "example": "想打电赛感觉怎么着也得大二数电模电学完"
@@ -6004,16 +6007,25 @@
         "text": "集创赛",
         "count": 6,
         "theme": "study",
-        "weight": 1.07,
+        "weight": 1.04,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 3,
         "example": "集创赛不是延后了"
       },
       {
+        "text": "导师",
+        "count": 6,
+        "theme": "study",
+        "weight": 1.04,
+        "topSpeaker": "DYZ",
+        "topSpeakerCount": 4,
+        "example": "我的导师很通人性"
+      },
+      {
         "text": "订阅",
         "count": 6,
         "theme": "daily",
-        "weight": 1.07,
+        "weight": 1.04,
         "topSpeaker": "DYZ",
         "topSpeakerCount": 4,
         "example": "我订阅了两种便宜的，一个延迟高了就换另一个"
@@ -6022,7 +6034,7 @@
         "text": "Plus",
         "count": 6,
         "theme": "daily",
-        "weight": 1.07,
+        "weight": 1.04,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 4,
         "example": "codex现在plus太难用了"
@@ -6031,7 +6043,7 @@
         "text": "面包",
         "count": 6,
         "theme": "daily",
-        "weight": 1.07,
+        "weight": 1.04,
         "topSpeaker": "DYZ",
         "topSpeakerCount": 6,
         "example": "说完导员给男人一些钱和三个面包"
@@ -6040,7 +6052,7 @@
         "text": "奶龙",
         "count": 6,
         "theme": "daily",
-        "weight": 1.07,
+        "weight": 1.04,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 2,
         "example": "奶龙理工大学.com"
@@ -6049,7 +6061,7 @@
         "text": "笑拉了",
         "count": 6,
         "theme": "daily",
-        "weight": 1.07,
+        "weight": 1.04,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 5,
         "example": "我们老师真给我笑拉了"
@@ -6058,7 +6070,7 @@
         "text": "英伟达",
         "count": 5,
         "theme": "ai",
-        "weight": 0.89,
+        "weight": 0.87,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 2,
         "example": "解锁了，英伟达给国内的卡都是锁算力的"
@@ -6067,7 +6079,7 @@
         "text": "黄仁勋",
         "count": 5,
         "theme": "ai",
-        "weight": 0.89,
+        "weight": 0.87,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 2,
         "example": "【黄仁勋回来了！他为什么必须先倒下？开源闭源之争，正在把世界推向2077】"
@@ -6076,25 +6088,16 @@
         "text": "模电",
         "count": 5,
         "theme": "study",
-        "weight": 0.89,
+        "weight": 0.87,
         "topSpeaker": "Jiahe Fu",
         "topSpeakerCount": 2,
         "example": "想打电赛感觉怎么着也得大二数电模电学完"
       },
       {
-        "text": "导师",
-        "count": 5,
-        "theme": "study",
-        "weight": 0.89,
-        "topSpeaker": "DYZ",
-        "topSpeakerCount": 3,
-        "example": "我的导师很通人性"
-      },
-      {
         "text": "绩点",
         "count": 5,
         "theme": "study",
-        "weight": 0.89,
+        "weight": 0.87,
         "topSpeaker": "Jiahe Fu",
         "topSpeakerCount": 2,
         "example": "选修课算出国绩点吗？"
@@ -6103,7 +6106,7 @@
         "text": "离谱",
         "count": 5,
         "theme": "daily",
-        "weight": 0.89,
+        "weight": 0.87,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 4,
         "example": "时间有点离谱"
@@ -6112,7 +6115,7 @@
         "text": "Token",
         "count": 4,
         "theme": "ai",
-        "weight": 0.71,
+        "weight": 0.7,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 1,
         "example": "但感觉一直跑支付不起token的费用"
@@ -6121,7 +6124,7 @@
         "text": "具身智能",
         "count": 4,
         "theme": "ai",
-        "weight": 0.71,
+        "weight": 0.7,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 3,
         "example": "咱们群有学具身智能的吗"
@@ -6130,7 +6133,7 @@
         "text": "算力",
         "count": 4,
         "theme": "ai",
-        "weight": 0.71,
+        "weight": 0.7,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 1,
         "example": "我感觉kimi算力挺匮乏的，网页版属于一种没法用的状态"
@@ -6139,7 +6142,7 @@
         "text": "六级",
         "count": 4,
         "theme": "study",
-        "weight": 0.71,
+        "weight": 0.7,
         "topSpeaker": "Capybara",
         "topSpeakerCount": 2,
         "example": "到六级了知道自己要看谁了吧"
@@ -6148,7 +6151,7 @@
         "text": "绷不住",
         "count": 4,
         "theme": "daily",
-        "weight": 0.71,
+        "weight": 0.7,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 2,
         "example": "这个真绷不住"
@@ -6157,7 +6160,7 @@
         "text": "原神",
         "count": 4,
         "theme": "daily",
-        "weight": 0.71,
+        "weight": 0.7,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 1,
         "example": "华南原神大学.com"
@@ -6166,7 +6169,7 @@
         "text": "大模型",
         "count": 3,
         "theme": "ai",
-        "weight": 0.54,
+        "weight": 0.52,
         "topSpeaker": "艾矣",
         "topSpeakerCount": 1,
         "example": "我记得不就是网上有人说哪个AI大模型会泄露个人隐私来着"
@@ -6175,7 +6178,7 @@
         "text": "agent",
         "count": 3,
         "theme": "ai",
-        "weight": 0.54,
+        "weight": 0.52,
         "topSpeaker": "H C Z",
         "topSpeakerCount": 1,
         "example": "手搓 Agent"
@@ -6184,7 +6187,7 @@
         "text": "蒸馏",
         "count": 3,
         "theme": "ai",
-        "weight": 0.54,
+        "weight": 0.52,
         "topSpeaker": "艾矣",
         "topSpeakerCount": 2,
         "example": "不是有那个蒸馏张雪峰的吗 用那个回答"
@@ -6193,7 +6196,7 @@
         "text": "考研",
         "count": 3,
         "theme": "study",
-        "weight": 0.54,
+        "weight": 0.52,
         "topSpeaker": "艾矣",
         "topSpeakerCount": 2,
         "example": "有点想考研了"
@@ -6346,16 +6349,16 @@
     {
       "id": "sticker-07",
       "src": "media/stickers/sticker-07.webp",
-      "count": 9,
+      "count": 10,
       "sender": "DYZ",
-      "senderCount": 9,
+      "senderCount": 10,
       "senders": [
         {
           "name": "DYZ",
-          "count": 9
+          "count": 10
         }
       ],
-      "firstDate": "2026-01-05"
+      "firstDate": "2026-01-01"
     },
     {
       "id": "sticker-08",
@@ -6402,16 +6405,16 @@
     {
       "id": "sticker-11",
       "src": "media/stickers/sticker-11.webp",
-      "count": 7,
+      "count": 8,
       "sender": "DYZ",
-      "senderCount": 7,
+      "senderCount": 8,
       "senders": [
         {
           "name": "DYZ",
-          "count": 7
+          "count": 8
         }
       ],
-      "firstDate": "2026-01-18"
+      "firstDate": "2026-01-01"
     },
     {
       "id": "sticker-12",
@@ -6653,6 +6656,7 @@
   ],
   "notes": [
     "时间均按北京时间（UTC+8）统计，统计区间固定为 2025.12.31 — 2026.12.31。",
+    "2025-12-31 的 152 条真人发言并入 2026 年 1 月（按 2026-01-01）统计；当日系统消息与 Q 群管家未计入。",
     "发言、榜单与词云只统计 19 位真人成员，不含系统消息、撤回提示与 Q 群管家。",
     "转发消息按 1 条计，不展开转发内部的聊天记录；一条消息里的多张图片按图片数量分别统计。",
     "被回复次数按“别人直接回复了 TA 的消息”去重计数，不包含自己回复自己。"

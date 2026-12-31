@@ -116,9 +116,12 @@ export default function Closing() {
   }).replace(/\//g, '.');
   const ledger: Array<[string, string]> = [
     ...(stats.excludedOutOfYear > 0
-      ? [['原始导出记录', `${fmt.format(stats.exportRecords)} 条（含 ${fmt.format(stats.excludedOutOfYear)} 条非 ${meta.year} 年记录，未计入）`] as [string, string]]
+      ? [['原始导出记录', `${fmt.format(stats.exportRecords)} 条（含 ${fmt.format(stats.excludedOutOfYear)} 条非 ${meta.year} 年系统 / Q 群管家，未计入）`] as [string, string]]
       : [['原始导出记录', `${fmt.format(stats.exportRecords || stats.totalRecords)} 条`] as [string, string]]),
     [`${meta.year} 年记录`, `${fmt.format(stats.totalRecords)} 条`],
+    ...(stats.mergedYearEndMessages > 0
+      ? [[`${stats.mergedYearEndSourceDate} 并入 1 月 1 日`, `${fmt.format(stats.mergedYearEndMessages)} 条真人发言`] as [string, string]]
+      : []),
     ['真人发言', `${fmt.format(stats.humanMessages)} 条`],
     ['系统消息 / 撤回提示', `${fmt.format(stats.systemMessages)} 条`],
     ['Q 群管家', `${stats.botMessages} 条`],
@@ -179,7 +182,11 @@ export default function Closing() {
         <div className="colophon">
           <div className="colophon-ledger">
             <span className="colophon-kicker">数据账本</span>
-            <h3>从 {fmt.format(stats.totalRecords)} 条 {meta.year} 年记录里，留下 {fmt.format(stats.humanMessages)} 句真人发言</h3>
+            <h3>
+              {stats.mergedYearEndMessages > 0
+                ? `从 ${fmt.format(stats.totalRecords)} 条 ${meta.year} 年记录和并入的 ${fmt.format(stats.mergedYearEndMessages)} 条跨年消息里，留下 ${fmt.format(stats.humanMessages)} 句真人发言`
+                : `从 ${fmt.format(stats.totalRecords)} 条 ${meta.year} 年记录里，留下 ${fmt.format(stats.humanMessages)} 句真人发言`}
+            </h3>
             <dl>
               {ledger.map(([label, value]) => (
                 <div key={label}>

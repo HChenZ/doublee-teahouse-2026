@@ -18,10 +18,16 @@ export interface Meta {
 export interface Stats {
   /** 原始导出文件中的全部记录数（含非报告年份） */
   exportRecords: number;
-  /** 因不属于报告年份而未计入的记录数 */
+  /** 未计入统计的非报告年记录数（上一年 12-31 的真人消息已并入 1 月，不计入此项） */
   excludedOutOfYear: number;
-  /** 报告年份内的记录数（含系统消息与 Q 群管家） */
+  /** 报告年份内的记录数（含系统消息与 Q 群管家，不含并入的上年 12-31 真人消息） */
   totalRecords: number;
+  /** 从上一年 12-31 并入报告年 1 月的真人消息数 */
+  mergedYearEndMessages: number;
+  /** 被并入的跨年日期（上一年 12-31） */
+  mergedYearEndSourceDate: string;
+  /** 跨年消息的并入目标日期（报告年 1 月 1 日） */
+  mergedYearEndTargetDate: string;
   humanMessages: number;
   systemMessages: number;
   botMessages: number;
