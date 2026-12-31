@@ -485,7 +485,9 @@ h3 {
 
 /* ---------- 左侧章节目录 ----------
    桌面端唯一的章节导航（顶部不再重复放 5 个选项）：
-   1041–1399px 只显示编号与节点；≥1400px 同时展开章节名，并贴着正文左缘排列。 */
+   1041–1399px 只显示编号与节点；≥1400px 同时展开章节名。
+   正文与页头在桌面端向右让出目录位，目录不再贴着内容边缘；
+   节点与文字随悬停 / 当前章节做轻微的放大与缩小。 */
 .chapter-rail {
   position: fixed;
   left: 8px;
@@ -521,7 +523,8 @@ h3 {
   letter-spacing: 0.08em;
   color: var(--dim);
   white-space: nowrap;
-  transition: color 0.3s ease;
+  transform-origin: left center;
+  transition: color 0.3s ease, transform 0.38s var(--ease-out), opacity 0.3s ease;
 }
 
 .chapter-rail a::before {
@@ -533,7 +536,7 @@ h3 {
   border: 1px solid rgba(128, 170, 255, 0.42);
   background: #06102a;
   box-shadow: 0 0 0 3px rgba(4, 10, 28, 0.92);
-  transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, transform 0.38s var(--ease-out);
 }
 
 .chapter-rail a strong {
@@ -546,8 +549,16 @@ h3 {
   transition: color 0.3s ease;
 }
 
+/* 鼠标掠过目录时，未选中的条目轻轻缩小，悬停项放大 */
+.chapter-rail:hover a:not(:hover) {
+  transform: scale(0.93);
+  opacity: 0.72;
+}
+
 .chapter-rail a:hover {
   color: #dcecff;
+  transform: scale(1.09);
+  opacity: 1;
 }
 
 .chapter-rail a:hover strong {
@@ -556,10 +567,12 @@ h3 {
 
 .chapter-rail a:hover::before {
   border-color: rgba(92, 244, 234, 0.85);
+  transform: scale(1.16);
 }
 
 .chapter-rail a.is-active {
   color: #f2f8ff;
+  transform: scale(1.06);
 }
 
 .chapter-rail a.is-active strong {
@@ -571,11 +584,30 @@ h3 {
   background: var(--cyan);
   border-color: rgba(124, 251, 243, 0.9);
   box-shadow: 0 0 0 3px rgba(4, 10, 28, 0.92), 0 0 14px rgba(76, 243, 234, 0.85);
+  transform: scale(1.24);
+}
+
+.chapter-rail a.is-active:hover {
+  transform: scale(1.1);
+}
+
+.chapter-rail a.is-active:hover::before {
+  transform: scale(1.34);
+}
+
+.chapter-rail a:active,
+.chapter-rail a.is-active:active {
+  transform: scale(0.97);
 }
 
 @media (min-width: 1041px) {
   .chapter-rail {
     display: flex;
+  }
+  /* 为左侧目录让出独立留白，避免编号与正文挤在一起 */
+  .container,
+  .site-header .header-inner {
+    padding-left: calc(var(--gutter) + 44px);
   }
 }
 
@@ -586,6 +618,10 @@ h3 {
   }
   .chapter-rail a strong {
     display: inline;
+  }
+  .container,
+  .site-header .header-inner {
+    padding-left: calc(var(--gutter) + 56px);
   }
 }
 
